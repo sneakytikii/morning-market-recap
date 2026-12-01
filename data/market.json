@@ -775,8 +775,8 @@
  "next_session_ko": "거래는 오늘 아침 서부 시각 6시 30분에 다시 시작됩니다 — 표의 숫자는 월요일 종가이고, 11월의 마지막 거래일 종가입니다",
  "next_session_en_html": "Trading restarts <b>this morning at 6:30 Pacific time</b> &mdash; the board shows <b>Monday&rsquo;s closing prices</b>, from the <b>last trading day of November</b>",
  "next_session_ko_html": "거래는 <b>오늘 아침 서부 시각 6시 30분</b>에 다시 시작됩니다 &mdash; 표의 숫자는 <b>월요일 종가</b>이고, <b>11월의 마지막 거래일</b> 종가입니다",
- "today_en": "<b>Stock futures point modestly higher this morning</b> as buyers keep stepping back into chip shares after a bruising November. The day&rsquo;s main event starts before the opening bell: <b>Nvidia&rsquo;s chief executive, Jensen Huang, sits down with House committees at 6 in the morning Pacific time</b>, behind closed doors, for a recorded interview expected to run about seven hours &mdash; nothing said in that room is public, so anything that reaches the market today comes second-hand from lawmakers. Two readings on the economy follow during the morning, the <b>ISM factory survey</b> and <b>October job openings</b>, expected at about <b>7.4 million</b>. <b>Marvell</b>, another chip maker, reports <b>after the close tonight</b>. What I&rsquo;d watch: whether the chip bounce holds on a day when its biggest name is in a hearing room, with <b>oil near $84</b> and ten-year government borrowing back near <b>4.95%</b> both pulling the other way.",
- "today_ko": "<b>오늘 아침 주식 선물은 소폭 오름세</b>입니다. 험했던 11월을 지나 반도체 주식에 다시 들어오는 쪽이 이어지고 있습니다. 오늘 가장 큰 일정은 개장 전에 시작합니다. <b>엔비디아 최고경영자 젠슨 황이 서부 시각 오전 6시에 하원 위원회들과 비공개로 마주 앉습니다.</b> 기록을 남기는 면담이고 일곱 시간쯤 걸릴 것으로 예상됩니다. 그 방에서 나온 말은 공개되지 않으므로, 오늘 시장에 닿는 이야기는 의원들을 통해 전해 듣는 형태가 됩니다. 오전에는 경제 지표 둘이 나옵니다. <b>ISM 제조업 지표</b>와 <b>10월 구인 건수</b>이고, 구인은 약 <b>740만 건</b>으로 예상됩니다. 또 다른 반도체 회사 <b>Marvell</b>은 <b>오늘 장 마감 뒤</b> 실적을 냅니다. 제가 볼 것은 가장 큰 종목이 청문회장에 있는 날에도 반도체의 반등이 버티는지입니다. <b>84달러 근처의 유가</b>와 다시 <b>4.95%</b> 가까이 올라온 10년물 국채 금리는 반대쪽으로 당기고 있습니다.",
+ "today_en": "<b>Chip shares are doing the heavy lifting today</b>, and the rest of the market is going along quietly behind them. The day&rsquo;s big event was <b>Nvidia&rsquo;s chief executive sitting down with House committees behind closed doors</b>; the written statement he filed beforehand said the company had followed every export rule, and coverage of the session credits it with easing the worst fears about new limits on chip sales. By late morning Pacific time <b>Nvidia was up about 3%</b> &mdash; it had been up about 5% before the bell &mdash; with the triple-risk chip fund <b>SOXL up about 13%</b> and <b>QQQ about 1.5%</b>, while <b>Costco slipped a little</b>, down under 1% and the only one of the five lower. Strong factory and job-openings readings this morning pushed ten-year government borrowing back above <b>5%</b>, and that is the one thing pulling the other way. <b>Marvell</b>, another chip maker, reports <b>after the close tonight</b>, and the monthly jobs report lands <b>Friday</b>.",
+ "today_ko": "<b>오늘은 반도체 주식이 장을 끌고 있고</b>, 나머지 시장은 그 뒤를 조용히 따라가고 있습니다. 오늘 가장 큰 일은 <b>엔비디아 최고경영자가 하원 위원회들과 비공개로 마주 앉은 것</b>이었습니다. 그 앞에 낸 서면 진술에서 회사가 수출 규정을 모두 지켰다고 밝혔고, 장을 전한 보도들은 그것이 반도체 판매에 새 제한이 걸릴 것이라는 가장 큰 걱정을 덜어 줬다고 적습니다. 서부 시각 늦은 오전 기준으로 <b>엔비디아는 약 3%</b> 올라 있습니다 &mdash; 개장 전에는 약 5%까지 올랐습니다 &mdash; 세 배 위험 반도체 펀드 <b>SOXL은 약 13%</b>, <b>QQQ는 약 1.5%</b> 올라 있고, <b>Costco는 조금 내려</b> 1%가 안 되는 하락으로 다섯 가운데 유일하게 낮습니다. 오늘 아침 제조업과 구인 지표가 강하게 나와 10년물 국채 금리가 다시 <b>5%</b> 위로 올라갔고, 그것이 반대쪽으로 당기는 하나입니다. 또 다른 반도체 회사 <b>Marvell</b>이 <b>오늘 장 마감 뒤</b> 실적을 내고, 월간 고용 보고서는 <b>금요일</b>에 나옵니다.",
  "today_date": "2026-12-01",
  "pancho_am": {
   "date": "2026-12-01",
@@ -785,9 +785,9 @@
   "ko": "엔비디아 사장은 오늘 비공개 청문회에 있어요. 거기서 한 말은 공개되지 않아 소식이 늦게 올 수 있어요."
  },
  "pancho_pm": {
-  "date": "2026-11-16",
-  "pos": "cost",
-  "en": "Costco went up today while almost everything else went down. That does not happen often.",
-  "ko": "오늘은 거의 다 내리는데 Costco만 올랐어요. 흔한 일이 아니에요."
+  "date": "2026-12-01",
+  "pos": "soxl",
+  "en": "The chip shares kept climbing right through lunch, even with the big hearing going on.",
+  "ko": "반도체 주식은 점심때까지 계속 올랐어요. 큰 청문회가 열리는 중인데도요."
  }
 }
