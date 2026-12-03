@@ -766,8 +766,8 @@
  "next_session_ko": "거래는 오늘 아침 서부 시각 6시 30분에 다시 시작됩니다 — 표의 숫자는 수요일 종가이고, 12월의 두 번째 거래일 종가입니다",
  "next_session_en_html": "Trading restarts <b>this morning at 6:30 Pacific time</b> &mdash; the board shows <b>Wednesday&rsquo;s closing prices</b>, from the <b>second trading day of December</b>",
  "next_session_ko_html": "거래는 <b>오늘 아침 서부 시각 6시 30분</b>에 다시 시작됩니다 &mdash; 표의 숫자는 <b>수요일 종가</b>이고, <b>12월의 두 번째 거래일</b> 종가입니다",
- "today_en": "<b>The calm of the past week went overnight.</b> Stock index futures point about <b>1% lower</b> this morning, the fear gauge is back above <b>20</b>, and <b>bitcoin has fallen more than a tenth</b> after an American security agency warned on Wednesday that government encryption needs replacing faster than planned; gold is at a record. <b>Nvidia&rsquo;s chief executive answers senators in public at 7 this morning Pacific time</b>, televised, and the company has also been <b>subpoenaed as a witness</b> in a Justice Department investigation into chips smuggled to China. From last night&rsquo;s results, <b>Salesforce was about 9% lower</b> before the bell on a soft outlook while <b>Snowflake was about 5% higher</b>. Among your five, <b>Nvidia and SOXL were both about 4% lower</b> before the bell, while Costco had barely traded. Weekly unemployment claims come at <b>5:30 Pacific time</b> and the service-sector survey at <b>7</b>.",
- "today_ko": "<b>지난 한 주의 차분함이 밤사이 사라졌습니다.</b> 오늘 아침 주가지수 선물은 약 <b>1% 하락</b>을 가리키고, 공포 지수는 다시 <b>20</b> 위이며, <b>비트코인은 10분의 1</b> 넘게 내렸습니다. 수요일에 미국의 한 안보 기관이 정부 암호를 예정보다 빨리 교체해야 한다고 경고한 뒤입니다. 금은 사상 최고가에 있습니다. <b>엔비디아 최고경영자는 오늘 아침 서부 시각 7시에 상원에서 공개로 답하고</b> 그 자리는 중계되며, 회사는 중국 반도체 밀반출을 들여다보는 법무부 수사에서 <b>참고인 소환장</b>도 받았습니다. 지난밤 실적에서는 <b>Salesforce가 전망이 약해 개장 전 약 9% 하락</b>했고 <b>Snowflake는 약 5% 상승</b>했습니다. 보유 다섯 가운데 <b>엔비디아와 SOXL은 개장 전 둘 다 약 4% 하락</b>이었고, Costco는 거래가 거의 없었습니다. 주간 실업수당 청구는 <b>서부 시각 오전 5시 30분</b>, 서비스업 조사는 <b>7시</b>에 나옵니다.",
+ "today_en": "<b>The morning's drop has been bought back.</b> Shares opened sharply lower after an overnight warning about computer encryption, then turned around as <b>chip companies climbed all morning</b>, and the wider market now sits about where it closed yesterday. Chip shares broadly are up about <b>3%</b>, and because <b>SOXL</b> moves three times as much, it is up about <b>10%</b>. <b>QQQ and Costco are each up a little under 1%</b>, while <b>Nvidia itself is about 1% lower</b> &mdash; the laggard of its own group &mdash; as its chief executive answers senators in public, televised. The <b>monthly jobs report comes tomorrow at 5:30 in the morning Pacific time</b>, and the Federal Reserve decides on interest rates next Wednesday.",
+ "today_ko": "<b>아침의 하락은 되돌려졌습니다.</b> 주식은 밤사이 나온 컴퓨터 암호에 대한 경고로 크게 낮게 출발했지만, <b>반도체 회사들이 아침 내내 올라</b> 흐름이 바뀌었고, 전체 시장은 이제 어제 마감한 자리쯤에 있습니다. 반도체 주식은 전반적으로 약 <b>3%</b> 올랐고, <b>SOXL</b>은 그 세 배로 움직이기 때문에 약 <b>10%</b> 올랐습니다. <b>QQQ와 Costco는 각각 1%에 조금 못 미치게 올랐고</b>, <b>엔비디아는 오히려 약 1% 낮습니다</b> &mdash; 자기 업종에서 가장 뒤처진 종목입니다 &mdash; 최고경영자가 상원에서 공개로, 중계되는 가운데 답하고 있습니다. <b>월간 고용 보고서는 내일 서부 시각 오전 5시 30분</b>에 나오고, 연방준비제도는 다음 주 수요일에 금리를 결정합니다.",
  "today_date": "2026-12-03",
  "pancho_am": {
   "date": "2026-12-03",
@@ -776,9 +776,9 @@
   "ko": "엔비디아 사장이 서부 시각 7시에 공개 증언해요. 반도체가 반응하고, SOXL은 세 배로 반응해요."
  },
  "pancho_pm": {
-  "date": "2026-12-02",
-  "pos": "soxl",
-  "en": "Chips dropped hard right at the open, then spent all morning climbing back. Most of it has come back.",
-  "ko": "반도체는 개장 직후 크게 떨어졌다가 아침 내내 되올랐어요. 거의 다 돌아왔어요."
+  "date": "2026-12-03",
+  "pos": "nvda",
+  "en": "The other chip makers climbed all morning. Nvidia was the one that stayed behind.",
+  "ko": "다른 반도체 회사들은 아침 내내 올랐어요. 엔비디아만 뒤에 남았어요."
  }
 }
