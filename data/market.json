@@ -731,8 +731,8 @@
  "next_session_ko": "거래는 오늘 아침 서부 시각 6시 30분에 다시 시작됩니다 — 표의 숫자는 금요일 종가이고, 주말 전 마지막 거래일 종가입니다",
  "next_session_en_html": "Trading restarts <b>this morning at 6:30 Pacific time</b> &mdash; the board shows <b>Friday&rsquo;s closing prices</b>, from the <b>last session before the weekend</b>",
  "next_session_ko_html": "거래는 <b>오늘 아침 서부 시각 6시 30분</b>에 다시 시작됩니다 &mdash; 표의 숫자는 <b>금요일 종가</b>이고, <b>주말 전 마지막 거래일</b> 종가입니다",
- "today_en": "<b>Futures are mixed before the bell and the chip shares are lower again.</b> S&amp;P 500 futures are a touch lower this morning and <b>Nasdaq futures are down about three quarters of a per cent</b>, while Dow futures are marginally higher &mdash; the same split as Friday, with the trouble sitting in the technology names. <b>Nvidia is about 3% lower before the open</b> after <b>Citigroup cut its price forecast to $190 from $240</b>, keeping its buy recommendation but pointing at the late accounts filing and at tighter American rules on chips shipped through Southeast Asia; <b>AMD is about 4% lower and Micron about 5%</b>. Separately <b>Tesla fell sharply</b> after it ended talks to combine with SpaceX. <b>Today&rsquo;s own calendar is almost empty</b> &mdash; a New York Fed survey of what households expect prices to do, October borrowing figures, and Toll Brothers after the close. <b>The week&rsquo;s weight is Wednesday and Thursday:</b> the Fed decides on Wednesday with Broadcom reporting hours later, and the inflation figure and Costco&rsquo;s results both come on Thursday.",
- "today_ko": "<b>개장 전 선물은 엇갈리고, 반도체는 또 내려 있습니다.</b> 오늘 아침 S&amp;P 500 선물은 조금 낮고 <b>나스닥 선물은 약 0.75% 내려</b> 있으며, 다우 선물은 아주 조금 높습니다 &mdash; 금요일과 같은 갈림이고, 문제는 기술주 쪽에 앉아 있습니다. <b>엔비디아는 개장 전 약 3% 낮습니다.</b> <b>Citigroup이 목표 주가를 240달러에서 190달러로 낮췄고</b>, 매수 의견은 유지했지만 늦어진 보고서 제출과 동남아시아를 거쳐 가는 반도체에 대한 미국의 더 촘촘한 규정을 이유로 들었습니다. <b>AMD는 약 4%, Micron은 약 5% 낮습니다.</b> 별개로 <b>Tesla는 크게 내렸습니다.</b> SpaceX와 합치려던 협상을 끝냈기 때문입니다. <b>오늘 자체 일정은 거의 비어 있습니다</b> &mdash; 가계가 물가를 어떻게 볼지 묻는 뉴욕 연준 조사, 10월 대출 통계, 그리고 장 마감 뒤 Toll Brothers입니다. <b>이번 주의 무게는 수요일과 목요일에 있습니다.</b> 수요일에 연준이 결정하고 몇 시간 뒤 Broadcom이 실적을 내며, 목요일에는 물가 지표와 Costco 실적이 함께 나옵니다.",
+ "today_en": "<b>Technology is having a bad day and the rest of the market is barely moving.</b> At midday the S&amp;P 500 is down about <b>1%</b> and the Nasdaq about <b>1.5%</b>, while the Dow is down less than <b>1%</b> &mdash; nearly all of the selling sits in the chip and big-technology shares. <b>Nvidia</b> is the weight on it: after telling regulators on Friday that it cannot file its quarterly report on time and that its internal financial controls have weaknesses, it opened about <b>7% lower</b>, fell as far as about <b>9% below Friday&rsquo;s close</b>, clawed part of that back during the morning and has since settled about <b>6% lower</b>. Of the five you hold, <b>SOXL is down about 13%</b> because the chip index it triples has fallen about <b>4.5%</b>, <b>QQQ is down about 2%</b>, and <b>Costco has sat the whole thing out</b>, almost exactly where it started. <b>Today&rsquo;s own calendar is as thin as it looked</b> &mdash; Toll Brothers reports after the close &mdash; and the week&rsquo;s weight is still <b>Wednesday&rsquo;s Fed decision</b>, with Broadcom hours later, and <b>Thursday&rsquo;s inflation figure and Costco&rsquo;s results</b>.",
+ "today_ko": "<b>기술주는 오늘 좋지 않고, 시장의 나머지는 거의 움직이지 않습니다.</b> 한낮 기준으로 S&amp;P 500은 약 <b>1%</b>, 나스닥은 약 <b>1.5%</b> 내려 있고, 다우는 <b>1%</b>도 안 되게 내렸습니다 &mdash; 매도는 거의 전부 반도체와 큰 기술주에 몰려 있습니다. 시장을 누르는 것은 <b>엔비디아</b>입니다. 금요일에 분기 보고서를 기한 안에 낼 수 없고 내부 재무 통제에 미비점이 있다고 규제 당국에 알린 뒤, 오늘 약 <b>7% 낮게</b> 출발해 한때 <b>금요일 종가보다 약 9% 아래</b>까지 내려갔고, 오전 중에 일부를 되찾았다가 지금은 약 <b>6% 낮은</b> 수준입니다. 보유하신 다섯 가운데 <b>SOXL은 약 13% 내렸습니다</b>. 세 배로 따라가는 반도체 지수가 약 <b>4.5%</b> 내렸기 때문입니다. <b>QQQ는 약 2% 내렸고</b>, <b>Costco는 이 모든 일에서 빠져</b> 출발한 자리와 거의 똑같습니다. <b>오늘 자체 일정은 보이던 대로 얇습니다</b> &mdash; 장 마감 뒤 Toll Brothers 실적이 있습니다 &mdash; 그리고 이번 주의 무게는 여전히 <b>수요일 연준 결정</b>과 몇 시간 뒤의 Broadcom, 그리고 <b>목요일의 물가 지표와 Costco 실적</b>에 있습니다.",
  "today_date": "2026-12-07",
  "pancho_am": {
   "date": "2026-12-07",
@@ -741,9 +741,9 @@
   "ko": "개장 전 반도체가 또 내려요. 큰 일은 수요일, 연준과 Broadcom이 함께 옵니다."
  },
  "pancho_pm": {
-  "date": "2026-12-05",
-  "pos": "soxl",
-  "en": "Chips rose about 2.6% last week. SOXL rose about 4.5%, not three times that. That gap is the decay.",
-  "ko": "지난주 반도체는 약 2.6%, SOXL은 약 4.5%만 올랐어요. 세 배가 아니죠. 그게 감소분이에요."
+  "date": "2026-12-07",
+  "pos": "nvda",
+  "en": "Nvidia clawed back part of the opening drop, then slid again. Costco barely moved all day.",
+  "ko": "엔비디아가 개장 때 내린 걸 조금 되찾았다가 다시 밀렸어요. 코스트코는 거의 안 움직였고요."
  }
 }
