@@ -731,8 +731,8 @@
  "next_session_ko": "거래는 오늘 아침 서부 시각 6시 30분에 다시 시작됩니다 — 표의 숫자는 어제 종가이고, 화요일 거래일의 종가입니다",
  "next_session_en_html": "Trading restarts <b>this morning at 6:30 Pacific time</b> &mdash; the board shows <b>yesterday&rsquo;s closing prices</b>, from <b>Tuesday&rsquo;s session</b>",
  "next_session_ko_html": "거래는 <b>오늘 아침 서부 시각 6시 30분</b>에 다시 시작됩니다 &mdash; 표의 숫자는 <b>어제 종가</b>이고, <b>화요일 거래일</b>의 종가입니다",
- "today_en": "<b>Futures point lower this morning, with the chip makers leading the way down again.</b> <b>Nasdaq futures are off around 1%</b> and <b>S&amp;P 500 futures a little over half a per cent</b>, and before the bell the plain chip index is quoted lower, which has <b>SOXL down around 5%</b> and <b>Nvidia down about 1%</b>. <b>Today is the loud one.</b> The <b>Fed decides at 11 in the morning Pacific time</b>, a quarter-point <b>rise</b> is expected, and <b>Broadcom reports after the close</b> alongside Adobe. <b>Nvidia&rsquo;s overdue quarterly accounts are due today too</b> &mdash; this is the last day of the extension it asked for. The thing to watch is not whether the Fed raises, which is more or less settled, but what it says about next year.",
- "today_ko": "<b>오늘 아침 선물은 아래를 가리키고, 또 반도체 회사들이 앞장서 내려갑니다.</b> <b>나스닥 선물은 약 1%</b>, <b>S&amp;P 500 선물은 0.5%를 조금 넘게</b> 내려 있고, 개장 전 일반 반도체 지수도 낮게 호가되고 있습니다. 그래서 <b>SOXL은 약 5%</b>, <b>엔비디아는 약 1%</b> 내려 있습니다. <b>오늘이 시끄러운 날입니다.</b> <b>연준이 서부 시각 오전 11시</b>에 결정하고 0.25%포인트 <b>인상</b>이 예상되며, <b>Broadcom이 장 마감 뒤</b> Adobe와 함께 실적을 발표합니다. <b>엔비디아가 미뤄 둔 분기 보고서도 오늘이 기한입니다</b> &mdash; 회사가 요청한 연장의 마지막 날입니다. 볼 것은 연준이 올릴지가 아닙니다. 그것은 거의 정해졌습니다. 연준이 내년에 대해 무엇을 말하는지입니다.",
+ "today_en": "So far this is a split session, and a quiet one: the chip makers are rallying and the rest of the market is barely moving. <b>SOXL</b> is <b>up more than 6%</b>, after being <b>about 9% higher</b> mid-morning, and the plain chip index behind it is <b>up about 2%</b>. <b>Nvidia</b> is <b>up about 2%</b>, having touched <b>about 3%</b> higher in the first minutes of trading. The Nasdaq-100 fund <b>QQQ</b> sits close to where it started and the <b>S&amp;P 500</b> is a shade lower, with the big technology names outside the chip makers soft, while <b>Costco</b> is <b>down about half a per cent</b>. The rest of the day belongs to the calendar: the <b>Fed decides at 11 in the morning Pacific time</b>, the chairman speaks half an hour later, <b>Broadcom reports after the close</b>, and <b>Nvidia&rsquo;s overdue quarterly report</b> is due today as well.",
+ "today_ko": "지금까지는 갈린 장이고, 조용한 장입니다. 반도체 회사들은 오르고 나머지 시장은 거의 움직이지 않습니다. <b>SOXL</b>은 <b>6%가 넘게</b> 올라 있고, 오전 중에는 <b>약 9%</b>까지 높았습니다. 그 뒤에 있는 일반 반도체 지수는 <b>약 2%</b> 올랐습니다. <b>엔비디아</b>는 <b>약 2%</b> 올라 있고, 거래가 시작된 첫 몇 분에는 <b>약 3%</b>까지 높았습니다. 나스닥 100 펀드 <b>QQQ</b>는 출발한 자리 가까이에 있고 <b>S&amp;P 500</b>은 조금 낮으며, 반도체 말고 큰 기술 회사들이 약합니다. <b>코스트코</b>는 <b>0.5% 정도</b> 내려 있습니다. 남은 하루는 일정이 끌고 갑니다. <b>연준이 서부 시각 오전 11시</b>에 결정하고, 30분 뒤에 의장이 말하며, <b>Broadcom이 장 마감 뒤</b> 실적을 냅니다. <b>엔비디아가 미뤄 둔 분기 보고서</b>도 오늘이 기한입니다.",
  "today_date": "2026-12-09",
  "pancho_am": {
   "date": "2026-12-09",
@@ -741,9 +741,9 @@
   "ko": "연준은 오늘 오전 11시에 결정해요. 개장 전 반도체가 약해서 SOXL은 세 배로 느껴요."
  },
  "pancho_pm": {
-  "date": "2026-12-08",
-  "pos": "nvda",
-  "en": "Nvidia went up, then down, then right back to where it started. The morning bounce in chips did not hold.",
-  "ko": "엔비디아가 올랐다가 내렸다가 결국 제자리로 왔어요. 아침 반도체 반등은 못 버텼고요."
+  "date": "2026-12-09",
+  "pos": "",
+  "en": "Chips had a big morning. Everything else sat almost still until the Fed's turn at eleven.",
+  "ko": "반도체는 오전에 크게 올랐어요. 11시 연준 발표 전까지 나머지는 거의 제자리였어요."
  }
 }
