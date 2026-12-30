@@ -741,8 +741,8 @@
  "next_session_ko": "거래는 오늘 아침 서부 시각 6시 30분에 다시 시작됩니다 — 표의 숫자는 어제 거래일인 화요일의 종가입니다",
  "next_session_en_html": "Trading restarts <b>this morning at 6:30 Pacific time</b> &mdash; the board shows <b>Tuesday&rsquo;s closing prices</b>, from <b>yesterday&rsquo;s session</b>",
  "next_session_ko_html": "거래는 <b>오늘 아침 서부 시각 6시 30분</b>에 다시 시작됩니다 &mdash; 표의 숫자는 <b>어제 거래일</b>인 <b>화요일의 종가</b>입니다",
- "today_en": "Markets are calm this morning. Futures for the big technology companies point a little higher, and the S&amp;P 500 and the Dow are close to flat, after two small falls in a row. The chip companies are edging up before the open, after yesterday's drop. <b>The thing to know about today is at 11 in the morning Pacific time</b>, when the <b>Federal Reserve</b> publishes the written record of its December meeting, where it raised interest rates and signalled more to come. Two things to watch: whether the ten-year government rate, already above <b>5%</b>, moves on those notes, and how the chip shares trade two days before the new export law takes effect. Few people trade in the last week of the year, so small news can move prices more than usual.",
- "today_ko": "오늘 아침 시장은 차분합니다. 이틀 연속 작은 하락 뒤에, 큰 기술 회사들의 선물은 조금 높은 쪽을 가리키고 S&amp;P 500과 다우는 거의 제자리입니다. 어제 내린 반도체 회사들은 개장 전에 조금 오르고 있습니다. <b>오늘 알아 둘 것은 서부 시각 오전 11시에 있습니다.</b> <b>연준</b>이 금리를 올리고 더 올릴 뜻을 보였던 12월 회의의 기록을 공개합니다. 볼 것은 둘입니다. 이미 <b>5%</b>를 넘은 10년물 국채 금리가 그 기록에 움직이는지, 그리고 새 수출 법이 효력을 가지기 이틀 전에 반도체 주식이 어떻게 거래되는지입니다. 한 해의 마지막 주에는 거래하는 사람이 적어서, 작은 소식에도 가격이 평소보다 크게 움직일 수 있습니다.",
+ "today_en": "Stocks are lower for a third day in a row, in a quiet holiday week. The <b>S&amp;P 500</b> is down a little under 1%, and nearly nine in ten of its companies are lower, so this is not only about technology. The chip shares opened higher and then slipped: <b>Nvidia</b> is down a little over 2%, and the chip fund <b>SOXL</b>, built to move three times as far as chip shares in a day, is down about 4.5%. The Nasdaq-100 fund <b>QQQ</b> is down a little under 1%, and <b>Costco</b> is down about half a percent. Still to come when this was written: the <b>Federal Reserve</b>'s record of its December meeting, at 11 in the morning Pacific time, and then Thursday, the last trading day before markets close on Friday for New Year's Day.",
+ "today_ko": "주식은 사흘째 내리고 있고, 연말 주간이라 거래는 한산합니다. <b>S&amp;P 500</b>은 1%에 조금 못 미치게 내렸고, 여기에 든 회사 열 곳 가운데 거의 아홉 곳이 내렸으니 기술주만의 일은 아닙니다. 반도체 주식은 오르며 출발했다가 내림세로 돌아섰습니다. <b>엔비디아</b>는 2%를 조금 넘게 내렸고, 반도체 주식이 하루에 움직이는 폭의 세 배로 움직이도록 만든 펀드 <b>SOXL</b>은 약 4.5% 내렸습니다. 나스닥 100 펀드 <b>QQQ</b>는 1%에 조금 못 미치게, <b>Costco</b>는 약 0.5% 내렸습니다. 이 글을 쓴 때를 기준으로 남은 일정은 서부 시각 오전 11시에 나오는 <b>연준</b>의 12월 회의 기록, 그리고 금요일 새해 휴장을 앞둔 마지막 거래일인 목요일입니다.",
  "today_date": "2026-12-30",
  "pancho_am": {
   "date": "2026-12-30",
@@ -751,9 +751,9 @@
   "ko": "조용한 연말이지만 오늘 오전 11시에 연준 회의 기록이 나와요. 그걸 기다려 봐요."
  },
  "pancho_pm": {
-  "date": "2026-12-22",
+  "date": "2026-12-30",
   "pos": "",
-  "en": "The chip names fell all day and it never spread. The rest of the market held up fine.",
-  "ko": "반도체만 하루 종일 내렸어요. 다른 쪽으로는 번지지 않았고, 나머지는 괜찮았어요."
+  "en": "Chips started the day higher, then gave it up. Nearly everything else slipped too.",
+  "ko": "반도체가 오르며 시작했다가 다시 내렸어요. 다른 주식도 거의 다 내렸고요."
  }
 }
