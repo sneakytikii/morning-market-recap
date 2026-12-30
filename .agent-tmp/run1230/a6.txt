@@ -1,0 +1,23 @@
+===== https://thebostonreport.com/2026/12/29/stock-market-december-29-2026-death-cross-micron ['2026-12-29T19:39:55-05:00', '2026-12-29T19:40:06-05:00']
+Wednesday, December 30, 2026Wed, Dec 30 Search The Boston Report LanguageEnglish
+Machine translation by Google. English is authoritative.
+Featured photo: The New York Stock Exchange at Broad and Wall streets in August 2017 (file photo). Photo: Arild Vågen, Wikimedia Commons, CC BY-SA 4.0.
+U.S. stocks fell for a second day on Tuesday, Dec. 29, as chipmakers slid and Treasury yields rose. The S&P 500 lost 0.3%, and one of its best-known chart signals turned negative for the first time since April 2025.[1][2]
+Nasdaq composite: down 154.30 points, or 0.6%, to 24,936.33.[1]
+Dow Jones Industrial Average: down 0.05% to 50,456.[4]
+10-year Treasury yield: 5.06%, up from 5.04% on Monday.[3]
+Losses were spread fairly widely. About 58% of the stocks in the S&P 500 closed lower.[1] The index is 5.4% below its Oct. 6 record but still up 8% for the year, with two trading days left.[3]
+The S&P 500’s average closing level over the past 50 trading days dropped below its 200-day average.[2][3] Traders call that a death cross, and some read it as a warning that a decline could continue.[3]
+The name is more dramatic than the math. Both averages look backward, so the signal shows that recent prices have been weaker than the longer trend. It does not say what comes next.
+Micron fell 4.5% and Nvidia 1.2%. A fund that tracks chip companies closed down 1.7%.[3] Memory chip makers were hurt by worries about growing competition from CXMT, a Chinese rival.[2] The Pentagon said in a notice filed Monday that it had decided to take CXMT off its list of Chinese military companies, to comply with a court decision in another company’s case.[3]
+S&P 500 Gains 3.3% for the Week After Its Best Three Days Since April 2025
+Tech Stocks Slide as AI Debt Fears Hand the Nasdaq Its Worst Week Since June
+Stock Futures Erase a 2.4% Overnight Drop as Markets Digest Democrats’ Sweep of Congress
+Investors are also watching a U.S. bill limiting sales of artificial intelligence chips to China, which is due to become law on Friday.[3] One strategist told Yahoo Finance that China’s response matters more to markets than the law itself, because Beijing could retaliate in areas such as rare earths.[2]
+Alphabet lost 1.6% after Google said an intruder had copied code for two of its Gemini AI models.[3]
+Monday’s U.S. strike on Havana added to the unease, though the market’s reaction has been fairly mild.[2] Travel stocks fell in the afternoon and then recovered some ground. Norwegian Cruise Line closed down 1.6% and American Airlines 0.7%.[3] American has paused its Cuba flights through Jan. 1.
+Borrowing costs are the longer-running concern. The 10-year yield briefly touched 5.10% on Tuesday, its highest in nearly four weeks.[3] When safe government bonds pay more, investors tend to be less willing to pay high prices for fast-growing companies.
+The Federal Reserve raised rates at its December meeting.[3] Traders see about an 82% chance of another quarter-point increase in January, based on CME Group’s FedWatch tool.[2]
+Moderna rose 6.9% after an appeals court ruled for the company in a patent case over its COVID-19 vaccine. As much as $1.3 billion in further payments depends on the final outcome. Arbutus Biopharma, on the other side of that case, fell 18%.[3]
+Cisco climbed about 2% to a record high, helped by demand for AI networking gear.[4] Cybersecurity shares also rose, and Okta gained 5%.[3]
+Crypto-linked shares had their own setback. A federal judge in New York put on hold regulatory approvals for single-stock perpetuals, a type of derivative, at Coinbase, Kalshi and Bitnomial. Coinbase a
