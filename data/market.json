@@ -1,53 +1,53 @@
 {
- "_comment": "== RUN 2, 2026-12-30 03:57 PT == Run 1 finished this file correctly but the publish failed: it left .py and .html scratch in .agent-tmp/run1230, which refresh.sh counts as writing outside data/. Keep scratch in /tmp; do not delete run1230 mid-run, it is in the baseline manifest. Run 2 re-verified all five closes and every week/month base on CNBC and StockAnalysis (Yahoo 429, Nasdaq no answer), re-pulled premarket 04:01 PT (NDX futures +0.33, S&P +0.05, Dow +0.06, SOXX +0.8, all chip names a little up) and added the chip line to today_*. COST year high RESOLVED: 1123.67 is the real Nov 17 intraday high; CNBC's 1118.45 is dated Dec 4, after the $30 special dividend adjusted its history. January hike odds now also seen at 85. China: still nothing announced in answer to the law; its robot export controls effective Dec 29 are reported separately and not tied to the law, so they are not on the page. == RUN 1: WEEKDAY RUN 2026-12-30 WEDNESDAY, PRE-OPEN (started 03:12 PT, board written 03:22-03:33 PT) == as_of=2026-12-29 (TUESDAY close, last completed session). ALL of market.json was rewritten this run: strip, five panels, week, lede, events, today, pancho_am, next_session. If a later attempt inherits this, do not redo research; check data/trump.json checked= for whether the tracker is done too. == CLOSES, CNBC AND STOCKANALYSIS AGREE == SPX 7393.40 (-0.34), QQQ 674.72 (-0.58), NVDA 140.11 (-1.23), SOXL 37.20 (-6.16 price), COST 1056.83 (+0.36), COMP 24936.33, DJI 50455.94, SOXX 139.97 (-1.85), SOXS 38.06, VIX 15.55, 10Y 5.064 (Treasury curve 5.07), 30Y 5.46. A third feed was NOT obtained: Yahoo returned 429 and Nasdaq timed out. == SOXL TWO FIGURES == CNBC shows -5.79 because SOXL went ex-dividend Dec 29 ($0.1518, paid Jan 6 2027); SOXS $0.2424 same day. Board uses raw price change by convention. == BASES == 5-session base is Mon Dec 21 (Dec 25 closed); month base Nov 30. No new 52-week extreme, no base touched. CNBC lists the COST year high as 1118.45 against our 1123.67; base left alone, not investigated. == CORRECTED == earlier copy said the Dow closed above 50,000 for the first time; false (50,823.73 on Nov 30, high 54,744). The Fed meeting was listed as Mon Jan 26/Tue Jan 27; it is Tue/Wed. The Jan 10 truce expiry was removed (extended Dec 23 to July 10 2027). == UNCERTAIN == China's response: threatened, not announced; the rare-earth report is Reuters as seen through search summaries, not read directly. January hike odds: 82 percent in one source, 84 in another, so the page says a little over 80. Costco's December sales date is unconfirmed. Premarket re-pulled 03:28 PT: NDX futures +0.30, S&P +0.02, Dow -0.01, WTI -2.7.",
- "as_of": "2026-12-29",
- "generated": "2026-12-30T04:03:00-08:00",
+ "_comment": "== WEEKDAY RUN 2026-12-31 THURSDAY, PRE-OPEN (started 03:12 PT) == as_of=2026-12-30 (WEDNESDAY close, last completed session). Written in passes: strip and board, then the five panels, then lede/events/today/pancho/week, then data/trump.json. If this run was killed, audit each section for the word Wednesday before trusting it. == CLOSES, CNBC AND STOCKANALYSIS AGREE TO THE CENT == SPX 7331.44 (-0.84; AP agrees), QQQ 669.63 (-0.75), NVDA 136.67 (-2.46), SOXL 35.42 (-4.78), COST 1053.83 (-0.28), COMP 24729.82 (-0.83), DJI 49962.51 (-0.98), SOXX 137.82 (-1.54), SOXS 39.85 (+4.70), VIX 16.82, 10Y 5.056, 30Y 5.472. SPX, COMP, DJI cross-checked with AP, not StockAnalysis (no index path). == SOXL CONFIRMED == 3x SOXX = -4.61, SOXS implies about -4.70, fund -4.78. No dividend on this day. == BASES == five sessions = from the Tue Dec 22 close (Dec 25 closed); month = from Mon Nov 30. SOXX Nov 30 137.91, so the chip index is flat for December (-0.07) while SOXL is -10.6. No new 52-week extreme; no base touched. == PREMARKET 03:31 PT == S&P futures -0.37, NDX -0.39, Dow -0.46, SPY -0.27, SOXL -2.4, NVDA -0.6, WTI +6.2, 10Y 5.15 (highest since Dec 4). == CORRECTED == earlier copy said eight of 19 Fed officials expected three rises; 18 submitted projections and Reuters says they split between two and three, so the count is gone. == UNCERTAIN == Iran: NYT and Axios reports of strikes being weighed, no decision; Axios and NYT not read directly, read through CNBC, Yahoo/Oilprice, Al Jazeera on Yahoo. China: countermeasures promised, none named; no Dec 31 statement found. Law date: every outlet says Jan 1; one notes the ten-day rule could make it Jan 2. Costco's December sales date, Jan 6 after the close, is from its investor calendar as shown in a search result; the page itself refused the fetch. Nvidia has not confirmed a CES keynote. == STATUS == all of market.json and trump.json written and validated 03:35 PT with the validator from refresh.sh; scratch build in /tmp rendered clean. Nothing left to do unless the premarket read has aged.",
+ "as_of": "2026-12-30",
+ "generated": "2026-12-31T03:34:00-08:00",
  "mode": "weekday",
  "strip": {
   "spx": {
-   "value": "7,393.40",
-   "change_en": "closed Tuesday at 7,393.40, down 0.34% on the day — 25.57 points, and a second small fall in a row. The chip companies did most of the damage. Over the past five sessions the index is up ≈ 0.6%. December is ≈ 0.7% higher with two sessions left. It is ≈ 5.8% below its October 6 high, inside the 10% mark at which a fall is called a correction. November finished ≈ 3.1% lower.",
-   "change_ko": "화요일에 7,393.40으로 마쳐 하루 0.34% 내렸습니다. 25.57포인트이고, 이틀 연속 작은 하락입니다. 대부분은 반도체 회사들 때문이었습니다. 지난 다섯 거래일로는 ≈ 0.6% 올랐습니다. 12월은 두 거래일을 남기고 ≈ 0.7% 높습니다. 10월 6일 고점보다 ≈ 5.8% 아래로, 하락을 조정이라 부르는 10% 선 안쪽입니다. 11월은 ≈ 3.1% 하락으로 마쳤습니다.",
+   "value": "7,331.44",
+   "change_en": "closed Wednesday at 7,331.44, down 0.84% on the day — 61.96 points, a third fall in a row and the largest of the three. About 86% of its companies finished lower. Over the past five sessions the index is still up ≈ 0.2%. December is ≈ 0.2% lower with one session left; if it ends that way, it will be the fourth falling month in a row. The index is ≈ 6.5% below its October 6 high, inside the 10% mark at which a fall is called a correction.",
+   "change_ko": "수요일에 7,331.44로 마쳐 하루 0.84% 내렸습니다. 61.96포인트이고, 사흘 연속 하락 가운데 가장 큽니다. 회사 가운데 약 86%가 하락으로 마쳤습니다. 지난 다섯 거래일로는 아직 ≈ 0.2% 올라 있습니다. 12월은 한 거래일을 남기고 ≈ 0.2% 낮습니다. 이대로 끝나면 넉 달 연속 하락입니다. 10월 6일 고점보다 ≈ 6.5% 아래로, 하락을 조정이라 부르는 10% 선 안쪽입니다.",
    "dir": "dn",
    "name_en": "S&amp;P 500",
    "name_ko": "S&amp;P 500"
   },
   "ndx": {
-   "value": "24,936.33",
-   "change_en": "closed Tuesday at 24,936.33, down 0.61% — 154.30 points, and the weakest of the three main measures, which is what happens when chips lead the way down. Over the past five sessions it is ≈ 0.3% lower. December so far is ≈ 1.9% higher. It fell ≈ 3.8% over November. This row carries the Nasdaq Composite, the measure of all 3,000-odd companies on that exchange and the one normally meant by \"the Nasdaq\".",
-   "change_ko": "화요일에 24,936.33으로 마쳐 0.61%, 154.30포인트 내렸습니다. 주요 세 지표 가운데 가장 약했고, 반도체가 하락을 이끌 때 나오는 결과입니다. 지난 다섯 거래일로는 ≈ 0.3% 내렸습니다. 12월은 현재까지 ≈ 1.9% 높습니다. 11월 전체로는 ≈ 3.8% 내렸습니다. 이 줄은 나스닥 종합지수를 담습니다. 그 거래소에 있는 3,000개 남짓 회사 전부를 재는 지표이고, 보통 \"나스닥\"이라고 할 때 가리키는 것입니다.",
+   "value": "24,729.82",
+   "change_en": "closed Wednesday at 24,729.82, down 0.83% — 206.51 points. Over the past five sessions it is ≈ 0.1% lower, as good as unchanged. December so far is ≈ 1.0% higher, the only one of the three main measures still up for the month. It fell ≈ 3.8% over November. This row carries the Nasdaq Composite, the measure of all 3,000-odd companies on that exchange and the one normally meant by \"the Nasdaq\".",
+   "change_ko": "수요일에 24,729.82로 마쳐 0.83%, 206.51포인트 내렸습니다. 지난 다섯 거래일로는 ≈ 0.1% 내려 사실상 제자리입니다. 12월은 현재까지 ≈ 1.0% 높아, 주요 세 지표 가운데 이달에 아직 올라 있는 것은 이것뿐입니다. 11월 전체로는 ≈ 3.8% 내렸습니다. 이 줄은 나스닥 종합지수를 담습니다. 그 거래소에 있는 3,000개 남짓 회사 전부를 재는 지표이고, 보통 \"나스닥\"이라고 할 때 가리키는 것입니다.",
    "dir": "dn",
    "name_en": "Nasdaq",
    "name_ko": "나스닥"
   },
   "dow": {
-   "value": "50,455.94",
-   "change_en": "closed Tuesday at 50,455.94, down 0.05% — 25.98 points, which is as good as unchanged. It holds few chip companies, so it was barely touched. Over the past five sessions it is up ≈ 1.3%, the best of the three. December so far is ≈ 0.7% lower. It fell ≈ 1.8% over November.",
-   "change_ko": "화요일에 50,455.94로 마쳐 0.05%, 25.98포인트 내렸습니다. 사실상 제자리입니다. 반도체 회사가 적게 들어 있어 거의 영향을 받지 않았습니다. 지난 다섯 거래일로는 ≈ 1.3% 올라 셋 가운데 가장 좋습니다. 12월은 현재까지 ≈ 0.7% 낮습니다. 11월 전체로는 ≈ 1.8% 내렸습니다.",
+   "value": "49,962.51",
+   "change_en": "closed Wednesday at 49,962.51, down 0.98% — 493.43 points, the weakest of the three main measures on the day and back below 50,000. Over the past five sessions it is still up ≈ 0.4%. December so far is ≈ 1.7% lower. It fell ≈ 1.8% over November.",
+   "change_ko": "수요일에 49,962.51로 마쳐 0.98%, 493.43포인트 내렸습니다. 그날 주요 세 지표 가운데 가장 약했고, 다시 50,000 아래로 내려왔습니다. 지난 다섯 거래일로는 아직 ≈ 0.4% 올라 있습니다. 12월은 현재까지 ≈ 1.7% 낮습니다. 11월 전체로는 ≈ 1.8% 내렸습니다.",
    "dir": "dn",
    "name_en": "Dow Jones",
    "name_ko": "다우존스"
   },
   "vix": {
-   "value": "15.55",
-   "change_en": "closed Tuesday at 15.55, up a touch from 15.43 on Monday and down from 17.00 five sessions earlier. That is a calm reading, well below 20, which is roughly where this gauge starts looking nervous. It hardly moved on Monday's strike on Cuba. On Christmas Eve it closed at 14.82, its lowest finish since at least the start of October. Its highest in a year was November 20, when it closed at 35.89 and touched 40.03 during the day.",
-   "change_ko": "화요일에 15.55로 마쳐 월요일 15.43보다 조금 올랐고, 다섯 거래일 전 17.00보다는 내렸습니다. 차분한 수치이고, 이 지수가 불안해 보이기 시작하는 20보다 넉넉히 아래입니다. 월요일 쿠바 공격에도 거의 움직이지 않았습니다. 크리스마스 이브에는 14.82로 마쳐 적어도 10월 초 이후 가장 낮은 종가였습니다. 1년 중 가장 높았던 것은 11월 20일로, 35.89로 마치고 장중 40.03까지 닿았습니다.",
+   "value": "16.82",
+   "change_en": "closed Wednesday at 16.82, up from 15.55 on Tuesday and a little below the 17.35 of five sessions earlier. That is still on the calm side of 20, which is roughly where this gauge starts looking nervous. Early on Thursday it was higher again, near 17.6, after the reports about Iran. On Christmas Eve it closed at 14.82, its lowest finish since at least the start of October. Its highest in a year was November 20, when it closed at 35.89 and touched 40.03 during the day.",
+   "change_ko": "수요일에 16.82로 마쳐 화요일 15.55보다 올랐고, 다섯 거래일 전 17.35보다는 조금 낮습니다. 이 지수가 불안해 보이기 시작하는 20보다는 아직 차분한 쪽입니다. 목요일 이른 아침에는 이란에 대한 보도 뒤에 17.6 근처로 더 올랐습니다. 크리스마스 이브에는 14.82로 마쳐 적어도 10월 초 이후 가장 낮은 종가였습니다. 1년 중 가장 높았던 것은 11월 20일로, 35.89로 마치고 장중 40.03까지 닿았습니다.",
    "dir": "up",
    "name_en": "Fear gauge",
    "name_ko": "공포 지수"
   },
   "us10y": {
    "value": "≈ 5.06%",
-   "change_en": "about 5.06% at Tuesday's close, up about 0.03 of a point on the day and about 0.05 of a point over the past five sessions. The US Treasury's own published curve gives 5.07%. It touched about 5.10% during the day, its highest in nearly four weeks. The ten-year rate has now finished above 5% every trading day since December 21. When safe government bonds pay this much, investors are less willing to pay high prices for shares.",
-   "change_ko": "화요일 종가 약 5.06%입니다. 하루 약 0.03%포인트, 지난 다섯 거래일로는 약 0.05%포인트 올랐습니다. 미국 재무부가 직접 내는 금리표는 5.07%를 줍니다. 장중에는 약 5.10%까지 닿아 거의 4주 만에 가장 높았습니다. 10년물 금리는 12월 21일 이후 거래일마다 5% 위에서 마쳤습니다. 안전한 국채가 이만큼 이자를 주면, 투자자들은 주식에 비싼 값을 치르려는 마음이 줄어듭니다.",
-   "dir": "up",
+   "change_en": "about 5.06% at Wednesday's close, less than 0.01 of a point lower on the day and about 0.05 of a point higher over the past five sessions. It has finished above 5% every trading day since December 21. Early on Thursday it jumped to about 5.15%, its highest in nearly four weeks, as oil rose on the reports about Iran. If it stays there, 2026 will be the first year to end with this rate above 5.1% since 2000. When safe government bonds pay this much, investors are less willing to pay high prices for shares.",
+   "change_ko": "수요일 종가 약 5.06%입니다. 하루 0.01%포인트도 안 되게 내렸고, 지난 다섯 거래일로는 약 0.05%포인트 올랐습니다. 12월 21일 이후 거래일마다 5% 위에서 마쳤습니다. 목요일 이른 아침에는 이란 보도에 유가가 오르면서 약 5.15%로 뛰어 거의 4주 만에 가장 높았습니다. 그 자리를 지키면 2026년은 2000년 이후 처음으로 이 금리가 5.1% 위에서 끝나는 해가 됩니다. 안전한 국채가 이만큼 이자를 주면, 투자자들은 주식에 비싼 값을 치르려는 마음이 줄어듭니다.",
+   "dir": "dn",
    "name_en": "10-Year bond",
    "name_ko": "10년물 국채"
   },
   "us30y": {
-   "value": "≈ 5.46%",
-   "change_en": "about 5.46% at Tuesday's close, up about 0.02 of a point on the day and about 0.05 of a point over the past five sessions. The Treasury's own curve gives the same 5.46%. Lending to the US government for thirty years now pays almost five and a half per cent.",
-   "change_ko": "화요일 종가 약 5.46%입니다. 하루 약 0.02%포인트, 지난 다섯 거래일로는 약 0.05%포인트 올랐습니다. 재무부가 직접 내는 금리표도 같은 5.46%입니다. 미국 정부에 30년을 빌려주면 이제 5.5%에 가까운 이자를 받습니다.",
+   "value": "≈ 5.47%",
+   "change_en": "about 5.47% at Wednesday's close, up about 0.01 of a point on the day. Early on Thursday it rose to about 5.55%. Lending to the US government for thirty years now pays about five and a half per cent.",
+   "change_ko": "수요일 종가 약 5.47%입니다. 하루 약 0.01%포인트 올랐습니다. 목요일 이른 아침에는 약 5.55%로 올랐습니다. 미국 정부에 30년을 빌려주면 이제 약 5.5%의 이자를 받습니다.",
    "dir": "up",
    "name_en": "30-Year bond",
    "name_ko": "30년물 국채"
@@ -55,38 +55,42 @@
  },
  "positions": {
   "spx": {
-   "price": "7,393.40",
+   "price": "7,331.44",
    "day_arrow": "▼",
-   "day_en": "−0.34% on Tuesday",
-   "day_ko": "화요일 −0.34%",
+   "day_en": "−0.84% on Wednesday",
+   "day_ko": "수요일 −0.84%",
    "day_dir": "dn",
    "week_arrow": "▲",
-   "week_en": "≈ +0.6% over five sessions",
-   "week_ko": "다섯 거래일 동안 ≈ +0.6%",
+   "week_en": "≈ +0.2% over five sessions",
+   "week_ko": "다섯 거래일 동안 ≈ +0.2%",
    "week_dir": "up",
-   "month_arrow": "▲",
-   "month_en": "≈ +0.7% so far in December",
-   "month_ko": "12월 현재까지 ≈ +0.7%",
-   "month_dir": "up",
+   "month_arrow": "▼",
+   "month_en": "≈ −0.2% so far in December",
+   "month_ko": "12월 현재까지 ≈ −0.2%",
+   "month_dir": "dn",
    "drawdown_arrow": "▼",
-   "drawdown": "≈ 5.8%",
+   "drawdown": "≈ 6.5%",
    "drawdown_dir": "dn",
-   "drawdown_fact_en": "≈ 5.8%",
-   "drawdown_fact_ko": "≈ 5.8%",
-   "take_en": "Calm, and little changed this month",
-   "take_ko": "차분하고, 이달은 큰 변화 없음",
+   "drawdown_fact_en": "≈ 6.5%",
+   "drawdown_fact_ko": "≈ 6.5%",
+   "take_en": "Three falls in a row, still up for 2026",
+   "take_ko": "사흘 연속 하락, 2026년은 아직 상승",
    "take_tone": "c-neu",
    "confirmed": true,
    "derived": true,
    "stale": false,
-   "note_en": "This index closed Tuesday at 7,393.40, down 0.34%, or 25.57 points. It was a second small fall in a row, after Monday's 0.16%. Christmas Eve, a half day, had risen 0.71% to 7,430.93. The index is 5.75% below its October 6 high of 7,844.52 and needs about 6.1% to reach it again. It is up about 8.0% for 2026 with two trading days left.",
-   "note_ko": "이 지수는 화요일에 7,393.40으로 마쳐 0.34%, 25.57포인트 내렸습니다. 월요일 0.16%에 이어 이틀 연속 작은 하락입니다. 반나절만 열린 크리스마스 이브에는 0.71% 올라 7,430.93이었습니다. 10월 6일 고점 7,844.52보다 5.75% 아래이고, 거기에 다시 닿으려면 약 6.1%가 필요합니다. 두 거래일을 남기고 2026년 들어 약 8.0% 올라 있습니다.",
+   "note_en": "This index closed Wednesday at 7,331.44, down 0.84%, or 61.96 points. It was a third fall in a row, after 0.16% on Monday and 0.34% on Tuesday. The index is 6.54% below its October 6 high of 7,844.52 and needs about 7.0% to reach it again. It is up about 7.1% for 2026 with one trading day left.",
+   "note_ko": "이 지수는 수요일에 7,331.44로 마쳐 0.84%, 61.96포인트 내렸습니다. 월요일 0.16%, 화요일 0.34%에 이어 사흘 연속 하락입니다. 10월 6일 고점 7,844.52보다 6.54% 아래이고, 거기에 다시 닿으려면 약 7.0%가 필요합니다. 한 거래일을 남기고 2026년 들어 약 7.1% 올라 있습니다.",
    "ticker": "SPX",
    "name_en": "The whole US market",
    "name_ko": "미국 시장 전체",
-   "week_fact_en": "up ≈ 0.6%",
-   "week_fact_ko": "≈ 0.6% 상승",
+   "week_fact_en": "up ≈ 0.2%",
+   "week_fact_ko": "≈ 0.2% 상승",
    "news_en": [
+    {
+     "dt": "Dec 30",
+     "tx": "Fell <b>0.84%</b> to <b>7,331.44</b>, a <b>third fall in a row</b>, with about <b>86%</b> of its companies lower. The <b>Fed's December notes</b> said almost all its officials expect <b>more rate rises</b>. <b>Nvidia −2.5%</b> and <b>Meta −2.3%</b> were among the heaviest weights; <b>online-security companies rose</b>"
+    },
     {
      "dt": "Dec 29",
      "tx": "Fell <b>0.34%</b> to <b>7,393.40</b>, a second small fall in a row, with <b>chips leading the way down</b> — <b>Micron −4.5%</b> on worries about a Chinese rival. The <b>ten-year government rate rose to about 5.06%</b>. <b>Alphabet fell 1.6%</b> after Google said an intruder copied code from two of its AI models"
@@ -98,13 +102,13 @@
     {
      "dt": "Dec 24",
      "tx": "Rose <b>0.71%</b> to <b>7,430.93</b> in a <b>half-day session before Christmas</b>. <b>Every part of the market finished higher</b>, the day after the United States and China extended their tariff truce"
-    },
-    {
-     "dt": "Dec 23",
-     "tx": "Rose <b>0.82%</b> to <b>7,378.44</b> even though the <b>Fed's own inflation measure came in hotter than expected</b> — <b>3.4%</b> over the year without food and fuel, the highest in three years. The <b>US and China extended their tariff truce to July 10, 2027</b>"
     }
    ],
    "news_ko": [
+    {
+     "dt": "12월 30일",
+     "tx": "<b>0.84%</b> 내려 <b>7,331.44</b>. <b>사흘 연속 하락</b>이고, 회사 가운데 약 <b>86%</b>가 내렸습니다. <b>연준의 12월 회의 기록</b>은 위원 거의 모두가 <b>금리를 더 올릴 것</b>으로 본다고 적었습니다. <b>엔비디아 −2.5%</b>, <b>메타 −2.3%</b>가 크게 끌어내린 쪽이었고, <b>온라인 보안 회사들은 올랐습니다</b>"
+    },
     {
      "dt": "12월 29일",
      "tx": "<b>0.34%</b> 내려 <b>7,393.40</b>. 이틀 연속 작은 하락이고 <b>반도체가 하락을 이끌었습니다</b>. 중국 경쟁사에 대한 걱정에 <b>마이크론이 4.5% 내렸습니다</b>. <b>10년물 국채 금리는 약 5.06%로 올랐습니다</b>. 구글이 AI 모델 둘의 코드를 침입자가 복사해 갔다고 밝힌 뒤 <b>알파벳은 1.6% 내렸습니다</b>"
@@ -116,15 +120,11 @@
     {
      "dt": "12월 24일",
      "tx": "크리스마스를 앞둔 <b>반나절 장</b>에서 <b>0.71%</b> 올라 <b>7,430.93</b>. 미국과 중국이 관세 유예를 늘린 다음 날이었고 <b>시장의 모든 부문이 상승으로 마쳤습니다</b>"
-    },
-    {
-     "dt": "12월 23일",
-     "tx": "<b>0.82%</b> 올라 <b>7,378.44</b>. <b>연준이 보는 물가 지표가 예상보다 뜨겁게 나왔는데도</b> 올랐습니다. 식품과 연료를 빼고 1년 사이 <b>3.4%</b>로 3년 만에 가장 높았습니다. <b>미국과 중국은 관세 유예를 2027년 7월 10일까지 늘렸습니다</b>"
     }
    ],
-   "verdict_en": "<b>What I'd watch first: 11 in the morning Pacific time on Wednesday.</b> That is when the Fed publishes the written record of its December 9 meeting, where it raised its rate to <b>4.00–4.25%</b>. Its officials' middle forecast was two more rises in 2027, and eight of the 19 expected three. The record shows how firmly they argued it. The market already puts the chance of another rise in January at a little over <b>80%</b>. <b>Then Friday, January 1.</b> The market is shut, and the chip export law takes effect that day. The question is less the law than <b>China's answer</b>: Beijing has threatened countermeasures, and Reuters reports it is weighing limits on rare earths, the metals that go into chips, cars and weapons. <b>Then the ten-year government rate</b>, at about <b>5.06%</b>. The higher it goes, the harder it is for shares to look cheap. <b>One phrase you may hear: a “death cross”.</b> It means the index's average over the past 50 days has slipped below its average over the past 200, for the first time since April 2025. It sounds alarming, but it only describes prices that have already happened. Nobody can tell you from it what comes next.",
+   "verdict_en": "<b>What I'd watch first: oil and Iran.</b> The New York Times and Axios report that the President is weighing new strikes on Iran. No decision has been announced. Oil jumped about <b>6%</b> early on Thursday, and the ten-year government rate rose to about <b>5.15%</b>. Dearer oil feeds inflation, and inflation is what the Fed is fighting. <b>Then Friday, January 1.</b> The market is shut, and the chip export law takes effect. The open question is <b>China's answer</b>. Beijing has promised countermeasures without naming any, and Reuters reports it is weighing limits on rare earths, the metals that go into chips, cars and weapons. <b>Then the jobs report on January 8 and inflation on January 13.</b> They are the last big numbers before the Fed meets on January 26 and 27. The market puts the chance of another rise there at about <b>85%</b>. <b>One phrase you may hear: a “death cross”.</b> It means the index's average over the past 50 days has slipped below its average over the past 200, for the first time since April 2025. It sounds alarming, but it only describes prices that have already happened. Nobody can tell you from it what comes next.",
    "verdict_en_dropped": "<b>What I’d watch first: the bond market, not the share prices.</b> Wednesday’s holiday hid the pressure for a day and Thursday showed it in full — the ten-year government rate to about <b>5.10%</b>, the two-year to about <b>4.86%</b>, and three quarters of the 500 companies lower. <b>Factory-gate prices come this morning at 5:30 Pacific time</b>, an hour before trading starts, and they land directly on top of that. <b>Then December 9.</b> Tuesday’s inflation report all but settled a rate rise and moved the argument on to its size: some rise is close to fully priced and a half-point is given roughly <b>one chance in eight</b>. November’s inflation figure does not arrive until the day after the vote, so Tuesday’s was the last one the Fed sees. <b>The Nvidia question has changed shape, not gone away.</b> Jensen Huang resigned on Thursday; the finance chief, Colette Kress, is interim chief executive; the board is searching inside and outside the company. Nvidia reports on <b>Tuesday, November 17</b>, and three House committees have summoned Huang for a closed-door interview on <b>December 1</b>, with a Senate hearing invitation for <b>December 3</b>. The subject there is chip exports to China, which is the one policy question that reaches four of these five positions at once. <b>What has not changed, in either direction.</b> No customer has cut an order — Cisco and Applied Materials both beat after Thursday’s close, and Applied Materials expects another record year in 2027. But the heaviest companies in this index are still the AI names, so when they are repriced the index goes with them. Thursday showed that the market can absorb a shock to one of them. It does not tell you it will absorb the next one.",
-   "verdict_ko": "<b>먼저 볼 것: 수요일 서부 시각 오전 11시입니다.</b> 연준이 기준금리를 <b>4.00~4.25%</b>로 올린 12월 9일 회의의 기록을 그때 공개합니다. 위원들의 가운데 전망은 2027년에 두 번 더 올리는 것이었고, 19명 가운데 여덟 명은 세 번을 예상했습니다. 그 기록이 얼마나 강하게 주장했는지를 보여 줍니다. 시장은 이미 1월에 또 올릴 가능성을 <b>80%</b> 조금 넘게 매깁니다. <b>그다음 1월 1일 금요일입니다.</b> 시장은 쉬고, 반도체 수출 법이 그날 효력을 가집니다. 관건은 법 자체보다 <b>중국의 대응</b>입니다. 중국은 맞대응을 예고했고, 로이터는 중국이 희토류 제한을 검토하고 있다고 전합니다. 반도체와 자동차와 무기에 들어가는 금속입니다. <b>그다음 10년물 국채 금리</b>로, 약 <b>5.06%</b>입니다. 이것이 오를수록 주식이 싸 보이기 어려워집니다. <b>들으실 수 있는 말 하나: “데스 크로스”입니다.</b> 지수의 지난 50일 평균이 지난 200일 평균 아래로 내려갔다는 뜻이고, 2025년 4월 이후 처음입니다. 이름은 무섭지만 이미 지나간 가격을 설명할 뿐입니다. 그것으로 다음을 말해 줄 수 있는 사람은 없습니다.",
+   "verdict_ko": "<b>먼저 볼 것: 유가와 이란입니다.</b> 뉴욕타임스와 악시오스는 대통령이 이란에 대한 새 공격을 검토하고 있다고 보도했습니다. 발표된 결정은 없습니다. 목요일 이른 아침에 유가는 약 <b>6%</b> 뛰었고, 10년물 국채 금리는 약 <b>5.15%</b>로 올랐습니다. 비싼 기름은 물가를 밀어 올리고, 연준이 싸우는 상대가 바로 물가입니다. <b>그다음 1월 1일 금요일입니다.</b> 시장은 쉬고, 반도체 수출 법이 효력을 가집니다. 열려 있는 질문은 <b>중국의 대응</b>입니다. 중국은 맞대응을 약속했지만 무엇인지는 밝히지 않았고, 로이터는 중국이 희토류 제한을 검토한다고 전합니다. 반도체와 자동차와 무기에 들어가는 금속입니다. <b>그다음 1월 8일의 고용 보고서와 1월 13일의 물가입니다.</b> 1월 26일과 27일 연준 회의 전에 나오는 마지막 큰 숫자들입니다. 시장은 그 회의에서 또 올릴 가능성을 약 <b>85%</b>로 매깁니다. <b>들으실 수 있는 말 하나: “데스 크로스”입니다.</b> 지수의 지난 50일 평균이 지난 200일 평균 아래로 내려갔다는 뜻이고, 2025년 4월 이후 처음입니다. 이름은 무섭지만 이미 지나간 가격을 설명할 뿐입니다. 그것으로 다음을 말해 줄 수 있는 사람은 없습니다.",
    "verdict_ko_dropped": "<b>제가 먼저 볼 것: 주가가 아니라 채권 시장입니다.</b> 수요일 휴일이 하루 동안 그 압력을 가려 줬고, 목요일이 그것을 고스란히 보여 줬습니다 — 10년물 국채 금리 약 <b>5.10%</b>, 2년물 약 <b>4.86%</b>, 그리고 500개 기업 가운데 넷 중 셋이 하락입니다. <b>생산자 물가가 오늘 아침 서부 시각 5시 30분</b>, 거래 시작 한 시간 전에 나오고, 그 위에 곧바로 얹힙니다. <b>그다음은 12월 9일입니다.</b> 화요일 물가 보고서가 금리 인상을 사실상 확정하고 논점을 그 크기로 옮겨 놓았습니다. 어떤 인상이든 거의 완전히 가격에 들어갔고 0.5%포인트는 대략 <b>여덟 번에 한 번</b>으로 매겨집니다. 11월 물가 수치는 표결 다음 날에야 나오니, 화요일 것이 연준이 보는 마지막 수치입니다. <b>엔비디아 질문은 사라진 것이 아니라 모양이 바뀌었습니다.</b> 젠슨 황은 목요일에 사임했고, 재무 책임자 콜레트 크레스가 임시 최고경영자이며, 이사회는 사내외에서 후임자를 찾고 있습니다. 엔비디아는 <b>11월 17일 화요일</b>에 실적을 발표하고, 하원 위원회 세 곳은 황을 <b>12월 1일</b> 비공개 면담에 소환했으며 <b>12월 3일</b>에는 상원 청문회 출석 요청이 있습니다. 그 자리의 주제는 중국에 대한 반도체 수출이고, 이 다섯 중 넷에 한꺼번에 닿는 하나뿐인 정책 질문입니다. <b>어느 방향으로도 달라지지 않은 것.</b> 주문을 줄인 고객은 없습니다. 시스코와 어플라이드 머티리얼즈는 목요일 장 마감 뒤 둘 다 예상을 넘었고, 어플라이드 머티리얼즈는 2027년에 또 한 번 최고 기록을 낼 것으로 봅니다. 그러나 이 지수에서 가장 무거운 회사들은 여전히 AI 이름들이고, 그들의 값이 다시 매겨지면 지수가 함께 갑니다. 목요일은 그중 하나에 온 충격을 시장이 흡수할 수 있다는 것을 보여 줬습니다. 다음 충격도 흡수한다고 말해 주지는 않습니다.",
    "base": {
     "year_start": 6846.18,
@@ -132,8 +132,8 @@
    },
    "facts": [
     {
-     "en": "The past five sessions, December 21 to December 29",
-     "ko": "지난 다섯 거래일, 12월 21일~29일",
+     "en": "The past five sessions, December 22 to December 30",
+     "ko": "지난 다섯 거래일, 12월 22일~30일",
      "field": "week_fact"
     },
     {
@@ -150,58 +150,62 @@
     {
      "en": "Fear gauge",
      "ko": "공포 지수",
-     "v_en": "15.55 at Tuesday's close, little changed from 15.43 on Monday and down from 17.00 five sessions earlier. Above 20 is roughly where this gauge starts looking nervous, and it has not closed above 20 since December 17. Its highest in a year was November 20, when it closed at 35.89 and touched 40.03 during the day",
-     "v_ko": "화요일 종가 15.55로, 월요일 15.43과 큰 차이가 없고 다섯 거래일 전 17.00보다는 내렸습니다. 20 위가 대략 이 지수가 불안해 보이기 시작하는 곳인데, 12월 17일 이후로는 20 위에서 마친 적이 없습니다. 1년 중 가장 높았던 것은 11월 20일로, 35.89로 마치고 장중 40.03까지 닿았습니다"
+     "v_en": "16.82 at Wednesday's close, up from 15.55 on Tuesday and a little below the 17.35 of five sessions earlier. Above 20 is roughly where this gauge starts looking nervous, and it has not closed above 20 since December 17. Its highest in a year was November 20, when it closed at 35.89 and touched 40.03 during the day",
+     "v_ko": "수요일 종가 16.82로, 화요일 15.55보다 올랐고 다섯 거래일 전 17.35보다는 조금 낮습니다. 20 위가 대략 이 지수가 불안해 보이기 시작하는 곳인데, 12월 17일 이후로는 20 위에서 마친 적이 없습니다. 1년 중 가장 높았던 것은 11월 20일로, 35.89로 마치고 장중 40.03까지 닿았습니다"
     }
    ],
-   "plain_en": "This one number tracks the 500 largest American companies. It is the simplest answer to “how was the market?” <b>On Tuesday it fell 0.34%</b> to <b>7,393.40</b> — <b>25.57 points</b>, and a second small fall in a row. <b>The chip companies did most of the damage.</b> <b>Micron</b> fell <b>4.5%</b> on worries about a growing Chinese rival, and about 58% of the 500 companies finished lower. <b>Two big pieces of news hang over the week, and the market has taken both calmly.</b> Early on Monday the United States struck a military site and a shipyard in Havana, Cuba. And on Sunday the President said he will let the chip export bill become law without his signature, which happens on <b>Friday, January 1</b>. Since then the index has slipped about <b>0.5%</b> in all. <b>Over the past five sessions it is up ≈ 0.6%</b>, December is <b>≈ 0.7% higher</b>, and 2026 is up about <b>8.0%</b> with two trading days left. It sits <b>≈ 5.8%</b> below its October 6 high of <b>7,844.52</b>.",
+   "plain_en": "This one number tracks the 500 largest American companies. It is the simplest answer to “how was the market?” <b>On Wednesday it fell 0.84%</b> to <b>7,331.44</b> — <b>61.96 points</b>, a third fall in a row and the largest of the three. <b>This one was broad.</b> About <b>86%</b> of the 500 companies finished lower. The biggest technology names were among the heaviest weights: <b>Nvidia −2.5%</b>, <b>Meta −2.3%</b>, <b>Alphabet −1.2%</b>. <b>The selling grew around the time the Federal Reserve published its notes</b> from December. They said almost all of its officials expect to raise interest rates further. <b>Few people are trading this week</b>, and that can make moves larger. <b>Over the past five sessions the index is still up ≈ 0.2%</b>, but December has slipped to <b>≈ 0.2% lower</b>. 2026 is up about <b>7.1%</b> with one trading day left. The index sits <b>≈ 6.5%</b> below its October 6 high of <b>7,844.52</b>.",
    "plain_en_dropped": "This one number tracks the 500 largest American companies. It is the simplest answer to “how did the market do?” <b>On Thursday it fell 0.35% to 7,592.40 — 27 points — on the day Nvidia said its chief executive had resigned.</b> That it fell so little is the surprising part: the index was down nearly <b>1%</b> in the first hour and won most of it back. <b>But the day was far weaker underneath than the headline.</b> Only <b>123</b> of the 500 companies rose and <b>377</b> fell, energy was the only one of the eleven parts of the market to finish higher, and the index of smaller American companies fell <b>1.66%</b>. The cause of that was the bond market, which reopened after Wednesday’s holiday and pushed the ten-year government rate up about a tenth of a point to about <b>5.10%</b>. The fear gauge rose to <b>18.70</b>. The index sits about <b>2.9%</b> below its record and is up about <b>10.9%</b> this year.",
-   "plain_ko": "이 숫자 하나가 미국에서 가장 큰 500개 회사를 담습니다. “시장은 어땠나”에 대한 가장 단순한 답입니다. <b>화요일에 0.34% 내려</b> <b>7,393.40</b>이 됐습니다. <b>25.57포인트이고, 이틀 연속 작은 하락입니다.</b> <b>대부분은 반도체 회사들 때문이었습니다.</b> <b>마이크론</b>이 커 가는 중국 경쟁사에 대한 걱정으로 <b>4.5%</b> 내렸고, 500개 회사 가운데 약 58%가 하락으로 마쳤습니다. <b>이번 주에는 큰 소식 둘이 걸려 있는데, 시장은 둘 다 차분하게 받아들였습니다.</b> 월요일 이른 시각에 미국이 쿠바 아바나의 군사 시설과 조선소를 공격했습니다. 그리고 일요일에 대통령은 반도체 수출 법안을 서명 없이 법이 되도록 두겠다고 했습니다. <b>1월 1일 금요일</b>에 그렇게 됩니다. 그 뒤로 지수는 모두 합쳐 약 <b>0.5%</b> 밀렸습니다. <b>지난 다섯 거래일로는 ≈ 0.6% 올랐고</b>, 12월은 <b>≈ 0.7% 높으며</b>, 두 거래일을 남기고 2026년은 약 <b>8.0%</b> 상승입니다. 10월 6일 고점 <b>7,844.52</b>보다 <b>≈ 5.8%</b> 아래입니다.",
+   "plain_ko": "이 숫자 하나가 미국에서 가장 큰 500개 회사를 담습니다. “시장은 어땠나”에 대한 가장 단순한 답입니다. <b>수요일에 0.84% 내려</b> <b>7,331.44</b>가 됐습니다. <b>61.96포인트</b>이고, 사흘 연속 하락 가운데 가장 큽니다. <b>이번에는 폭넓게 내렸습니다.</b> 500개 회사 가운데 약 <b>86%</b>가 하락으로 마쳤습니다. 가장 큰 기술 회사들이 크게 끌어내린 쪽에 있었습니다. <b>엔비디아 −2.5%</b>, <b>메타 −2.3%</b>, <b>알파벳 −1.2%</b>입니다. <b>연준이 12월 회의 기록을 공개한 무렵에 파는 쪽이 더 많아졌습니다.</b> 위원 거의 모두가 금리를 더 올릴 것으로 본다는 내용이었습니다. <b>이번 주에는 거래하는 사람이 적고</b>, 그러면 움직임이 더 커질 수 있습니다. <b>지난 다섯 거래일로는 아직 ≈ 0.2% 올라 있지만</b>, 12월은 <b>≈ 0.2% 하락</b>으로 밀렸습니다. 한 거래일을 남기고 2026년은 약 <b>7.1%</b> 상승입니다. 10월 6일 고점 <b>7,844.52</b>보다 <b>≈ 6.5%</b> 아래입니다.",
    "plain_ko_dropped": "이 한 숫자는 미국에서 가장 큰 500개 기업을 따라갑니다. “시장은 어땠나?”에 대한 가장 간단한 답입니다. <b>목요일에는 0.35% 내려 7,592.40이 됐습니다 — 27포인트이고, 엔비디아가 최고경영자의 사임을 발표한 날입니다.</b> 이렇게 조금밖에 내리지 않은 것이 놀라운 대목입니다. 지수는 첫 한 시간 동안 <b>1%</b> 가까이 내렸다가 그 대부분을 되찾았습니다. <b>그러나 겉으로 보이는 숫자보다 속은 훨씬 약했습니다.</b> 500개 기업 가운데 <b>123개</b>만 오르고 <b>377개</b>가 내렸으며, 시장 열한 부문 중 에너지만 상승으로 마쳤고, 미국 중소기업 지수는 <b>1.66%</b> 내렸습니다. 까닭은 채권 시장이었습니다. 수요일 휴일 뒤 다시 열려 10년물 국채 금리를 약 0.1%포인트 올려 약 <b>5.10%</b>로 밀어 놓았습니다. 공포 지수는 <b>18.70</b>으로 올랐습니다. 지수는 기록보다 약 <b>2.9%</b> 아래에 있고, 올해 약 <b>10.9%</b> 올라 있습니다.",
-   "bull_en": "<b>The market was handed two real shocks in three days and barely moved.</b> A military strike on Cuba and a chip export law the President himself calls dangerous together cost the index about <b>0.5%</b>. On Monday it fell as much as <b>0.7%</b> in the first 15 minutes and won most of it back by the close. <b>The fear gauge agrees.</b> It is at <b>15.55</b>, lower than it was five sessions ago. <b>One dated risk really has gone.</b> The tariff truce with China, which was due to end on January 10, now runs to <b>July 10, 2027</b>. <b>And the year has been a good one.</b> The index is up about <b>8.0%</b> for 2026 and on course for a fourth rising year in a row, which would be its longest run since 2007.",
+   "bull_en": "<b>Three falls in a row have taken back only a little.</b> Together they cost the index about <b>1.3%</b>, in a week when the United States struck Cuba, the chip export law was let through and the Fed talked about more rate rises. <b>The fear gauge is still on the calm side.</b> It closed at <b>16.82</b>, below where it stood five sessions earlier. <b>The economy is still growing.</b> The Fed's own notes expect that to go on, and most of its officials saw the risks to growth and jobs as evenly balanced. <b>One dated risk has been put off.</b> The tariff truce with China now runs to <b>July 10, 2027</b>. <b>And the year has been a good one.</b> The index is up about <b>7.1%</b> for 2026 and on course for a fourth rising year in a row, which would be its longest run since 2007.",
    "bull_en_dropped": "<b>The market took the loss of its most valuable company’s chief executive and gave up a third of one per cent. That is the single most informative thing that happened on Thursday.</b> Nvidia opened about 13% lower and closed down <b>4.34%</b>; the index was down nearly <b>1%</b> in the first hour and finished down <b>0.35%</b>. Buyers turned up at the lows for the one company and for the market around it. <b>And the business evidence kept pointing the same way.</b> After Thursday’s close <b>Cisco</b> reported sales up <b>24%</b> to about <b>$18.5 billion</b> and called it a record quarter; <b>Applied Materials</b>, which sells the machines chip factories are built from, reported sales up about <b>53%</b> to about <b>$10.4 billion</b> with profit close to double a year ago, guided above forecasts and said it expects another record year in 2027. Those are the two most direct reads there are on whether the AI build-out is still being paid for, and both said yes. On Tuesday night CoreWeave had said the same thing, with a contracted order book more than doubled to about <b>$132 billion</b>. <b>The frame.</b> The index is about <b>2.9%</b> below its record, up about <b>10.9%</b> for the year with seven weeks left, up about <b>3.2%</b> over five sessions and about <b>0.2%</b> for November. A fall of under 3% from a record is, by this index’s own history, an ordinary thing.",
-   "bull_ko": "<b>시장은 사흘 사이에 진짜 충격 둘을 받고도 거의 움직이지 않았습니다.</b> 쿠바에 대한 군사 공격과, 대통령 스스로 위험하다고 부르는 반도체 수출 법이 합쳐서 지수에서 가져간 것은 약 <b>0.5%</b>입니다. 월요일에는 첫 15분 동안 <b>0.7%</b>까지 내렸다가 마감까지 대부분을 되찾았습니다. <b>공포 지수도 같은 말을 합니다.</b> <b>15.55</b>로, 다섯 거래일 전보다 낮습니다. <b>날짜가 박힌 위험 하나는 정말로 사라졌습니다.</b> 1월 10일에 끝날 예정이던 중국과의 관세 유예가 이제 <b>2027년 7월 10일</b>까지 갑니다. <b>그리고 좋은 한 해였습니다.</b> 지수는 2026년 들어 약 <b>8.0%</b> 올랐고 4년 연속 상승을 향해 가고 있습니다. 그렇게 되면 2007년 이후 가장 긴 연속 상승입니다.",
+   "bull_ko": "<b>사흘 연속 하락이 가져간 것은 아직 조금입니다.</b> 미국이 쿠바를 공격하고, 반도체 수출 법이 그대로 가게 되고, 연준이 금리를 더 올리는 이야기를 한 한 주에 지수가 잃은 것은 모두 합쳐 약 <b>1.3%</b>입니다. <b>공포 지수는 아직 차분한 쪽입니다.</b> <b>16.82</b>로 마쳤고, 다섯 거래일 전보다 낮습니다. <b>경제는 여전히 커지고 있습니다.</b> 연준의 기록도 그것이 이어질 것으로 보고, 위원 대부분은 성장과 일자리에 대한 위험이 양쪽으로 고르다고 봤습니다. <b>날짜가 박힌 위험 하나는 뒤로 미뤄졌습니다.</b> 중국과의 관세 유예가 이제 <b>2027년 7월 10일</b>까지 갑니다. <b>그리고 좋은 한 해였습니다.</b> 지수는 2026년 들어 약 <b>7.1%</b> 올랐고 4년 연속 상승을 향해 가고 있습니다. 그렇게 되면 2007년 이후 가장 긴 연속 상승입니다.",
    "bull_ko_dropped": "<b>시장은 가장 값비싼 회사의 최고경영자를 잃고 0.35%를 내줬습니다. 목요일에 일어난 일 가운데 가장 많은 것을 말해 주는 대목입니다.</b> 엔비디아는 약 13% 낮게 출발해 <b>4.34%</b> 하락으로 마쳤고, 지수는 첫 한 시간 동안 <b>1%</b> 가까이 내렸다가 <b>0.35%</b> 하락으로 끝났습니다. 그 한 회사에도, 그 둘레의 시장에도 저점에서 사는 쪽이 나타났습니다. <b>그리고 사업 쪽 증거는 계속 같은 방향을 가리켰습니다.</b> 목요일 장 마감 뒤 <b>시스코</b>는 매출이 <b>24%</b> 늘어 약 <b>185억 달러</b>가 됐다고 발표하며 분기 최고 기록이라고 했습니다. 반도체 공장을 짓는 데 쓰는 장비를 파는 <b>어플라이드 머티리얼즈</b>는 매출이 약 <b>53%</b> 늘어 약 <b>104억 달러</b>가 됐고 이익은 1년 전의 거의 두 배였다고 밝히며, 전망도 예상 위로 올리고 2027년에 또 한 번 최고 기록을 낼 것으로 본다고 했습니다. AI 건설에 아직 돈이 들어오고 있는지를 가장 직접적으로 보여 주는 두 수치이고, 둘 다 그렇다고 답했습니다. 화요일 밤 CoreWeave도 같은 말을 했습니다. 계약된 수주 잔고가 두 배 넘게 늘어 약 <b>1,320억 달러</b>가 됐다고 했습니다. <b>틀.</b> 지수는 기록보다 약 <b>2.9%</b> 아래, 올해 일곱 주를 남기고 약 <b>10.9%</b> 상승, 다섯 거래일로 약 <b>3.2%</b> 상승, 11월은 약 <b>0.2%</b> 상승입니다. 기록에서 3%도 안 되게 떨어진 것은 이 지수 자신의 역사로 보면 평범한 일입니다.",
-   "bear_en": "<b>The cost of money keeps creeping up.</b> The ten-year government rate finished Tuesday at about <b>5.06%</b> and touched about <b>5.10%</b> during the day. The market puts the chance of another Fed rise in January at a little over <b>80%</b>. Safe bonds that pay this much compete with every share in this index. <b>The chip law arrives on Friday and nobody knows how China will answer.</b> Beijing has threatened countermeasures, and the President says the good relationship of a week ago is “all washed away”. If China limits rare earths, the pain would not stop at chip companies. <b>Cuba may not be finished.</b> The President says talks with Havana are going well, but he has not ruled out doing more. <b>And few people are trading.</b> The last week of the year is usually the quietest, and prices can move further than the news deserves, in both directions.",
+   "bear_en": "<b>Borrowing is getting dearer, and the Fed says it is not finished.</b> Its December notes say almost all officials expect more rate rises, and most think progress on inflation has stalled. A couple were open to bigger steps than usual. The ten-year government rate closed Wednesday at about <b>5.06%</b> and jumped to about <b>5.15%</b> early on Thursday. Safe bonds that pay this much compete with every share in this index. <b>Iran is back in the news.</b> Reports say the President is weighing new strikes, and oil rose about <b>6%</b> in a few hours. Dearer fuel raises prices for everybody. <b>The chip law arrives on Friday and nobody knows how China will answer.</b> If China limits rare earths, the pain would not stop at chip companies. <b>December may end lower.</b> That would be the fourth falling month in a row. <b>And few people are trading.</b> Prices can move further than the news deserves, in both directions.",
    "bear_en_dropped": "<b>Look past the index number and Thursday was a bad day for most shares in it.</b> Only <b>123</b> of the 500 companies rose; <b>377</b> fell. Ten of the eleven parts of the market finished lower, energy the only exception. The index of smaller American companies fell <b>1.66%</b>. A market that falls a third of one per cent while three quarters of its companies go down is being held up by a handful of the largest names, which is the same narrow structure that made November 5 a 4.36% day. <b>The pressure is the interest rate, and it came back the moment it was allowed to.</b> The bond market was shut on Wednesday for Veterans Day. It reopened on Thursday and spent the session catching up with Tuesday’s hot inflation report: the ten-year government rate rose about a tenth of a point to about <b>5.10%</b> and the two-year about <b>0.15</b> of a point to about <b>4.86%</b>. A thirty-year loan to the American government now pays about <b>5.43%</b>. That is the competition every share here faces, and it got stiffer. A December rate rise is close to fully priced and a half-point is given roughly <b>one chance in eight</b>. <b>And two sets of good results were not rewarded.</b> Cisco and Applied Materials both beat forecasts after Thursday’s close, and before this morning’s bell Cisco is about <b>3%</b> lower and Applied Materials about flat. When good figures stop lifting a share price, the price is being set by something the company does not control. <b>The political question is also untouched.</b> Whether the data centres get built at the planned speed is for a Congress not seated until January, and no quarterly report answers it.",
-   "bear_ko": "<b>돈값이 계속 조금씩 오르고 있습니다.</b> 10년물 국채 금리는 화요일에 약 <b>5.06%</b>로 마쳤고 장중 약 <b>5.10%</b>까지 닿았습니다. 시장은 연준이 1월에 또 올릴 가능성을 <b>80%</b> 조금 넘게 매깁니다. 이만큼 이자를 주는 안전한 채권은 이 지수의 모든 주식과 경쟁합니다. <b>반도체 법은 금요일에 오는데, 중국이 어떻게 답할지는 아무도 모릅니다.</b> 중국은 맞대응을 예고했고, 대통령은 일주일 전의 좋은 관계가 “모두 씻겨 나갔다”고 말합니다. 중국이 희토류를 제한하면 고통은 반도체 회사에서 멈추지 않을 것입니다. <b>쿠바는 끝나지 않았을 수 있습니다.</b> 대통령은 아바나와의 대화가 잘되고 있다고 말하지만, 더 할 가능성을 닫지 않았습니다. <b>그리고 거래하는 사람이 적습니다.</b> 한 해의 마지막 주는 보통 가장 한산해서, 가격이 양쪽 모두로 소식의 크기보다 더 멀리 움직일 수 있습니다.",
+   "bear_ko": "<b>돈을 빌리는 값이 오르고 있고, 연준은 아직 끝나지 않았다고 말합니다.</b> 12월 회의 기록에는 위원 거의 모두가 금리를 더 올릴 것으로 보고, 대부분은 물가를 낮추는 일이 멈춰 섰다고 본다고 적혀 있습니다. 두어 명은 보통보다 큰 폭도 열어 두었습니다. 10년물 국채 금리는 수요일에 약 <b>5.06%</b>로 마쳤고 목요일 이른 아침 약 <b>5.15%</b>로 뛰었습니다. 이만큼 이자를 주는 안전한 채권은 이 지수의 모든 주식과 경쟁합니다. <b>이란이 다시 뉴스에 올랐습니다.</b> 대통령이 새 공격을 검토한다는 보도가 나왔고, 유가는 몇 시간 만에 약 <b>6%</b> 올랐습니다. 비싼 연료는 모두의 물가를 올립니다. <b>반도체 법은 금요일에 오는데, 중국이 어떻게 답할지는 아무도 모릅니다.</b> 중국이 희토류를 제한하면 고통은 반도체 회사에서 멈추지 않을 것입니다. <b>12월은 하락으로 끝날 수 있습니다.</b> 그렇게 되면 넉 달 연속 하락입니다. <b>그리고 거래하는 사람이 적습니다.</b> 가격이 양쪽 모두로 소식의 크기보다 더 멀리 움직일 수 있습니다.",
    "bear_ko_dropped": "<b>지수 숫자 너머를 보면 목요일은 그 안의 대부분 주식에 나쁜 하루였습니다.</b> 500개 기업 가운데 <b>123개</b>만 올랐고 <b>377개</b>가 내렸습니다. 시장 열한 부문 중 열이 하락으로 마쳤고 에너지만 예외였습니다. 미국 중소기업 지수는 <b>1.66%</b> 내렸습니다. 회사 넷 중 셋이 내리는데 지수가 0.35%만 빠진다는 것은, 가장 큰 몇몇 이름이 지수를 떠받치고 있다는 뜻입니다. 11월 5일을 4.36% 하락의 날로 만든 바로 그 좁은 구조입니다. <b>압력은 금리이고, 움직일 수 있게 되자마자 돌아왔습니다.</b> 채권 시장은 수요일 재향군인의 날로 닫혀 있었습니다. 목요일에 다시 열려 화요일의 뜨거웠던 물가 보고서를 하루 종일 따라잡았습니다. 10년물 국채 금리는 약 0.1%포인트 올라 약 <b>5.10%</b>, 2년물은 약 <b>0.15%</b>포인트 올라 약 <b>4.86%</b>가 됐습니다. 미국 정부에 30년을 빌려주면 이제 약 <b>5.43%</b>를 받습니다. 여기 모든 주식이 상대해야 하는 경쟁이고, 그 경쟁이 더 세졌습니다. 12월 금리 인상은 거의 완전히 가격에 들어갔고 0.5%포인트는 대략 <b>여덟 번에 한 번</b>으로 매겨집니다. <b>그리고 좋은 실적 둘이 보상받지 못했습니다.</b> 시스코와 어플라이드 머티리얼즈는 목요일 장 마감 뒤 둘 다 예상을 넘었는데, 오늘 아침 개장 전 시스코는 약 <b>3%</b> 하락, 어플라이드 머티리얼즈는 보합 근처입니다. 좋은 숫자가 주가를 들어 올리지 못하게 되면, 그 값은 회사가 어찌할 수 없는 다른 것이 정하고 있는 것입니다. <b>정치적 질문도 그대로입니다.</b> 데이터센터가 계획한 속도로 지어지느냐는 1월에야 들어서는 의회의 몫이고, 어떤 분기 실적도 그것에 답하지 않습니다."
   },
   "qqq": {
-   "price": "$674.72",
+   "price": "$669.63",
    "day_arrow": "▼",
-   "day_en": "−0.58% on Tuesday",
-   "day_ko": "화요일 −0.58%",
+   "day_en": "−0.75% on Wednesday",
+   "day_ko": "수요일 −0.75%",
    "day_dir": "dn",
-   "week_arrow": "▼",
-   "week_en": "≈ −0.5% over five sessions",
-   "week_ko": "다섯 거래일 동안 ≈ −0.5%",
-   "week_dir": "dn",
+   "week_arrow": "▲",
+   "week_en": "≈ +0.1% over five sessions",
+   "week_ko": "다섯 거래일 동안 ≈ +0.1%",
+   "week_dir": "up",
    "month_arrow": "▲",
-   "month_en": "≈ +2.5% so far in December",
-   "month_ko": "12월 현재까지 ≈ +2.5%",
+   "month_en": "≈ +1.7% so far in December",
+   "month_ko": "12월 현재까지 ≈ +1.7%",
    "month_dir": "up",
    "drawdown_arrow": "▼",
-   "drawdown": "≈ 11.6%",
+   "drawdown": "≈ 12.2%",
    "drawdown_dir": "dn",
-   "drawdown_fact_en": "≈ 11.6%",
-   "drawdown_fact_ko": "≈ 11.6%",
-   "take_en": "Slipping a little — still in a correction",
-   "take_ko": "조금 밀림 — 아직 조정 구간",
+   "drawdown_fact_en": "≈ 12.2%",
+   "drawdown_fact_ko": "≈ 12.2%",
+   "take_en": "Slipping, and still in a correction",
+   "take_ko": "밀리는 중이고, 아직 조정 구간",
    "take_tone": "c-neu",
    "confirmed": true,
    "derived": true,
    "stale": false,
-   "note_en": "This fund closed Tuesday at $674.72, down 0.58%, after falling 0.32% on Monday and rising 0.53% on Christmas Eve. Over the past five sessions it is down about 0.5%, and December is about 2.5% higher. It is 11.6% below its October 6 high of $762.86 and needs about 13.1% to reach it again. It sits about 21.4% above its 1-year low of $555.60, set on March 30.",
+   "note_en": "This fund closed Wednesday at $669.63, down 0.75%, after falling 0.32% on Monday and 0.58% on Tuesday. Over the past five sessions it is up about 0.1%, and December is about 1.7% higher. It is 12.2% below its October 6 high of $762.86 and needs about 13.9% to reach it again. It sits about 20.5% above its 1-year low of $555.60, set on March 30.",
    "note_en_dropped": "The fund fell 0.32% to $688.17 on the day Nvidia announced that Jensen Huang had resigned as chief executive, effective at once. That is a far smaller fall than the news suggested, and it leaves the fund about 9.8% below its record — still inside the 10% mark at which a fall starts being called a correction. Inside the fund the chip shares split: Nvidia, the largest holding, fell 4.34% after opening about 13% lower and touching its lowest price in a year, while AMD rose 5.86% and Broadcom 5.54%, which the day’s reporting attributes to an upgrade and to what the upheaval might open up for rivals. Micron fell 1.59% and Applied Materials 3.58%; Apple was little changed. The wider Nasdaq index fell 0.39% to 25,366.09, about 8% below its October record close. The real pressure came from the bond market, which reopened after Wednesday’s Veterans Day holiday and pushed the ten-year government rate to about 5.10%; these hundred companies are valued on profits that arrive years from now, and that rate is what converts them into a price today. After the close, Cisco beat with sales up 24% and called it a record quarter, and Applied Materials beat with sales up about 53% and guided above forecasts. Nvidia, the largest holding, reports on Tuesday, November 17, with an interim chief executive presenting.",
-   "note_ko": "이 펀드는 화요일에 674.72달러로 마쳐 0.58% 내렸습니다. 월요일에는 0.32% 내렸고 크리스마스 이브에는 0.53% 올랐습니다. 지난 다섯 거래일로는 약 0.5% 내렸고 12월은 약 2.5% 높습니다. 10월 6일 고점 762.86달러보다 11.6% 아래이고, 거기에 다시 닿으려면 약 13.1%가 필요합니다. 3월 30일에 찍은 1년 저점 555.60달러보다는 약 21.4% 위입니다.",
+   "note_ko": "이 펀드는 수요일에 669.63달러로 마쳐 0.75% 내렸습니다. 월요일에는 0.32%, 화요일에는 0.58% 내렸습니다. 지난 다섯 거래일로는 약 0.1% 올랐고 12월은 약 1.7% 높습니다. 10월 6일 고점 762.86달러보다 12.2% 아래이고, 거기에 다시 닿으려면 약 13.9%가 필요합니다. 3월 30일에 찍은 1년 저점 555.60달러보다는 약 20.5% 위입니다.",
    "note_ko_dropped": "펀드는 0.32% 내려 688.17달러가 됐습니다. 엔비디아가 젠슨 황의 최고경영자직 사임을 즉시 효력으로 발표한 날입니다. 소식에 비하면 훨씬 작은 하락이고, 덕분에 펀드는 기록보다 약 9.8% 아래에 남았습니다. 하락을 조정이라 부르기 시작하는 10% 선 안쪽입니다. 펀드 안에서 반도체 주식은 갈렸습니다. 가장 큰 보유 종목인 엔비디아는 약 13% 낮게 출발해 1년 사이 가장 낮은 값에 닿은 뒤 4.34% 내렸고, AMD는 5.86%, 브로드컴은 5.54% 올랐습니다. 그날 보도들은 이를 한 증권사의 투자의견 상향과, 이번 혼란이 경쟁사에 열어 줄 수 있는 틈에 돌립니다. 마이크론은 1.59%, 어플라이드 머티리얼즈는 3.58% 내렸고, 애플은 거의 움직이지 않았습니다. 더 넓은 나스닥 지수는 0.39% 내려 25,366.09가 됐고, 10월 최고 종가보다 약 8% 아래입니다. 진짜 압력은 채권 시장에서 왔습니다. 수요일 재향군인의 날 휴일 뒤 다시 열려 10년물 국채 금리를 약 5.10%로 밀어 올렸습니다. 이 백 개 회사는 몇 년 뒤에 들어올 이익으로 값이 매겨지고, 그 금리가 그것을 오늘의 가격으로 바꾸는 장치입니다. 장 마감 뒤 시스코는 매출 24% 증가로 예상을 넘으며 분기 최고 기록이라고 했고, 어플라이드 머티리얼즈는 매출 약 53% 증가로 예상을 넘고 전망도 예상 위로 올렸습니다. 가장 큰 보유 종목인 엔비디아는 11월 17일 화요일에 임시 최고경영자가 설명하는 실적을 발표합니다.",
    "ticker": "QQQ",
    "name_en": "The 100 biggest tech companies",
    "name_ko": "가장 큰 기술 기업 100개",
-   "week_fact_en": "down ≈ 0.5% — in the middle of the five",
-   "week_fact_ko": "≈ 0.5% 하락 — 다섯 중 가운데",
+   "week_fact_en": "up ≈ 0.1% — as good as unchanged",
+   "week_fact_ko": "≈ 0.1% 상승 — 사실상 제자리",
    "news_en": [
+    {
+     "dt": "Dec 30",
+     "tx": "Fell <b>0.75%</b> to <b>$669.63</b>, a third fall in a row. <b>Nvidia −2.5%</b>, <b>Meta −2.3%</b> and <b>Micron −2.0%</b> pulled it down. <b>Online-security companies went the other way</b>, with <b>CrowdStrike +3.4%</b>, a day after Google reported stolen AI code"
+    },
     {
      "dt": "Dec 29",
      "tx": "Fell <b>0.58%</b> to <b>$674.72</b>, more than the wider market. <b>Micron −4.5%</b>, <b>Nvidia −1.2%</b> and <b>Alphabet −1.6%</b>, the last after Google said an intruder copied code from two of its AI models. <b>Higher interest rates</b> added to it"
@@ -213,13 +217,13 @@
     {
      "dt": "Dec 24",
      "tx": "Rose <b>0.53%</b> to <b>$680.84</b> in a <b>half-day session</b>. Most of the biggest names rose and <b>the chip index slipped</b>, on the day the President told NBC News he planned to sign the export bill — a plan he dropped three days later"
-    },
-    {
-     "dt": "Dec 23",
-     "tx": "Rose <b>1.21%</b> to <b>$677.26</b>, with <b>Nvidia +4.36%</b> doing much of it. It rose through a <b>hotter-than-expected inflation reading</b>, helped by the <b>longer tariff truce with China</b>"
     }
    ],
    "news_ko": [
+    {
+     "dt": "12월 30일",
+     "tx": "<b>0.75%</b> 내려 <b>669.63달러</b>. 사흘 연속 하락입니다. <b>엔비디아 −2.5%</b>, <b>메타 −2.3%</b>, <b>마이크론 −2.0%</b>가 끌어내렸습니다. 구글이 AI 코드를 도난당했다고 밝힌 다음 날 <b>온라인 보안 회사들은 반대로 갔고</b>, <b>크라우드스트라이크는 3.4% 올랐습니다</b>"
+    },
     {
      "dt": "12월 29일",
      "tx": "<b>0.58%</b> 내려 <b>674.72달러</b>. 시장 전체보다 더 내렸습니다. <b>마이크론 −4.5%</b>, <b>엔비디아 −1.2%</b>, <b>알파벳 −1.6%</b>입니다. 알파벳은 구글이 AI 모델 둘의 코드를 침입자가 복사해 갔다고 밝힌 뒤였습니다. <b>오른 금리</b>도 보탰습니다"
@@ -231,15 +235,11 @@
     {
      "dt": "12월 24일",
      "tx": "<b>반나절 장</b>에서 <b>0.53%</b> 올라 <b>680.84달러</b>. 가장 큰 회사들은 대부분 올랐고 <b>반도체 지수는 밀렸습니다</b>. 대통령이 NBC 뉴스에 수출 법안에 서명할 생각이라고 말한 날이고, 사흘 뒤 그 계획을 거뒀습니다"
-    },
-    {
-     "dt": "12월 23일",
-     "tx": "<b>1.21%</b> 올라 <b>677.26달러</b>. <b>4.36% 오른 엔비디아</b>가 큰 몫을 했습니다. <b>예상보다 뜨거운 물가 수치</b>를 뚫고 올랐고, <b>길어진 중국과의 관세 유예</b>가 도왔습니다"
     }
    ],
-   "verdict_en": "<b>What I'd watch first: how China answers on or after Friday.</b> The <b>Export Controls Modernization Act</b> becomes law on <b>January 1</b> without the President's signature. The question that hung over this fund last week — will he sign it? — is settled. The new question is what Beijing does back, and there is no date for that. <b>Then the Fed's notes, on Wednesday at 11 in the morning Pacific time.</b> Higher rates press hardest on the kind of company this fund holds. <b>Then a February date.</b> On <b>February 9</b> the heads of Google, Meta, OpenAI, Anthropic and SpaceX are due to answer questions from a House committee about rules for AI. <b>The standing fact.</b> The fund is <b>≈ 11.6%</b> below its October high and needs about <b>13.1%</b> to get back there. A calm week does not change that.",
+   "verdict_en": "<b>What I'd watch first: the ten-year government rate.</b> It jumped to about <b>5.15%</b> early on Thursday, after reports that the President is weighing new strikes on Iran sent oil up. Higher rates press hardest on the kind of company this fund holds. <b>Then how China answers on or after Friday.</b> The <b>Export Controls Modernization Act</b> becomes law on <b>January 1</b> without the President's signature. Beijing has promised to respond, and there is no date for that. <b>Then January 26 and 27, the Fed's next meeting.</b> The market puts the chance of another rise at about <b>85%</b>. <b>Then a February date.</b> On <b>February 9</b> the heads of Google, Meta, OpenAI, Anthropic and SpaceX are due to answer questions from a House committee about rules for AI. <b>The standing fact.</b> The fund is <b>≈ 12.2%</b> below its October high and needs about <b>13.9%</b> to get back there.",
    "verdict_en_dropped": "<b>What I’d watch first: whether this fund can keep holding the 10% line while the interest rate climbs.</b> It is about <b>9.8%</b> below its record, back inside that mark after being <b>11.5%</b> below on Tuesday — and it held there on a day its largest holding lost its chief executive. That is the test, and so far it is passing it. <b>Factory-gate prices this morning at 5:30 Pacific time</b> are the next push on the rate, and the Fed decides on <b>December 9</b>. <b>Then the results.</b> <b>Nvidia on Tuesday, November 17</b>, after the close — the largest holding here, presented by an interim chief executive five days after the permanent one resigned. Cisco and Applied Materials already beat after Thursday’s close, so the demand question has two fresh answers and both were yes; what they did not answer is why good figures are not lifting the share prices. <b>What would change my reading.</b> If the rate eases and these hundred companies keep reporting growth like Applied Materials’ <b>53%</b>, the discount is doing the work rather than the business. If the rate keeps climbing, it will not matter what they report. Nobody can tell you which. <b>The warning that does not change:</b> Nvidia is the heaviest share here and also sits in SPX and inside SOXL, so trouble in one company reaches most of this page at once.",
-   "verdict_ko": "<b>먼저 볼 것: 금요일이나 그 뒤에 중국이 어떻게 답하느냐입니다.</b> <b>수출통제현대화법</b>이 대통령 서명 없이 <b>1월 1일</b>에 법이 됩니다. 지난주 이 펀드 위에 걸려 있던 질문, 곧 그가 서명할 것인가는 정리됐습니다. 새 질문은 중국이 무엇으로 맞서느냐이고, 거기에는 날짜가 없습니다. <b>그다음 수요일 서부 시각 오전 11시에 나오는 연준 회의 기록입니다.</b> 금리가 높아지면 이 펀드가 담은 종류의 회사가 가장 세게 눌립니다. <b>그다음 2월의 날짜 하나입니다.</b> <b>2월 9일</b>에 구글, 메타, OpenAI, Anthropic, SpaceX의 대표들이 하원 위원회에서 AI 규칙에 대한 질문에 답할 예정입니다. <b>변하지 않는 사실 하나.</b> 이 펀드는 10월 고점보다 <b>≈ 11.6%</b> 아래이고 돌아가려면 약 <b>13.1%</b>가 필요합니다. 차분한 한 주가 그것을 바꾸지는 않습니다.",
+   "verdict_ko": "<b>먼저 볼 것: 10년물 국채 금리입니다.</b> 대통령이 이란에 대한 새 공격을 검토한다는 보도에 유가가 오르면서, 목요일 이른 아침 약 <b>5.15%</b>로 뛰었습니다. 금리가 높아지면 이 펀드가 담은 종류의 회사가 가장 세게 눌립니다. <b>그다음 금요일이나 그 뒤에 중국이 어떻게 답하느냐입니다.</b> <b>수출통제현대화법</b>이 대통령 서명 없이 <b>1월 1일</b>에 법이 됩니다. 중국은 대응하겠다고 약속했고, 거기에는 날짜가 없습니다. <b>그다음 1월 26일과 27일, 연준의 다음 회의입니다.</b> 시장은 또 올릴 가능성을 약 <b>85%</b>로 매깁니다. <b>그다음 2월의 날짜 하나입니다.</b> <b>2월 9일</b>에 구글, 메타, OpenAI, Anthropic, SpaceX의 대표들이 하원 위원회에서 AI 규칙에 대한 질문에 답할 예정입니다. <b>변하지 않는 사실 하나.</b> 이 펀드는 10월 고점보다 <b>≈ 12.2%</b> 아래이고 돌아가려면 약 <b>13.9%</b>가 필요합니다.",
    "verdict_ko_dropped": "<b>제가 먼저 볼 것: 금리가 오르는 동안 이 펀드가 10% 선을 계속 지킬 수 있는지입니다.</b> 기록보다 약 <b>9.8%</b> 아래이고, 화요일에 <b>11.5%</b> 아래였다가 그 선 안쪽으로 돌아왔습니다 — 그리고 가장 큰 보유 종목이 최고경영자를 잃은 날에도 그 자리를 지켰습니다. 그것이 시험이고, 지금까지는 통과하고 있습니다. <b>오늘 아침 서부 시각 5시 30분의 생산자 물가</b>가 금리를 미는 다음 힘이고, 연준은 <b>12월 9일</b>에 결정합니다. <b>그다음은 실적입니다.</b> <b>11월 17일 화요일</b> 장 마감 뒤 엔비디아 — 여기서 가장 큰 보유 종목이고, 정식 최고경영자가 사임한 지 닷새 만에 임시 최고경영자가 설명합니다. 시스코와 어플라이드 머티리얼즈는 목요일 장 마감 뒤 이미 예상을 넘었으니, 수요 질문에는 새 답이 둘 생겼고 둘 다 그렇다였습니다. 다만 좋은 숫자가 왜 주가를 들어 올리지 못하는지는 답해 주지 않았습니다. <b>제 생각을 바꿀 것.</b> 금리가 누그러지고 이 백 개 회사가 어플라이드 머티리얼즈의 <b>53%</b> 같은 성장을 계속 내놓는다면, 값을 누르고 있는 것은 사업이 아니라 할인입니다. 금리가 계속 오르면 무엇을 발표하든 상관없어집니다. 어느 쪽일지는 아무도 말해 줄 수 없습니다. <b>달라지지 않는 경고:</b> 엔비디아는 여기서 가장 무거운 종목이면서 SPX 안에도, SOXL 안에도 있습니다. 한 회사의 문제가 이 페이지 대부분에 한꺼번에 닿습니다.",
    "base": {
     "high_1y": 762.86,
@@ -247,8 +247,8 @@
    },
    "facts": [
     {
-     "en": "The past five sessions, December 21 to December 29",
-     "ko": "지난 다섯 거래일, 12월 21일~29일",
+     "en": "The past five sessions, December 22 to December 30",
+     "ko": "지난 다섯 거래일, 12월 22일~30일",
      "field": "week_fact"
     },
     {
@@ -267,55 +267,59 @@
      "auto": "range"
     }
    ],
-   "plain_en": "This fund holds the 100 largest companies on the Nasdaq exchange — the technology-heavy end of the market, in one line. <b>On Tuesday it fell 0.58%</b> to <b>$674.72</b>, more than the wider market did. <b>Two groups pulled it down.</b> The chip companies fell, led by <b>Micron, −4.5%</b>. And <b>Alphabet fell 1.6%</b> after Google said an intruder had copied code from two of its AI models over Christmas. <b>Rising interest rates did not help.</b> These companies are priced on profits that are years away, and the ten-year government rate is now about <b>5.06%</b>. <b>Over five sessions the fund is ≈ 0.5% lower</b>, and December is still <b>≈ 2.5% higher</b>. It remains <b>≈ 11.6%</b> below its October 6 high of <b>$762.86</b>, a big enough gap to be called a correction.",
+   "plain_en": "This fund holds the 100 largest companies on the Nasdaq exchange — the technology-heavy end of the market, in one line. <b>On Wednesday it fell 0.75%</b> to <b>$669.63</b>, a third fall in a row. <b>The big names pulled it down:</b> <b>Nvidia −2.5%</b>, <b>Meta −2.3%</b>, <b>Micron −2.0%</b>, <b>Apple −1.0%</b>. <b>One group rose.</b> Companies that sell online security gained, a day after Google said an intruder had copied code from two of its AI models. <b>Interest rates matter more here than elsewhere.</b> These companies are priced on profits that are years away, and the Fed's December notes said almost all its officials expect rates to go higher. <b>Over five sessions the fund is almost unchanged, ≈ 0.1% higher</b>, and December is still <b>≈ 1.7% higher</b>. It remains <b>≈ 12.2%</b> below its October 6 high of <b>$762.86</b>, a big enough gap to be called a correction.",
    "plain_en_dropped": "This fund holds the hundred largest companies on the Nasdaq exchange, which in practice means the big technology names. <b>On Thursday it fell 0.32% to $688.17, on the day Nvidia said its chief executive had resigned.</b> That is a much smaller fall than the news would suggest, and it keeps the fund about <b>9.8%</b> below its record — still inside the <b>10%</b> mark at which a fall starts being called a correction. <b>Inside the fund the chip shares split in two:</b> Nvidia, the largest holding, fell <b>4.34%</b>, while AMD rose <b>5.86%</b> and Broadcom <b>5.54%</b> on what the upheaval might open up for Nvidia’s rivals. The pressure that did the real work was the bond market, which reopened after Wednesday’s holiday and pushed the ten-year government rate to about <b>5.10%</b>. These hundred companies are valued on profits that arrive years from now, and the interest rate is what turns those distant profits into a price today. The fund is about <b>24.7%</b> above its 1-year low and about <b>0.3%</b> lower for November.",
-   "plain_ko": "이 펀드는 나스닥 거래소에서 가장 큰 100개 회사를 담습니다. 시장에서 기술 쪽으로 기운 끝을 한 줄로 보는 것입니다. <b>화요일에 0.58% 내려</b> <b>674.72달러</b>가 됐고, 시장 전체보다 더 내렸습니다. <b>두 묶음이 끌어내렸습니다.</b> 반도체 회사들이 내렸고 그 앞에 <b>4.5% 내린 마이크론</b>이 있었습니다. 그리고 구글이 크리스마스 동안 침입자가 AI 모델 둘의 코드를 복사해 갔다고 밝힌 뒤 <b>알파벳이 1.6% 내렸습니다</b>. <b>오르는 금리도 도움이 되지 않았습니다.</b> 이 회사들은 몇 년 뒤의 이익으로 값이 매겨지는데, 10년물 국채 금리가 이제 약 <b>5.06%</b>입니다. <b>다섯 거래일로는 ≈ 0.5% 내렸고</b>, 12월은 여전히 <b>≈ 2.5% 높습니다</b>. 10월 6일 고점 <b>762.86달러</b>보다 <b>≈ 11.6%</b> 아래여서, 아직 조정이라 부를 만한 차이입니다.",
+   "plain_ko": "이 펀드는 나스닥 거래소에서 가장 큰 100개 회사를 담습니다. 시장에서 기술 쪽으로 기운 끝을 한 줄로 보는 것입니다. <b>수요일에 0.75% 내려</b> <b>669.63달러</b>가 됐고, 사흘 연속 하락입니다. <b>큰 회사들이 끌어내렸습니다.</b> <b>엔비디아 −2.5%</b>, <b>메타 −2.3%</b>, <b>마이크론 −2.0%</b>, <b>애플 −1.0%</b>입니다. <b>오른 묶음도 하나 있습니다.</b> 구글이 침입자가 AI 모델 둘의 코드를 복사해 갔다고 밝힌 다음 날, 온라인 보안을 파는 회사들이 올랐습니다. <b>금리는 다른 곳보다 여기서 더 중요합니다.</b> 이 회사들은 몇 년 뒤의 이익으로 값이 매겨지는데, 연준의 12월 기록은 위원 거의 모두가 금리가 더 오를 것으로 본다고 적었습니다. <b>다섯 거래일로는 ≈ 0.1% 올라 거의 제자리이고</b>, 12월은 여전히 <b>≈ 1.7% 높습니다</b>. 10월 6일 고점 <b>762.86달러</b>보다 <b>≈ 12.2%</b> 아래여서, 아직 조정이라 부를 만한 차이입니다.",
    "plain_ko_dropped": "이 펀드는 나스닥 거래소에서 가장 큰 백 개 회사를 담습니다. 실제로는 큰 기술 기업들이라는 뜻입니다. <b>목요일에는 0.32% 내려 688.17달러가 됐습니다. 엔비디아가 최고경영자의 사임을 발표한 날입니다.</b> 소식에 비하면 훨씬 작은 하락이고, 덕분에 펀드는 기록보다 약 <b>9.8%</b> 아래를 지켰습니다. 하락을 ‘조정’이라 부르기 시작하는 <b>10%</b> 선 안쪽입니다. <b>펀드 안에서 반도체 주식은 둘로 갈렸습니다.</b> 가장 큰 보유 종목인 엔비디아는 <b>4.34%</b> 내렸고, AMD는 <b>5.86%</b>, 브로드컴은 <b>5.54%</b> 올랐습니다. 이번 혼란이 엔비디아 경쟁사에 열어 줄 수 있는 틈 때문입니다. 진짜로 일을 한 압력은 채권 시장이었습니다. 수요일 휴일 뒤 다시 열려 10년물 국채 금리를 약 <b>5.10%</b>로 밀어 올렸습니다. 이 백 개 회사는 몇 년 뒤에 들어올 이익으로 값이 매겨지고, 금리는 그 먼 이익을 오늘의 가격으로 바꾸는 장치입니다. 펀드는 1년 최저가보다 약 <b>24.7%</b> 위이고, 11월 들어 약 <b>0.3%</b> 내려 있습니다.",
-   "bull_en": "<b>The bad news on chips is out in the open, and the fund is still up for the month.</b> Congress passed the export law, the President is letting it through, and December is still <b>≈ 2.5% higher</b>. On Monday, the first session after his announcement, the chip shares opened lower and finished higher. <b>The tariff truce with China holds until July 10, 2027.</b> That is six months more room for companies that sell there. <b>Customers are still ordering.</b> <b>Micron</b> reported record quarterly sales of <b>$63.61 billion</b>; <b>Broadcom</b> sold <b>$22.3 billion</b> of AI chips in a quarter, up <b>245%</b>. <b>And not everything here is a chip company.</b> On Tuesday <b>Cisco</b> rose about <b>2%</b> to a record, on demand for the equipment that connects AI computers.",
+   "bull_en": "<b>The bad news on chips is out in the open, and the fund is still up for the month.</b> Congress passed the export law, the President is letting it through, and December is still <b>≈ 1.7% higher</b>, while the wider market is slightly lower. <b>The tariff truce with China holds until July 10, 2027.</b> That is six months more room for companies that sell there. <b>Customers are still ordering.</b> <b>Micron</b> reported record quarterly sales of <b>$63.61 billion</b>; <b>Broadcom</b> sold <b>$22.3 billion</b> of AI chips in a quarter, up <b>245%</b>. <b>And not everything here is a chip company.</b> On Wednesday <b>CrowdStrike</b>, <b>Fortinet</b> and <b>Palo Alto Networks</b>, which sell protection against hackers, each rose about <b>3%</b> while most of the market fell.",
    "bull_en_dropped": "<b>The fund lost its largest holding’s chief executive and gave up a third of one per cent.</b> Nvidia opened about 13% lower and closed down <b>4.34%</b>; the fund closed down <b>0.32%</b> and stayed inside the <b>10%</b> line, about <b>9.8%</b> below its record. A month ago a shock of that size in that share would have taken the whole fund down with it. On Thursday the rest of the hundred held, and two of them — <b>AMD, up 5.86%</b>, and <b>Broadcom, up 5.54%</b> — went up on it. <b>The business evidence arrived after the close and was good.</b> <b>Cisco</b>, which sells the networking gear data centres are wired with, reported sales up <b>24%</b> to about <b>$18.5 billion</b> and called it a record quarter. <b>Applied Materials</b>, which sells the machines chip factories are built from, reported sales up about <b>53%</b> with profit close to double a year ago, guided above forecasts and said it expects another record year in 2027. Both are held in this fund, and both are direct reads on whether the AI build-out is still being paid for. CoreWeave said the same thing on Tuesday night with an order book more than doubled to about <b>$132 billion</b>. <b>The frame.</b> The fund is about <b>24.7%</b> above its 1-year low and about <b>6.4%</b> higher over five sessions, having been <b>11.5%</b> below its record as recently as Tuesday.",
-   "bull_ko": "<b>반도체에 대한 나쁜 소식은 이미 드러났고, 펀드는 이달 여전히 플러스입니다.</b> 의회가 수출 법을 통과시켰고 대통령은 그대로 두기로 했는데, 12월은 아직 <b>≈ 2.5% 높습니다</b>. 그의 발표 뒤 첫 장이던 월요일에 반도체 주식은 낮게 출발해 높게 마쳤습니다. <b>중국과의 관세 유예는 2027년 7월 10일까지 이어집니다.</b> 그곳에 파는 회사들에게 여섯 달의 여유가 더 생긴 것입니다. <b>고객은 여전히 주문하고 있습니다.</b> <b>마이크론</b>은 분기 매출 <b>636억 1천만 달러</b>로 최고 기록을 냈고, <b>브로드컴</b>은 한 분기에 AI 반도체를 <b>223억 달러</b>어치 팔아 <b>245%</b> 늘었습니다. <b>그리고 여기 있는 것이 모두 반도체 회사는 아닙니다.</b> 화요일에 <b>시스코</b>는 AI 컴퓨터를 잇는 장비 수요에 약 <b>2%</b> 올라 최고가를 기록했습니다.",
+   "bull_ko": "<b>반도체에 대한 나쁜 소식은 이미 드러났고, 펀드는 이달 여전히 플러스입니다.</b> 의회가 수출 법을 통과시켰고 대통령은 그대로 두기로 했는데, 시장 전체가 조금 내린 12월에 이 펀드는 아직 <b>≈ 1.7% 높습니다</b>. <b>중국과의 관세 유예는 2027년 7월 10일까지 이어집니다.</b> 그곳에 파는 회사들에게 여섯 달의 여유가 더 생긴 것입니다. <b>고객은 여전히 주문하고 있습니다.</b> <b>마이크론</b>은 분기 매출 <b>636억 1천만 달러</b>로 최고 기록을 냈고, <b>브로드컴</b>은 한 분기에 AI 반도체를 <b>223억 달러</b>어치 팔아 <b>245%</b> 늘었습니다. <b>그리고 여기 있는 것이 모두 반도체 회사는 아닙니다.</b> 수요일에 시장 대부분이 내리는 동안, 해커를 막는 제품을 파는 <b>크라우드스트라이크</b>, <b>포티넷</b>, <b>팔로알토 네트웍스</b>는 각각 약 <b>3%</b> 올랐습니다.",
    "bull_ko_dropped": "<b>펀드는 가장 큰 보유 종목의 최고경영자를 잃고 0.32%를 내줬습니다.</b> 엔비디아는 약 13% 낮게 출발해 <b>4.34%</b> 하락으로 마쳤는데, 펀드는 <b>0.32%</b> 하락으로 마쳐 <b>10%</b> 선 안쪽을 지켰고 기록보다 약 <b>9.8%</b> 아래입니다. 한 달 전이었다면 그 종목에 그만한 충격이 오면 펀드 전체가 함께 끌려 내려갔을 것입니다. 목요일에는 나머지 아흔아홉이 버텼고, 그중 둘 — <b>AMD는 5.86%</b>, <b>브로드컴은 5.54%</b> — 은 오히려 올랐습니다. <b>사업 쪽 증거는 장 마감 뒤에 나왔고 좋았습니다.</b> 데이터센터를 연결하는 통신 장비를 파는 <b>시스코</b>는 매출이 <b>24%</b> 늘어 약 <b>185억 달러</b>가 됐다고 발표하며 분기 최고 기록이라고 했습니다. 반도체 공장을 짓는 장비를 파는 <b>어플라이드 머티리얼즈</b>는 매출이 약 <b>53%</b> 늘고 이익은 1년 전의 거의 두 배라고 밝히며, 전망도 예상 위로 올리고 2027년에 또 한 번 최고 기록을 낼 것으로 본다고 했습니다. 둘 다 이 펀드에 담겨 있고, 둘 다 AI 건설에 아직 돈이 들어오는지를 직접 보여 주는 수치입니다. CoreWeave도 화요일 밤 수주 잔고가 두 배 넘게 늘어 약 <b>1,320억 달러</b>가 됐다며 같은 말을 했습니다. <b>틀.</b> 펀드는 1년 최저가보다 약 <b>24.7%</b> 위이고 다섯 거래일로 약 <b>6.4%</b> 올랐습니다. 불과 화요일만 해도 기록보다 <b>11.5%</b> 아래였습니다.",
-   "bear_en": "<b>This fund has been in a correction since the autumn, and it slipped again this week.</b> It is <b>≈ 11.6%</b> below its October high. It fell on both sessions since Christmas, each time by more than the wider market. <b>China's answer is still to come.</b> Beijing has threatened countermeasures against the chip law. Many companies in this fund sell to China, build there, or need materials from there. <b>Interest rates are pushing the wrong way.</b> The ten-year government rate is about <b>5.06%</b>, and eight of the Fed's 19 officials expected three more rises in 2027. <b>And competition is growing.</b> Tuesday's fall in memory-chip shares was put down to worries about <b>CXMT</b>, a Chinese maker that is catching up.",
+   "bear_en": "<b>This fund has been in a correction since the autumn, and it has now fallen three times in a row.</b> It is <b>≈ 12.2%</b> below its October high. <b>Interest rates are pushing the wrong way.</b> The ten-year government rate jumped to about <b>5.15%</b> early on Thursday. The Fed's December notes say almost all its officials expect more rises. They also say that building AI data centres is itself pushing up prices, so this fund's best customers are part of the problem the Fed is fighting. <b>China's answer is still to come.</b> Beijing has promised countermeasures against the chip law. Many companies in this fund sell to China, build there, or need materials from there. <b>And competition is growing.</b> Memory-chip shares fell on Tuesday and again on Wednesday, with worries about <b>CXMT</b>, a Chinese maker that is catching up.",
    "bear_en_dropped": "<b>The interest rate is the thing that prices this fund, and on Thursday it went the wrong way.</b> The bond market was shut on Wednesday for Veterans Day; it reopened on Thursday and spent the day catching up with Tuesday’s hot inflation report. The ten-year government rate rose about a tenth of a point to about <b>5.10%</b>, the two-year about <b>0.15</b> of a point to about <b>4.86%</b>, and a thirty-year loan to the American government now pays about <b>5.43%</b>. These hundred companies are valued on profits that arrive years from now, so a higher rate makes those distant profits worth less today. That is the mechanism, and nothing about Thursday eased it. A December rate rise is close to fully priced and a half-point is given roughly <b>one chance in eight</b>. <b>Good results stopped being rewarded.</b> Cisco and Applied Materials, both held here, beat forecasts after Thursday’s close; before this morning’s bell Cisco is about <b>3%</b> lower and Applied Materials about flat. <b>And the largest holding has an open question at the top of it.</b> Nvidia’s chief executive resigned on Thursday, effective at once, with the finance chief standing in and no permanent successor named. Nvidia is the heaviest share in this fund, it reports on <b>Tuesday, November 17</b> with an interim chief presenting, and three House committees have summoned Huang for a closed-door interview on <b>December 1</b>. The fund is about <b>9.8%</b> below its record and about <b>0.3%</b> lower for November — the five-day figure of about <b>+6.4%</b> only looks that good because it is measured from November 5, the worst day of the year.",
-   "bear_ko": "<b>이 펀드는 가을부터 조정 구간에 있고, 이번 주에 다시 밀렸습니다.</b> 10월 고점보다 <b>≈ 11.6%</b> 아래입니다. 크리스마스 뒤 두 거래일 모두 내렸고, 두 번 다 시장 전체보다 더 내렸습니다. <b>중국의 답은 아직 오지 않았습니다.</b> 중국은 반도체 법에 맞대응하겠다고 했습니다. 이 펀드의 많은 회사가 중국에 팔거나, 거기서 만들거나, 거기서 나는 재료가 필요합니다. <b>금리는 불리한 쪽으로 밀고 있습니다.</b> 10년물 국채 금리는 약 <b>5.06%</b>이고, 연준 위원 19명 가운데 여덟 명은 2027년에 세 번 더 올릴 것으로 봤습니다. <b>그리고 경쟁이 커지고 있습니다.</b> 화요일 메모리 반도체 주식의 하락은 뒤쫓아 오는 중국 업체 <b>CXMT</b>에 대한 걱정 때문이라고 전해졌습니다.",
+   "bear_ko": "<b>이 펀드는 가을부터 조정 구간에 있고, 이제 사흘 연속 내렸습니다.</b> 10월 고점보다 <b>≈ 12.2%</b> 아래입니다. <b>금리는 불리한 쪽으로 밀고 있습니다.</b> 10년물 국채 금리는 목요일 이른 아침 약 <b>5.15%</b>로 뛰었습니다. 연준의 12월 기록은 위원 거의 모두가 금리를 더 올릴 것으로 본다고 적었습니다. AI 데이터센터를 짓는 일 자체가 물가를 밀어 올린다고도 적었습니다. 이 펀드의 가장 좋은 고객들이 연준이 싸우는 문제의 일부인 셈입니다. <b>중국의 답은 아직 오지 않았습니다.</b> 중국은 반도체 법에 맞대응하겠다고 약속했습니다. 이 펀드의 많은 회사가 중국에 팔거나, 거기서 만들거나, 거기서 나는 재료가 필요합니다. <b>그리고 경쟁이 커지고 있습니다.</b> 메모리 반도체 주식은 화요일에 이어 수요일에도 내렸고, 뒤쫓아 오는 중국 업체 <b>CXMT</b>에 대한 걱정이 있습니다.",
    "bear_ko_dropped": "<b>이 펀드의 값을 정하는 것은 금리이고, 목요일에 그것이 나쁜 쪽으로 움직였습니다.</b> 채권 시장은 수요일 재향군인의 날로 닫혀 있었습니다. 목요일에 다시 열려 화요일의 뜨거웠던 물가 보고서를 하루 종일 따라잡았습니다. 10년물 국채 금리는 약 0.1%포인트 올라 약 <b>5.10%</b>, 2년물은 약 <b>0.15%</b>포인트 올라 약 <b>4.86%</b>가 됐고, 미국 정부에 30년을 빌려주면 이제 약 <b>5.43%</b>를 받습니다. 이 백 개 회사는 몇 년 뒤에 들어올 이익으로 값이 매겨지니, 금리가 높아지면 그 먼 이익의 오늘 가치가 줄어듭니다. 그것이 구조이고, 목요일에 그것을 덜어 준 일은 없었습니다. 12월 금리 인상은 거의 완전히 가격에 들어갔고 0.5%포인트는 대략 <b>여덟 번에 한 번</b>으로 매겨집니다. <b>좋은 실적이 보상받지 못하게 됐습니다.</b> 여기 담긴 시스코와 어플라이드 머티리얼즈는 목요일 장 마감 뒤 둘 다 예상을 넘었는데, 오늘 아침 개장 전 시스코는 약 <b>3%</b> 하락, 어플라이드 머티리얼즈는 보합 근처입니다. <b>그리고 가장 큰 보유 종목의 맨 위에 답이 없는 질문이 있습니다.</b> 엔비디아 최고경영자가 목요일 즉시 효력으로 사임했고, 재무 책임자가 대신 서 있으며, 정식 후임자는 정해지지 않았습니다. 엔비디아는 이 펀드에서 가장 무거운 종목이고, <b>11월 17일 화요일</b>에 임시 최고경영자가 설명하는 실적을 내며, 하원 위원회 세 곳은 황을 <b>12월 1일</b> 비공개 면담에 소환했습니다. 펀드는 기록보다 약 <b>9.8%</b> 아래, 11월 들어 약 <b>0.3%</b> 하락입니다. 다섯 거래일 수치 약 <b>+6.4%</b>가 그렇게 좋아 보이는 것은 올해 최악의 날이었던 11월 5일에서 재기 때문입니다.",
    "bear_note": ""
   },
   "nvda": {
-   "price": "$140.11",
+   "price": "$136.67",
    "day_arrow": "▼",
-   "day_en": "−1.23% on Tuesday",
-   "day_ko": "화요일 −1.23%",
+   "day_en": "−2.46% on Wednesday",
+   "day_ko": "수요일 −2.46%",
    "day_dir": "dn",
-   "week_arrow": "▼",
-   "week_en": "≈ −0.9% over five sessions",
-   "week_ko": "다섯 거래일 동안 ≈ −0.9%",
-   "week_dir": "dn",
+   "week_arrow": "▲",
+   "week_en": "≈ +1.3% over five sessions",
+   "week_ko": "다섯 거래일 동안 ≈ +1.3%",
+   "week_dir": "up",
    "month_arrow": "▼",
-   "month_en": "≈ −8.2% so far in December",
-   "month_ko": "12월 현재까지 ≈ −8.2%",
+   "month_en": "≈ −10.4% so far in December",
+   "month_ko": "12월 현재까지 ≈ −10.4%",
    "month_dir": "dn",
    "drawdown_arrow": "▼",
-   "drawdown": "≈ 42.4%",
+   "drawdown": "≈ 43.8%",
    "drawdown_dir": "dn",
-   "drawdown_fact_en": "≈ 42.4%",
-   "drawdown_fact_ko": "≈ 42.4%",
-   "take_en": "Quieter, but still far below its high",
-   "take_ko": "잠잠해졌지만 고점보다 한참 아래",
-   "take_tone": "c-neu",
+   "drawdown_fact_en": "≈ 43.8%",
+   "drawdown_fact_ko": "≈ 43.8%",
+   "take_en": "Falling again, far below its high",
+   "take_ko": "다시 하락, 고점보다 한참 아래",
+   "take_tone": "c-neg",
    "confirmed": true,
    "derived": true,
    "stale": false,
-   "note_en": "Nvidia closed Tuesday at $140.11, down 1.23%. It was unchanged on Monday at $141.85 and rose 0.72% on Christmas Eve. No company news was reported behind Tuesday's fall. The shares are about 18.5% above the one-year low of $118.25 touched on December 16, and about 42.4% below the October high of $243.37, which would need about 74% to reach. The company is worth about $3.39 trillion, and the shares cost about 17.7 times the past year's profits.",
+   "note_en": "Nvidia closed Wednesday at $136.67, down 2.46%, after falling 1.23% on Tuesday. No company news was reported behind the fall. The shares are about 15.6% above the one-year low of $118.25 touched on December 16, and about 43.8% below the October high of $243.37, which would need about 78% to reach. The company is worth about $3.31 trillion, and the shares cost about 17.3 times the past year's profits.",
    "note_en_dropped": "Jensen Huang resigned as chief executive on Thursday, effective at once, and the shares — after falling as much as 14% — closed down only 4.34% at $166.19. The finance chief, Colette Kress, is interim chief executive and keeps her finance job; Harvey Jones becomes the company’s first chairman; the board is searching inside and outside the company for a permanent successor. The day itself: the shares opened about 13% lower at $151.01, touched $148.80 — the lowest price in a year — and then climbed back nearly 12% off that low through the session, closing $7.54 down. The company’s value dipped below $4 trillion during the day, the first time since July 2025, and closed at about $4.0 trillion. Rivals took the other side of it: AMD rose 5.86% and Broadcom 5.54%, which the day’s reporting attributes to an upgrade and to what the upheaval might open up for them. The political thread did not end with the resignation — three House committees summoned Huang to a closed-door interview on December 1, a Senate chairman invited him to a public hearing on December 3, and the Commerce Secretary was summoned separately over chip exports to China; the House Foreign Affairs chairman said Huang is willing to testify. Reporting of a third relationship emerged after he resigned. What has not changed: no customer has cut an order, no export rule has moved, and nothing has been found against Huang or the company. At Thursday’s close the shares traded at about 21 times the past year’s profits, the cheapest this year. Results come on Tuesday, November 17, presented by the interim chief.",
-   "note_ko": "엔비디아는 화요일에 140.11달러로 마쳐 1.23% 내렸습니다. 월요일에는 141.85달러로 제자리였고 크리스마스 이브에는 0.72% 올랐습니다. 화요일 하락을 설명하는 회사 소식은 보도되지 않았습니다. 주가는 12월 16일에 닿은 1년 저점 118.25달러보다 약 18.5% 위이고, 10월 고점 243.37달러보다 약 42.4% 아래여서 거기에 닿으려면 약 74%가 필요합니다. 회사 가치는 약 3조 3,900억 달러이고, 주가는 지난 1년 이익의 약 17.7배입니다.",
+   "note_ko": "엔비디아는 수요일에 136.67달러로 마쳐 2.46% 내렸습니다. 화요일에는 1.23% 내렸습니다. 이 하락을 설명하는 회사 소식은 보도되지 않았습니다. 주가는 12월 16일에 닿은 1년 저점 118.25달러보다 약 15.6% 위이고, 10월 고점 243.37달러보다 약 43.8% 아래여서 거기에 닿으려면 약 78%가 필요합니다. 회사 가치는 약 3조 3,100억 달러이고, 주가는 지난 1년 이익의 약 17.3배입니다.",
    "note_ko_dropped": "젠슨 황이 목요일에 즉시 효력으로 최고경영자직에서 사임했고, 주가는 한때 14%까지 내렸다가 4.34% 하락한 166.19달러로 마쳤습니다. 재무 책임자 콜레트 크레스가 임시 최고경영자를 맡고 재무 책임자 자리도 유지합니다. 하비 존스가 이 회사의 첫 이사회 의장이 되고, 이사회는 사내외에서 정식 후임자를 찾고 있습니다. 그날 자체는 이렇습니다. 주가는 약 13% 낮은 151.01달러로 출발해 148.80달러까지 내렸고 — 1년 사이 가장 낮은 값입니다 — 그 저점에서 장중 내내 거의 12% 올라와 7.54달러 하락으로 마쳤습니다. 회사 가치는 장중 4조 달러 아래로 내려갔습니다. 2025년 7월 이후 처음이고, 종가 기준으로는 약 4.0조 달러였습니다. 경쟁사들은 반대쪽에 섰습니다. AMD가 5.86%, 브로드컴이 5.54% 올랐고, 그날 보도들은 이를 한 증권사의 투자의견 상향과 이번 혼란이 그들에게 열어 줄 수 있는 틈에 돌립니다. 정치 쪽 실은 사임으로 끝나지 않았습니다. 하원 위원회 세 곳이 황을 12월 1일 비공개 면담에 소환했고, 한 상원 위원장은 12월 3일 공개 청문회에 초청했으며, 상무장관은 중국에 대한 반도체 수출 문제로 따로 소환됐습니다. 하원 외교위원장은 황이 증언할 뜻이 있다고 전했습니다. 그가 사임한 뒤에는 세 번째 관계에 대한 보도가 나왔습니다. 달라지지 않은 것은 이렇습니다. 주문을 줄인 고객도, 움직인 수출 규정도 없고, 황이나 회사에 대해 밝혀진 것도 없습니다. 목요일 종가 기준 주가는 지난 1년 이익의 약 21배로 올해 가장 쌉니다. 실적은 11월 17일 화요일에 임시 최고경영자가 설명합니다.",
    "ticker": "NVDA",
    "name_en": "Nvidia — makes AI chips",
    "name_ko": "엔비디아 — AI 반도체 제조",
-   "week_fact_en": "down ≈ 0.9%",
-   "week_fact_ko": "≈ 0.9% 하락",
+   "week_fact_en": "up ≈ 1.3% — the best of the five, but measured from a day it had fallen 4.6%",
+   "week_fact_ko": "≈ 1.3% 상승 — 다섯 중 가장 좋지만, 4.6% 내린 날에서 잰 숫자",
    "news_en": [
+    {
+     "dt": "Dec 30",
+     "tx": "Fell <b>2.46%</b> to <b>$136.67</b>, the biggest fall of the five after SOXL. <b>No Nvidia news was reported behind it.</b> The market slid after the <b>Fed's notes pointed to more rate rises</b>, and chip shares have been weak ahead of <b>Friday's export law</b>"
+    },
     {
      "dt": "Dec 29",
      "tx": "Fell <b>1.23%</b> to <b>$140.11</b> with the rest of the chip companies. <b>No Nvidia news was reported behind it.</b> Reporting pointed to the <b>export law arriving on Friday</b>, higher interest rates, and a sharp fall in <b>Micron</b>"
@@ -327,13 +331,13 @@
     {
      "dt": "Dec 24",
      "tx": "Rose <b>0.72%</b> to <b>$141.83</b> in a <b>half-day session</b>, while the chip index slipped <b>0.96%</b>"
-    },
-    {
-     "dt": "Dec 23",
-     "tx": "Rose <b>4.36%</b> to <b>$140.81</b>, winning back most of the <b>4.6%</b> it lost the day before, after the <b>House sent the export bill to the President's desk</b>. The day also brought the <b>longer tariff truce with China</b>"
     }
    ],
    "news_ko": [
+    {
+     "dt": "12월 30일",
+     "tx": "<b>2.46%</b> 내려 <b>136.67달러</b>. 다섯 가운데 SOXL 다음으로 크게 내렸습니다. <b>그것을 설명하는 엔비디아 소식은 보도되지 않았습니다.</b> <b>연준 기록이 금리를 더 올릴 것을 가리킨</b> 뒤 시장이 밀렸고, 반도체 주식은 <b>금요일의 수출 법</b>을 앞두고 약했습니다"
+    },
     {
      "dt": "12월 29일",
      "tx": "다른 반도체 회사들과 함께 <b>1.23%</b> 내려 <b>140.11달러</b>. <b>그것을 설명하는 엔비디아 소식은 보도되지 않았습니다.</b> 보도는 <b>금요일에 오는 수출 법</b>과 오른 금리, 그리고 <b>마이크론</b>의 큰 하락을 꼽았습니다"
@@ -345,15 +349,11 @@
     {
      "dt": "12월 24일",
      "tx": "<b>반나절 장</b>에서 <b>0.72%</b> 올라 <b>141.83달러</b>. 반도체 지수는 <b>0.96%</b> 밀린 날입니다"
-    },
-    {
-     "dt": "12월 23일",
-     "tx": "<b>4.36%</b> 올라 <b>140.81달러</b>. <b>하원이 수출 법안을 대통령 책상에 보낸 뒤</b> 전날 잃은 <b>4.6%</b>의 대부분을 되찾았습니다. <b>중국과의 관세 유예가 길어진</b> 날이기도 합니다"
     }
    ],
-   "verdict_en": "<b>What I'd watch first: what China does after Friday.</b> The law itself is no longer in doubt. The President said on Sunday that he will not sign it but will let it take effect on <b>January 1</b>. What is open is Beijing's answer. It has threatened countermeasures, and Reuters reports it is weighing tighter limits on rare earths, which chipmaking uses. <b>Then the investigations.</b> The SEC, the Justice Department and the Commerce Department are still looking into matters connected to export rules. There is no date for any of them. <b>Then the customers.</b> A Reuters report on Tuesday said buyers have become more open to rival chips from <b>AMD</b> and <b>Google</b>, though it said the effect on the company's finances may be limited for now. <b>The next results are not until late February.</b> Until then the price moves on policy and on other companies' news. The two prices to know are <b>$118.25</b>, the low of December 16, and <b>$243.37</b>, the October high. Nobody can tell you which one it sees first.",
+   "verdict_en": "<b>What I'd watch first: what China does after Friday.</b> The law itself is no longer in doubt. It takes effect on <b>January 1</b> without the President's signature. What is open is Beijing's answer. It has promised countermeasures without naming any, and Reuters reports it is weighing tighter limits on rare earths, which chipmaking uses. <b>Then the big technology show in Las Vegas</b>, which opens on Wednesday, January 6. Press reports say Nvidia's chief executive, Jensen Huang, will speak that week. The company had not confirmed it in anything read for this page. <b>Then the investigations.</b> The SEC, the Justice Department and the Commerce Department are still looking into matters connected to export rules. There is no date for any of them. <b>The next results are not until late February.</b> Until then the price moves on policy, interest rates and other companies' news. The two prices to know are <b>$118.25</b>, the low of December 16, and <b>$243.37</b>, the October high. Nobody can tell you which one it sees first.",
    "verdict_en_dropped": "<b>What I’d watch first: Tuesday, November 17.</b> Nvidia reports after the close, with the call at 2 in the afternoon Pacific time, and an interim chief executive will present the figures five days into the job. The numbers themselves are the easy part — every large customer has confirmed its budget, and Applied Materials, which sells the machines chip factories are built from, beat and guided higher after Thursday’s close. The hard part is the question nobody at the company can answer yet: who runs it from here, and when. The board says it is looking inside and outside, which usually means months rather than weeks. <b>Then the Congress dates.</b> Three House committees have summoned Jensen Huang for a closed-door interview on <b>December 1</b>, and a Senate chairman has asked him to appear publicly on <b>December 3</b>; the Commerce Secretary has been summoned separately. The subject is chip exports to China, and that is a question about the company rather than about one man’s conduct, which is why it still matters now that he has gone. <b>What would change my reading in the other direction.</b> A named permanent chief executive would close the thing that is setting this price. Thursday already showed what sits underneath: the worst news arrived, the shares fell <b>14%</b> at one point, and buyers took them back to within four per cent of where they started — for a company trading at about <b>21</b> times the past year’s profits. <b>The warning that does not change.</b> This one company reaches four of your five holdings, so a fall here is not one fifth of your problem. It is most of it.",
-   "verdict_ko": "<b>먼저 볼 것: 금요일 뒤에 중국이 무엇을 하느냐입니다.</b> 법 자체는 더 이상 의문이 아닙니다. 대통령은 일요일에 서명하지는 않겠지만 <b>1월 1일</b>에 효력을 가지도록 두겠다고 했습니다. 열려 있는 것은 중국의 답입니다. 중국은 맞대응을 예고했고, 로이터는 중국이 희토류를 더 조이는 방안을 검토한다고 전합니다. 반도체 제조에 쓰이는 재료입니다. <b>그다음 조사들입니다.</b> 증권거래위원회와 법무부와 상무부가 수출 규정과 얽힌 사안을 여전히 들여다보고 있습니다. 어느 것에도 날짜가 없습니다. <b>그다음 고객들입니다.</b> 화요일 로이터 보도는 사는 쪽이 <b>AMD</b>와 <b>구글</b>의 경쟁 반도체에 더 열린 태도를 보인다고 전했습니다. 다만 당장 회사 살림에 미치는 영향은 제한적일 수 있다고 했습니다. <b>다음 실적은 2월 말에나 나옵니다.</b> 그때까지 주가는 정책과 다른 회사들의 소식에 따라 움직입니다. 알아 둘 가격은 둘입니다. 12월 16일 저점 <b>118.25달러</b>와 10월 고점 <b>243.37달러</b>입니다. 어느 쪽을 먼저 보게 될지는 아무도 말해 줄 수 없습니다.",
+   "verdict_ko": "<b>먼저 볼 것: 금요일 뒤에 중국이 무엇을 하느냐입니다.</b> 법 자체는 더 이상 의문이 아닙니다. 대통령 서명 없이 <b>1월 1일</b>에 효력을 가집니다. 열려 있는 것은 중국의 답입니다. 중국은 맞대응을 약속했지만 무엇인지는 밝히지 않았고, 로이터는 중국이 희토류를 더 조이는 방안을 검토한다고 전합니다. 반도체 제조에 쓰이는 재료입니다. <b>그다음 1월 6일 수요일에 라스베이거스에서 열리는 큰 기술 전시회입니다.</b> 언론은 엔비디아 최고경영자 젠슨 황이 그 주에 연설할 것이라고 전합니다. 이 페이지가 읽은 자료에서는 회사가 확인한 적이 없습니다. <b>그다음 조사들입니다.</b> 증권거래위원회와 법무부와 상무부가 수출 규정과 얽힌 사안을 여전히 들여다보고 있습니다. 어느 것에도 날짜가 없습니다. <b>다음 실적은 2월 말에나 나옵니다.</b> 그때까지 주가는 정책과 금리와 다른 회사들의 소식에 따라 움직입니다. 알아 둘 가격은 둘입니다. 12월 16일 저점 <b>118.25달러</b>와 10월 고점 <b>243.37달러</b>입니다. 어느 쪽을 먼저 보게 될지는 아무도 말해 줄 수 없습니다.",
    "verdict_ko_dropped": "<b>제가 먼저 볼 것: 11월 17일 화요일입니다.</b> 엔비디아는 장 마감 뒤에 실적을 내고 설명회는 서부 시각 오후 2시인데, 그 자리에서 임시 최고경영자가 취임 닷새 만에 숫자를 설명하게 됩니다. 숫자 자체는 쉬운 쪽입니다. 큰 고객은 모두 예산을 확인해 줬고, 반도체 공장을 짓는 장비를 파는 어플라이드 머티리얼즈는 목요일 장 마감 뒤 예상을 넘고 전망도 올렸습니다. 어려운 쪽은 회사 안 누구도 아직 답할 수 없는 질문입니다. 여기서부터 누가, 언제부터 이끄느냐입니다. 이사회는 사내외를 함께 본다고 밝혔고, 보통 그것은 몇 주가 아니라 몇 달을 뜻합니다. <b>그다음은 의회 날짜들입니다.</b> 하원 위원회 세 곳이 젠슨 황을 <b>12월 1일</b> 비공개 면담에 소환했고, 한 상원 위원장은 <b>12월 3일</b> 공개 출석을 요청했으며, 상무장관은 따로 소환됐습니다. 주제는 중국에 대한 반도체 수출입니다. 한 사람의 처신이 아니라 회사에 관한 질문이고, 그래서 그가 떠난 지금도 여전히 중요합니다. <b>제 생각을 다른 쪽으로 바꿀 것.</b> 정식 최고경영자의 이름이 정해지면 지금 이 값을 정하고 있는 문제가 닫힙니다. 목요일은 그 아래에 무엇이 깔려 있는지 이미 보여 줬습니다. 가장 나쁜 소식이 도착했고 주가는 한때 <b>14%</b> 내렸는데, 사는 쪽이 출발점에서 4% 안쪽까지 되돌려 놓았습니다. 지난 1년 이익의 약 <b>21배</b>에 거래되는 회사에 대해서 말입니다. <b>달라지지 않는 경고.</b> 이 한 회사가 보유 다섯 중 넷에 닿습니다. 그러니 여기서의 하락은 문제의 5분의 1이 아닙니다. 문제의 대부분입니다.",
    "base": {
     "high_1y": 243.37,
@@ -369,8 +369,8 @@
    },
    "facts": [
     {
-     "en": "The past five sessions, December 21 to December 29",
-     "ko": "지난 다섯 거래일, 12월 21일~29일",
+     "en": "The past five sessions, December 22 to December 30",
+     "ko": "지난 다섯 거래일, 12월 22일~30일",
      "field": "week_fact"
     },
     {
@@ -400,58 +400,62 @@
      "v_ko": "11월 17일 — 매출·이익·전망 모두 예상 상회, 그래도 주가는 하락. 미뤄 둔 분기 보고서는 12월 9일 장 마감 뒤, 기한까지 49분을 남기고 제출됐습니다. 매출 1,158억 달러, 이익 653억 달러로 둘 다 이미 발표된 숫자이고, 데이터센터 매출은 1,076억 달러, 다음 분기 매출 안내는 약 1,300억 달러입니다. 그 보고서는 또한 회사의 공시 통제가 유효하지 않았다고 적고, 타이완에서 나간 일부 물량을 두고 미국 수출 규정 위반 과징금이 생길 가능성이 상당하며 그 규모가 무시할 수 없을 만큼 클 수 있다고 하며, 대배심이 소환장을 냈다고 밝혔습니다. 통제 취약점이 숫자를 틀리게 만든 것은 아니라고 하면서도, 2026년 1월 25일 기준으로 통제가 유효했다는 회사 자신의 이전 결론과 그에 대한 회계법인 보고서는 더 이상 믿고 쓸 수 없다고 했습니다. 다음 정기 발표는 2월 말 예상"
     }
    ],
-   "plain_en": "Nvidia makes the chips that artificial-intelligence systems run on. It is one of two single companies on this page, with Costco, and it also sits inside QQQ, inside SPX, and tripled inside SOXL. <b>On Tuesday the shares fell 1.23%</b> to <b>$140.11</b>, along with the other chip companies. <b>No Nvidia news was reported behind it.</b> <b>The big story is a law.</b> On Friday, January 1, the <b>Export Controls Modernization Act</b> takes effect. It bans selling Nvidia's advanced <b>Blackwell</b> chips to China, and lets older chips such as the <b>H200</b> go only with a licence and 15 days' notice to Congress. <b>One reason the shares have not fallen further:</b> Nvidia had already told investors its forecast for this quarter counts on <b>no</b> data-centre sales to China. What the law takes away is the hope of going back. <b>Over five sessions the shares are ≈ 0.9% lower</b>; December is <b>≈ 8.2% lower</b>. They are <b>≈ 42.4%</b> below their October high of <b>$243.37</b>, and cost about <b>17.7 times</b> last year's profits.",
+   "plain_en": "Nvidia makes the chips that artificial-intelligence systems run on. It is one of two single companies on this page, with Costco, and it also sits inside QQQ, inside SPX, and tripled inside SOXL. <b>On Wednesday the shares fell 2.46%</b> to <b>$136.67</b>. <b>No Nvidia news was reported behind it.</b> Most of the market fell that day, and the chip companies fell more than most. <b>The big story is a law.</b> On Friday, January 1, the <b>Export Controls Modernization Act</b> takes effect. It bans selling Nvidia's advanced <b>Blackwell</b> chips to China, and lets older chips such as the <b>H200</b> go only with a licence and 15 days' notice to Congress. Nvidia had already told investors its forecast for this quarter counts on <b>no</b> data-centre sales to China. What the law takes away is the hope of going back. <b>Over five sessions the shares are ≈ 1.3% higher</b>, but that is measured from a day they had just fallen 4.6%. December is <b>≈ 10.4% lower</b>, and 2026 about <b>27% lower</b>. The shares are <b>≈ 43.8%</b> below their October high of <b>$243.37</b>, and cost about <b>17.3 times</b> last year's profits.",
    "plain_en_dropped": "Nvidia makes the chips that artificial intelligence runs on. It is the one company that sits inside four of your five holdings — owned outright, the largest single piece of both SPX and QQQ, and tripled inside SOXL. <b>On Thursday it lost its chief executive and finished the day down 4.34% at $166.19.</b> Nvidia said that morning that <b>Jensen Huang has resigned</b>, effective at once, after reports of affairs including one with a woman American intelligence is said to have identified as working for Beijing. The finance chief, <b>Colette Kress</b>, is interim chief executive while the board looks inside and outside the company for a permanent one, and <b>Harvey Jones</b> becomes the company’s first chairman. <b>The share price tells its own story:</b> it opened about <b>13%</b> lower, touched <b>$148.80</b> — the lowest in a year — and then climbed nearly <b>12%</b> off that low to close down only <b>4.34%</b>. The company’s value dipped below <b>$4 trillion</b> during the day for the first time since July 2025. <b>What this is not about:</b> no customer has cut an order, no export rule has changed, and nothing has been found against Huang or the company. Nvidia is about <b>31.7%</b> below its record and about <b>11%</b> lower for 2026, trading at about <b>21</b> times the past year’s profits. <b>Its results come on Tuesday, November 17.</b>",
-   "plain_ko": "엔비디아는 인공지능 시스템이 돌아가는 반도체를 만듭니다. 이 페이지에서 Costco와 함께 회사 하나를 그대로 보유한 자리이고, QQQ 안에도, SPX 안에도 있으며, SOXL 안에서는 세 배로 들어 있습니다. <b>화요일에 주가는 1.23% 내려</b> <b>140.11달러</b>가 됐고, 다른 반도체 회사들과 함께 내렸습니다. <b>그것을 설명하는 엔비디아 소식은 보도되지 않았습니다.</b> <b>큰 이야기는 법 하나입니다.</b> 1월 1일 금요일에 <b>수출통제현대화법</b>이 효력을 가집니다. 엔비디아의 첨단 <b>Blackwell</b> 반도체를 중국에 파는 것을 금지하고, <b>H200</b> 같은 더 오래된 반도체는 허가를 받고 의회에 15일 전에 알려야만 팔 수 있게 합니다. <b>주가가 더 내리지 않은 까닭 하나:</b> 엔비디아는 이번 분기 전망에 중국 데이터센터 매출을 <b>아예 넣지 않았다</b>고 이미 투자자들에게 말했습니다. 이 법이 가져가는 것은 다시 들어갈 수 있다는 기대입니다. <b>다섯 거래일로는 ≈ 0.9% 내렸고</b>, 12월은 <b>≈ 8.2% 낮습니다</b>. 10월 고점 <b>243.37달러</b>보다 <b>≈ 42.4%</b> 아래이고, 지난해 이익의 약 <b>17.7배</b>에 거래됩니다.",
+   "plain_ko": "엔비디아는 인공지능 시스템이 돌아가는 반도체를 만듭니다. 이 페이지에서 Costco와 함께 회사 하나를 그대로 보유한 자리이고, QQQ 안에도, SPX 안에도 있으며, SOXL 안에서는 세 배로 들어 있습니다. <b>수요일에 주가는 2.46% 내려</b> <b>136.67달러</b>가 됐습니다. <b>그것을 설명하는 엔비디아 소식은 보도되지 않았습니다.</b> 그날은 시장 대부분이 내렸고, 반도체 회사들은 그보다 더 내렸습니다. <b>큰 이야기는 법 하나입니다.</b> 1월 1일 금요일에 <b>수출통제현대화법</b>이 효력을 가집니다. 엔비디아의 첨단 <b>Blackwell</b> 반도체를 중국에 파는 것을 금지하고, <b>H200</b> 같은 더 오래된 반도체는 허가를 받고 의회에 15일 전에 알려야만 팔 수 있게 합니다. 엔비디아는 이번 분기 전망에 중국 데이터센터 매출을 <b>아예 넣지 않았다</b>고 이미 투자자들에게 말했습니다. 이 법이 가져가는 것은 다시 들어갈 수 있다는 기대입니다. <b>다섯 거래일로는 ≈ 1.3% 올랐지만</b>, 막 4.6% 내린 날에서 잰 숫자입니다. 12월은 <b>≈ 10.4% 낮고</b>, 2026년으로는 약 <b>27% 낮습니다</b>. 10월 고점 <b>243.37달러</b>보다 <b>≈ 43.8%</b> 아래이고, 지난해 이익의 약 <b>17.3배</b>에 거래됩니다.",
    "plain_ko_dropped": "엔비디아는 인공지능이 돌아가는 반도체를 만듭니다. 보유 다섯 중 넷 안에 들어 있는 유일한 회사입니다 — 직접 보유 중이고, SPX와 QQQ 양쪽에서 가장 큰 한 조각이며, SOXL 안에는 세 배로 담겨 있습니다. <b>목요일에 이 회사는 최고경영자를 잃었고, 그날을 4.34% 하락한 166.19달러로 마쳤습니다.</b> 엔비디아는 그날 아침 <b>젠슨 황이 사임했다</b>고 밝혔습니다. 즉시 효력이 있고, 베이징을 위해 일한 것으로 미국 정보기관이 판단했다고 보도된 여성을 포함해 여러 관계가 보도된 뒤입니다. 이사회가 사내외에서 정식 후임자를 찾는 동안 재무 책임자 <b>콜레트 크레스</b>가 임시 최고경영자를 맡고, <b>하비 존스</b>가 이 회사의 첫 이사회 의장이 됩니다. <b>주가가 스스로 이야기를 합니다.</b> 약 <b>13%</b> 낮게 출발해 <b>148.80달러</b>까지 내렸고 — 1년 사이 가장 낮은 값입니다 — 그 저점에서 거의 <b>12%</b> 올라와 <b>4.34%</b> 하락으로만 마쳤습니다. 회사 가치는 장중 <b>4조 달러</b> 아래로 내려갔고, 2025년 7월 이후 처음입니다. <b>이것이 무엇에 관한 일이 아닌지:</b> 주문을 줄인 고객도, 바뀐 수출 규정도 없고, 황이나 회사에 대해 밝혀진 것도 없습니다. 엔비디아는 기록보다 약 <b>31.7%</b> 아래, 2026년 들어 약 <b>11%</b> 하락이고, 지난 1년 이익의 약 <b>21배</b>에 거래됩니다. <b>실적은 11월 17일 화요일에 나옵니다.</b>",
-   "bull_en": "<b>The news on China has landed, and the shares held.</b> On Monday, the first session after the President said the law would go through, they finished <b>unchanged</b> after being lower most of the day. <b>The company was not counting on China anyway.</b> Its forecast for this quarter, about <b>$130 billion</b> of sales, assumes <b>no</b> data-centre sales there. <b>The business is still growing fast.</b> Last quarter's sales were <b>$115.8 billion</b>, up <b>103%</b> on a year earlier, and Nvidia says customers want more than it can make. <b>And the price is modest for that growth.</b> About <b>17.7 times</b> the past year's profits, less than the S&amp;P 500 as a whole. The December 16 low of <b>$118.25</b> has not been touched again.",
+   "bull_en": "<b>The company was not counting on China.</b> Its forecast for this quarter, about <b>$130 billion</b> of sales, assumes <b>no</b> data-centre sales there. So the law arriving on Friday does not take away anything it had promised. <b>The business is still growing fast.</b> Last quarter's sales were <b>$115.8 billion</b>, up <b>103%</b> on a year earlier, and Nvidia says customers want more than it can make. <b>And the price is modest for that growth.</b> About <b>17.3 times</b> the past year's profits, less than the S&amp;P 500 as a whole. <b>The low has held so far.</b> The shares are about <b>15.6%</b> above the <b>$118.25</b> touched on December 16.",
    "bull_en_dropped": "<b>The worst version of this news arrived, and the shares closed down four per cent.</b> That is the argument. The chief executive is gone — the single outcome the market had been afraid of for a fortnight — and the shares opened about <b>13%</b> lower, touched <b>$148.80</b>, and then bought their way back nearly <b>12%</b> off that low to finish down <b>4.34%</b>. The uncertainty that was doing the damage has at least been resolved into a fact. There is an interim chief executive in place, the finance chief <b>Colette Kress</b>, who has been at the company fourteen years and knows the numbers she will present on Tuesday; there is a chairman for the first time; the board is searching openly. <b>Nothing about the business has gone wrong.</b> No customer has cancelled or cut an order. No export rule has changed. Nothing has been found against Huang or against Nvidia. <b>And the demand evidence got stronger on the same day.</b> After Thursday’s close <b>Applied Materials</b> — which sells the machines chip factories are built from — reported sales up about <b>53%</b>, profit close to double a year ago, guidance above forecasts and an expectation of another record year in 2027. <b>Cisco</b> called its quarter a record with sales up <b>24%</b>. CoreWeave’s order book has more than doubled to about <b>$132 billion</b>. On <b>November 19</b> seven chip companies, Nvidia among them, are due to buy <b>$26 billion</b> of shares in the AI company Anthropic. <b>And the price has come a long way down.</b> About <b>21</b> times the past year’s profits is the cheapest this year, for a company whose profits are still growing — about <b>31.7%</b> below its record and about <b>11%</b> lower for 2026.",
-   "bull_ko": "<b>중국에 대한 소식은 이미 나왔고, 주가는 버텼습니다.</b> 대통령이 법을 그대로 두겠다고 말한 뒤 첫 장이던 월요일에, 주가는 하루 대부분을 하락으로 보내고도 <b>제자리</b>로 마쳤습니다. <b>회사는 애초에 중국을 셈에 넣지 않았습니다.</b> 약 <b>1,300억 달러</b>라는 이번 분기 매출 전망은 그곳 데이터센터 매출을 <b>없는 것</b>으로 봅니다. <b>사업은 여전히 빠르게 크고 있습니다.</b> 지난 분기 매출은 <b>1,158억 달러</b>로 1년 전보다 <b>103%</b> 늘었고, 엔비디아는 고객들이 만들 수 있는 것보다 더 많이 원한다고 말합니다. <b>그리고 그 성장에 견주면 값은 수수합니다.</b> 지난 1년 이익의 약 <b>17.7배</b>로, S&amp;P 500 전체보다 쌉니다. 12월 16일 저점 <b>118.25달러</b>는 다시 닿지 않았습니다.",
+   "bull_ko": "<b>회사는 중국을 셈에 넣지 않았습니다.</b> 약 <b>1,300억 달러</b>라는 이번 분기 매출 전망은 그곳 데이터센터 매출을 <b>없는 것</b>으로 봅니다. 그러니 금요일에 오는 법이 회사가 약속한 무엇을 가져가지는 않습니다. <b>사업은 여전히 빠르게 크고 있습니다.</b> 지난 분기 매출은 <b>1,158억 달러</b>로 1년 전보다 <b>103%</b> 늘었고, 엔비디아는 고객들이 만들 수 있는 것보다 더 많이 원한다고 말합니다. <b>그리고 그 성장에 견주면 값은 수수합니다.</b> 지난 1년 이익의 약 <b>17.3배</b>로, S&amp;P 500 전체보다 쌉니다. <b>저점은 지금까지 지켜졌습니다.</b> 주가는 12월 16일에 닿은 <b>118.25달러</b>보다 약 <b>15.6%</b> 위입니다.",
    "bull_ko_dropped": "<b>이 소식의 가장 나쁜 판본이 도착했는데, 주가는 4% 하락으로 마쳤습니다.</b> 그것이 이쪽의 논거입니다. 최고경영자가 떠났습니다. 시장이 2주 동안 두려워하던 바로 그 결말입니다. 주가는 약 <b>13%</b> 낮게 출발해 <b>148.80달러</b>까지 내렸다가, 그 저점에서 거의 <b>12%</b>를 되사 올려 <b>4.34%</b> 하락으로 끝냈습니다. 손실을 입히던 불확실성이 적어도 하나의 사실로 정리됐습니다. 임시 최고경영자가 자리에 있습니다. 재무 책임자 <b>콜레트 크레스</b>로, 이 회사에서 14년을 일했고 화요일에 자신이 설명할 숫자를 잘 압니다. 처음으로 이사회 의장도 생겼고, 이사회는 공개적으로 후임자를 찾고 있습니다. <b>사업에는 잘못된 것이 없습니다.</b> 주문을 취소하거나 줄인 고객이 없습니다. 바뀐 수출 규정도 없습니다. 황이나 엔비디아에 대해 밝혀진 것도 없습니다. <b>그리고 수요 쪽 증거는 같은 날 더 강해졌습니다.</b> 목요일 장 마감 뒤, 반도체 공장을 짓는 장비를 파는 <b>어플라이드 머티리얼즈</b>가 매출 약 <b>53%</b> 증가, 1년 전의 거의 두 배인 이익, 예상을 웃도는 전망, 그리고 2027년에 또 한 번 최고 기록을 낼 것이라는 기대를 내놓았습니다. <b>시스코</b>는 매출 <b>24%</b> 증가로 분기 최고 기록이라고 했습니다. CoreWeave의 수주 잔고는 두 배 넘게 늘어 약 <b>1,320억 달러</b>입니다. <b>11월 19일</b>에는 엔비디아를 포함한 반도체 기업 일곱 곳이 인공지능 회사 Anthropic의 주식을 <b>260억 달러</b>어치 사기로 돼 있습니다. <b>그리고 값은 많이 내려왔습니다.</b> 지난 1년 이익의 약 <b>21배</b>는 이익이 아직 늘고 있는 회사치고 올해 가장 싼 값입니다. 기록보다 약 <b>31.7%</b> 아래, 2026년 들어 약 <b>11%</b> 하락입니다.",
-   "bear_en": "<b>A door closes on Friday.</b> Once the export law takes effect, the Commerce Department can no longer license Nvidia's best chips for sale to China. <b>China may hit back.</b> Chipmaking uses rare earths, a supply China dominates. <b>The shares are still deep in a hole.</b> They are <b>≈ 42.4%</b> below the October high, need about <b>74%</b> to get back there, and are <b>≈ 8.2%</b> lower for December in a month when the wider market rose a little. <b>The legal questions are still open.</b> Three federal bodies are investigating, and the December 9 filing disclosed a grand jury summons. <b>And so is the question of who pays.</b> Nvidia has backed customers and partners with about <b>$118 billion</b> of guarantees, and is reported to have given <b>Amazon</b> up to a year to pay. If a big customer struggled, Nvidia would feel it twice.",
+   "bear_en": "<b>A door closes on Friday.</b> Once the export law takes effect, the Commerce Department can no longer license Nvidia's best chips for sale to China. <b>China may hit back.</b> Chipmaking uses rare earths, a supply China dominates. <b>The shares are deep in a hole, and it got deeper this week.</b> They are <b>≈ 43.8%</b> below the October high, need about <b>78%</b> to get back there, and are <b>≈ 10.4%</b> lower for December, a month in which the wider market barely moved. <b>The legal questions are still open.</b> Three federal bodies are investigating, and the December 9 filing disclosed a grand jury summons. <b>Customers are looking around.</b> Reuters reported on Tuesday that buyers have become more open to rival chips from <b>AMD</b> and <b>Google</b>, though it said the effect may be limited for now. <b>And there is the question of who pays.</b> Nvidia has backed customers and partners with about <b>$118 billion</b> of guarantees. If a big customer struggled, Nvidia would feel it twice.",
    "bear_en_dropped": "<b>The company has lost the person most investors thought of as the company, and there is no permanent successor.</b> Jensen Huang co-founded Nvidia and ran it for more than thirty years; the strategy that put its chips at the centre of artificial intelligence is attributed to him personally. He resigned on Thursday, effective at once. The finance chief is standing in while the board searches inside and outside the company, which can take months. <b>The damage is large and it is not finished.</b> The shares touched <b>$148.80</b> on Thursday, the lowest in a year, and the company’s value dipped below <b>$4 trillion</b> for the first time since July 2025. They are about <b>31.7%</b> below their record, about <b>8.5%</b> lower over five sessions and about <b>18.8%</b> lower for November alone. They sit about <b>11%</b> below last Friday’s close, and reporting notes that another losing week would be the longest such run since 2012. <b>And the political thread did not end with the resignation.</b> Three House committees have summoned Huang for a closed-door interview on <b>December 1</b>; a Senate chairman has asked him to appear at a public hearing on <b>December 3</b>; the Commerce Secretary has been summoned separately over chip exports to China. Reporting of a third relationship emerged after he resigned. The subject at those hearings is export policy, which is a question about the company and not only about the man. <b>Results land on Tuesday, November 17</b>, presented by someone who has been chief executive for five days. <b>And the concentration risk is yours, not the company’s:</b> Nvidia is owned outright, is the largest single piece of both SPX and QQQ, and is tripled inside SOXL, so one company’s trouble reaches four of your five holdings at once.",
-   "bear_ko": "<b>금요일에 문 하나가 닫힙니다.</b> 수출 법이 효력을 가지면, 상무부는 더 이상 엔비디아의 가장 좋은 반도체를 중국에 팔도록 허가할 수 없습니다. <b>중국이 맞받아칠 수 있습니다.</b> 반도체 제조에는 희토류가 쓰이고, 그 공급을 중국이 크게 쥐고 있습니다. <b>주가는 여전히 깊은 구멍에 있습니다.</b> 10월 고점보다 <b>≈ 42.4%</b> 아래이고, 돌아가려면 약 <b>74%</b>가 필요하며, 시장 전체가 조금 오른 12월에 <b>≈ 8.2%</b> 내렸습니다. <b>법적 질문도 열려 있습니다.</b> 연방 기관 셋이 조사하고 있고, 12월 9일 보고서에는 대배심 소환장이 공개돼 있습니다. <b>누가 돈을 내느냐는 질문도 그렇습니다.</b> 엔비디아는 고객과 협력사에 약 <b>1,180억 달러</b>의 보증을 내줬고, <b>아마존</b>에는 최대 1년의 지급 여유를 줬다고 전해집니다. 큰 고객 하나가 어려워지면 엔비디아는 두 번 아프게 됩니다.",
+   "bear_ko": "<b>금요일에 문 하나가 닫힙니다.</b> 수출 법이 효력을 가지면, 상무부는 더 이상 엔비디아의 가장 좋은 반도체를 중국에 팔도록 허가할 수 없습니다. <b>중국이 맞받아칠 수 있습니다.</b> 반도체 제조에는 희토류가 쓰이고, 그 공급을 중국이 크게 쥐고 있습니다. <b>주가는 깊은 구멍에 있고, 이번 주에 더 깊어졌습니다.</b> 10월 고점보다 <b>≈ 43.8%</b> 아래이고, 돌아가려면 약 <b>78%</b>가 필요하며, 시장 전체가 거의 움직이지 않은 12월에 <b>≈ 10.4%</b> 내렸습니다. <b>법적 질문도 열려 있습니다.</b> 연방 기관 셋이 조사하고 있고, 12월 9일 보고서에는 대배심 소환장이 공개돼 있습니다. <b>고객들은 다른 곳도 둘러보고 있습니다.</b> 화요일 로이터는 사는 쪽이 <b>AMD</b>와 <b>구글</b>의 경쟁 반도체에 더 열린 태도를 보인다고 보도했습니다. 다만 당장 미치는 영향은 제한적일 수 있다고 했습니다. <b>그리고 누가 돈을 내느냐는 질문이 있습니다.</b> 엔비디아는 고객과 협력사에 약 <b>1,180억 달러</b>의 보증을 내줬습니다. 큰 고객 하나가 어려워지면 엔비디아는 두 번 아프게 됩니다.",
    "bear_ko_dropped": "<b>이 회사는 대부분의 투자자가 곧 회사라고 여기던 사람을 잃었고, 정식 후임자는 없습니다.</b> 젠슨 황은 엔비디아를 공동 창업해 30년 넘게 이끌었고, 이 회사 반도체를 인공지능의 한가운데에 놓은 전략은 그 개인의 것으로 여겨집니다. 그는 목요일에 즉시 효력으로 사임했습니다. 이사회가 사내외에서 후임자를 찾는 동안 재무 책임자가 대신 서 있고, 그 탐색은 몇 달이 걸릴 수 있습니다. <b>손실은 크고, 아직 끝나지 않았습니다.</b> 주가는 목요일에 <b>148.80달러</b>까지 내려 1년 사이 가장 낮았고, 회사 가치는 2025년 7월 이후 처음으로 <b>4조 달러</b> 아래로 내려갔습니다. 기록보다 약 <b>31.7%</b> 아래, 다섯 거래일로 약 <b>8.5%</b> 하락, 11월만으로 약 <b>18.8%</b> 하락입니다. 지난 금요일 종가보다 약 <b>11%</b> 아래에 있고, 한 주 더 하락으로 끝나면 2012년 이후 가장 긴 연속 하락 주가 된다고 보도들은 전합니다. <b>그리고 정치 쪽 실은 사임으로 끝나지 않았습니다.</b> 하원 위원회 세 곳이 황을 <b>12월 1일</b> 비공개 면담에 소환했고, 한 상원 위원장은 <b>12월 3일</b> 공개 청문회 출석을 요청했으며, 상무장관은 중국에 대한 반도체 수출 문제로 따로 소환됐습니다. 그가 사임한 뒤에는 세 번째 관계에 대한 보도가 나왔습니다. 그 자리들의 주제는 수출 정책이고, 그것은 사람만이 아니라 회사에 관한 질문입니다. <b>실적은 11월 17일 화요일에 나오고</b>, 최고경영자가 된 지 닷새 된 사람이 설명합니다. <b>그리고 집중 위험은 회사가 아니라 보유자의 것입니다.</b> 엔비디아는 직접 보유 중이고, SPX와 QQQ 양쪽에서 가장 큰 한 조각이며, SOXL 안에는 세 배로 들어 있습니다. 한 회사의 문제가 보유 다섯 중 넷에 한꺼번에 닿습니다."
   },
   "soxl": {
-   "price": "$37.20",
+   "price": "$35.42",
    "day_arrow": "▼",
-   "day_en": "−6.16% on Tuesday, confirmed",
-   "day_ko": "화요일 −6.16%, 확인됨",
+   "day_en": "−4.78% on Wednesday, confirmed",
+   "day_ko": "수요일 −4.78%, 확인됨",
    "day_dir": "dn",
    "week_arrow": "▼",
-   "week_en": "≈ −15.9% over five sessions",
-   "week_ko": "다섯 거래일 동안 ≈ −15.9%",
+   "week_en": "≈ −7.2% over five sessions",
+   "week_ko": "다섯 거래일 동안 ≈ −7.2%",
    "week_dir": "dn",
    "month_arrow": "▼",
-   "month_en": "≈ −6.1% so far in December",
-   "month_ko": "12월 현재까지 ≈ −6.1%",
+   "month_en": "≈ −10.6% so far in December",
+   "month_ko": "12월 현재까지 ≈ −10.6%",
    "month_dir": "dn",
    "drawdown_arrow": "▼",
-   "drawdown": "≈ 87.7%",
+   "drawdown": "≈ 88.3%",
    "drawdown_dir": "dn",
-   "drawdown_fact_en": "≈ 87.7%",
-   "drawdown_fact_ko": "≈ 87.7%",
-   "take_en": "Danger — down ≈ 16% in five sessions",
-   "take_ko": "위험 — 다섯 거래일에 ≈ 16% 하락",
+   "drawdown_fact_en": "≈ 88.3%",
+   "drawdown_fact_ko": "≈ 88.3%",
+   "take_en": "Danger — down ≈ 10.6% while chips went nowhere",
+   "take_ko": "위험 — 반도체가 제자리인 달에 ≈ 10.6% 하락",
    "take_tone": "c-neg",
    "confirmed": true,
    "derived": true,
    "stale": false,
-   "note_en": "This fund is built to move three times as much as an index of chip companies, every single day, so every reading gets checked rather than trusted. Tuesday is confirmed. The fund closed Monday at $39.64 and Tuesday at $37.20, a fall of 6.16%, and that is the figure on the board. Some screens show a fall of 5.79% instead. The difference is a dividend. On Tuesday the fund set aside about $0.15 a share for its holders, to be paid on January 6, and the price dropped by roughly that much as the money left it. Counting the payment, the day was a fall of about 5.8%. Here is the check. SOXX, the chip fund this page uses whenever it says \"the chip index\", fell 1.85%, from $142.61 to $139.97. Three times that is 5.55%, so the fund fell a little more than the arithmetic. The mirror fund SOXS, built to move the opposite way, set aside about $0.24 a share the same day, and counting that it rose about 5.9%. All three point to the same day, within about half a point. Now the part that matters more. For December so far, the chip index is up about 1.5%. Three times that would be a gain of about 4.5%. The fund is down about 6.1%. It lost money in a month when the thing it follows went up, because the index zig-zagged and the fund resets itself every day. It is about 87.7% below its one-year high of $302.00 and would need to rise about 712% to get back there.",
+   "note_en": "This fund is built to move three times as much as an index of chip companies, every single day, so every reading gets checked rather than trusted. Wednesday is confirmed. The fund closed Tuesday at $37.20 and Wednesday at $35.42, a fall of 4.78%, and two price feeds agree to the cent. Here is the check. SOXX, the chip fund this page uses whenever it says \"the chip index\", fell 1.54%, from $139.97 to $137.82. Three times that is 4.61%. The mirror fund SOXS, built to move the opposite way, rose 4.70%. All three point to the same day, within about a fifth of a point. There was no dividend this time, so you should see one figure and not two, as you may have on Tuesday. Now the part that matters more. The chip index ended November at $137.91 and closed Wednesday at $137.82. After a whole month it is back where it started. The fund did not come back with it. It is down about 10.6% over the same days. The index zig-zagged, and the fund resets itself every day, so each swing costs a little that is not returned. It is about 88.3% below its one-year high of $302.00 and would need to rise about 753% to get back there.",
    "note_en_dropped": "This fund aims to move three times the daily change of an index of thirty chip companies, so a small daily number here is unusual enough to be worth checking. It closed at $65.53, down 0.76%. First check: the ordinary chip fund that tracks the same index fell 0.26% on the day, and three times that is 0.79% — within four hundredths of a point of what SOXL did. Second check: SOXS, the fund built to move three times the same index in reverse, rose 0.88%, which implies the index fell about 0.29%. The two Direxion funds and the plain one all agree the index moved about a quarter of a per cent, and SOXL delivered three times it. Third check: its own trading range. It opened at $59.79, about 9% below Wednesday’s close, fell to $59.27 — down about 10% on the day — and then rose all the way to $68.91, about 4% up, before settling at $65.53. So the flat-looking close is real, and it is the end of a day that travelled about 15 per cent from low to high. That is what this fund does to a chip market that cannot decide: Nvidia opened down about 13% on its chief executive’s resignation and closed down 4.34%, while AMD rose 5.86% and Broadcom 5.54%, and the index ended the day almost exactly where it started. The five-day figure of about +60.3% is true and misleading at the same time — it is measured from November 5, the worst single day this fund has had this year, when it fell 38.71%. Measured from the end of October the fund is about 15.0% lower, and it is about 78.3% below its one-year high. A rise of about 361% would be needed to get back there.",
-   "note_ko": "이 펀드는 반도체 회사들의 지수보다 하루하루 세 배만큼 움직이도록 만들어졌습니다. 그래서 숫자를 믿지 않고 늘 확인합니다. 화요일 수치는 확인됐습니다. 펀드는 월요일에 39.64달러, 화요일에 37.20달러로 마쳐 6.16% 내렸고, 그것이 표에 있는 숫자입니다. 어떤 화면은 5.79% 하락으로 보여 줍니다. 차이는 배당입니다. 화요일에 펀드는 보유자 몫으로 주당 약 0.15달러를 떼어 놓았고, 1월 6일에 지급합니다. 그 돈이 빠져나가면서 가격도 대략 그만큼 내렸습니다. 그 지급까지 세면 하루 약 5.8% 하락입니다. 확인은 이렇게 했습니다. 이 페이지가 \"반도체 지수\"라고 할 때 쓰는 SOXX는 142.61달러에서 139.97달러로 1.85% 내렸습니다. 그 세 배는 5.55%이니 펀드는 계산보다 조금 더 내렸습니다. 반대로 움직이도록 만든 거울 펀드 SOXS도 같은 날 주당 약 0.24달러를 떼어 놓았고, 그것까지 세면 약 5.9% 올랐습니다. 셋 모두 약 0.5%포인트 안에서 같은 하루를 가리킵니다. 이제 더 중요한 대목입니다. 12월 들어 반도체 지수는 약 1.5% 올랐습니다. 그 세 배라면 약 4.5% 상승입니다. 펀드는 약 6.1% 내렸습니다. 따라가는 대상이 오른 달에 돈을 잃은 것입니다. 지수가 지그재그로 움직였고, 펀드는 날마다 스스로를 재설정하기 때문입니다. 1년 고점 302.00달러보다 약 87.7% 아래이고, 돌아가려면 약 712% 올라야 합니다.",
+   "note_ko": "이 펀드는 반도체 회사들의 지수보다 하루하루 세 배만큼 움직이도록 만들어졌습니다. 그래서 숫자를 믿지 않고 늘 확인합니다. 수요일 수치는 확인됐습니다. 펀드는 화요일에 37.20달러, 수요일에 35.42달러로 마쳐 4.78% 내렸고, 가격 피드 두 곳이 센트까지 일치합니다. 확인은 이렇게 했습니다. 이 페이지가 \"반도체 지수\"라고 할 때 쓰는 SOXX는 139.97달러에서 137.82달러로 1.54% 내렸습니다. 그 세 배는 4.61%입니다. 반대로 움직이도록 만든 거울 펀드 SOXS는 4.70% 올랐습니다. 셋 모두 약 0.2%포인트 안에서 같은 하루를 가리킵니다. 이번에는 배당이 없었으니, 화요일처럼 두 가지 숫자가 아니라 하나만 보일 것입니다. 이제 더 중요한 대목입니다. 반도체 지수는 11월을 137.91달러로 마쳤고 수요일에는 137.82달러로 마쳤습니다. 한 달을 꼬박 지나 출발한 자리로 돌아온 것입니다. 펀드는 함께 돌아오지 못했습니다. 같은 날들 동안 약 10.6% 내렸습니다. 지수는 지그재그로 움직였고, 펀드는 날마다 스스로를 재설정합니다. 그래서 흔들릴 때마다 조금씩 잃고, 그것은 돌아오지 않습니다. 1년 고점 302.00달러보다 약 88.3% 아래이고, 돌아가려면 약 753% 올라야 합니다.",
    "note_ko_dropped": "이 펀드는 반도체 기업 서른 곳으로 된 지수의 하루 변동을 세 배로 따라가는 것을 목표로 합니다. 그래서 여기서 하루 숫자가 작게 나오면 한 번 확인해 볼 만합니다. 종가는 65.53달러로 0.76% 하락이었습니다. 첫 번째 확인: 같은 지수를 따르는 평범한 반도체 펀드가 그날 0.26% 내렸고, 그 세 배는 0.79%입니다. SOXL이 보인 수치와 0.04%포인트 안쪽에서 맞습니다. 두 번째 확인: 같은 지수를 세 배로 거꾸로 따라가도록 만들어진 SOXS가 0.88% 올랐고, 이는 지수가 약 0.29% 내렸다는 뜻입니다. 두 Direxion 펀드와 평범한 펀드가 모두 지수가 약 4분의 1퍼센트 움직였다는 데 일치하고, SOXL은 그 세 배를 냈습니다. 세 번째 확인: 자기 자신의 하루 등락 폭입니다. 59.79달러로 출발해 수요일 종가보다 약 9% 아래였고, 59.27달러까지 내려 하루 약 10% 하락이었다가, 68.91달러까지 올라 약 4% 상승이 됐고, 65.53달러로 내려앉았습니다. 그러니 보합처럼 보이는 종가는 진짜이고, 저점에서 고점까지 약 15%를 오간 하루의 끝입니다. 마음을 정하지 못하는 반도체 시장에 이 펀드가 하는 일이 그것입니다. 엔비디아는 최고경영자 사임으로 약 13% 낮게 출발해 4.34% 하락으로 마쳤고, AMD는 5.86%, 브로드컴은 5.54% 올랐으며, 지수는 시작한 자리에서 거의 그대로 끝났습니다. 다섯 거래일 수치 약 +60.3%는 사실이면서 동시에 오해를 부릅니다. 이 펀드가 올해 겪은 최악의 하루, 38.71% 내린 11월 5일에서 재기 때문입니다. 10월 말부터 재면 펀드는 약 15.0% 낮고, 1년 최고가보다는 약 78.3% 아래입니다. 거기로 돌아가려면 약 361%가 올라야 합니다.",
    "ticker": "SOXL",
    "name_en": "Triple-risk chip fund",
    "name_ko": "3배 위험 반도체 펀드",
-   "note_head_en": "SOXL's Tuesday: you may see two figures for the day, and here is why",
-   "note_head_ko": "SOXL의 화요일: 하루에 두 가지 숫자가 보일 수 있고, 그 까닭은 이렇습니다",
-   "day_caveat_en": "<b>The fall is confirmed at 6.16% on price.</b> Some screens show <b>5.79%</b>, because the fund went ex-dividend on Tuesday and that figure counts the <b>$0.15</b> a share.",
-   "day_caveat_ko": "<b>가격 기준 6.16% 하락으로 확인됐습니다.</b> 어떤 화면은 <b>5.79%</b>로 보여 줍니다. 화요일이 배당락일이었고 그 숫자는 주당 <b>0.15달러</b>까지 센 것이기 때문입니다.",
-   "week_fact_en": "down ≈ 15.9% — three times the index would have been ≈ −15.4%",
-   "week_fact_ko": "≈ 15.9% 하락 — 지수의 세 배라면 ≈ −15.4%였을 자리입니다",
+   "note_head_en": "SOXL's Wednesday: the fall is confirmed, and December is the lesson",
+   "note_head_ko": "SOXL의 수요일: 하락은 확인됐고, 교훈은 12월에 있습니다",
+   "day_caveat_en": "<b>The fall is confirmed at 4.78%.</b> Three times the chip index would have been <b>4.61%</b>, and the mirror fund SOXS rose <b>4.70%</b>.",
+   "day_caveat_ko": "<b>4.78% 하락으로 확인됐습니다.</b> 반도체 지수의 세 배라면 <b>4.61%</b>였을 것이고, 거울 펀드 SOXS는 <b>4.70%</b> 올랐습니다.",
+   "week_fact_en": "down ≈ 7.2% — three times the index would have been ≈ −6.0%",
+   "week_fact_ko": "≈ 7.2% 하락 — 지수의 세 배라면 ≈ −6.0%였을 자리입니다",
    "news_en": [
+    {
+     "dt": "Dec 30",
+     "tx": "Fell <b>4.78%</b> to <b>$35.42</b> as the chip index fell <b>1.54%</b>. <b>Checked and confirmed:</b> three times the index is <b>4.61%</b>, and the mirror fund <b>SOXS rose 4.70%</b>. The fund touched <b>$34.56</b> during the day"
+    },
     {
      "dt": "Dec 29",
      "tx": "Fell <b>6.16%</b> to <b>$37.20</b> as the chip index fell <b>1.85%</b>. <b>Checked and confirmed.</b> It also set aside a <b>dividend of about $0.15 a share</b> that day; counting it, the fall was <b>5.79%</b>, against <b>5.55%</b> for three times the index"
@@ -463,13 +467,13 @@
     {
      "dt": "Dec 24",
      "tx": "Fell <b>3.20%</b> to <b>$38.77</b> in a <b>half-day session</b>, as the chip index slipped <b>0.96%</b> on a day the rest of the market rose"
-    },
-    {
-     "dt": "Dec 23",
-     "tx": "Rose <b>4.98%</b> to <b>$40.05</b> as the chip index won back <b>1.79%</b>, the day after the fund had dropped <b>13.77%</b> when the <b>export bill reached the President's desk</b>"
     }
    ],
    "news_ko": [
+    {
+     "dt": "12월 30일",
+     "tx": "<b>4.78%</b> 내려 <b>35.42달러</b>. 반도체 지수가 <b>1.54%</b> 내린 날입니다. <b>확인했고 맞습니다.</b> 지수의 세 배는 <b>4.61%</b>이고, 거울 펀드 <b>SOXS는 4.70% 올랐습니다</b>. 장중 <b>34.56달러</b>까지 닿았습니다"
+    },
     {
      "dt": "12월 29일",
      "tx": "<b>6.16%</b> 내려 <b>37.20달러</b>. 반도체 지수가 <b>1.85%</b> 내린 날입니다. <b>확인했고 맞습니다.</b> 그날 <b>주당 약 0.15달러의 배당</b>도 떼어 놓았습니다. 그것까지 세면 <b>5.79%</b> 하락이고, 지수의 세 배는 <b>5.55%</b>입니다"
@@ -481,30 +485,26 @@
     {
      "dt": "12월 24일",
      "tx": "<b>반나절 장</b>에서 <b>3.20%</b> 내려 <b>38.77달러</b>. 나머지 시장이 오른 날 반도체 지수는 <b>0.96%</b> 밀렸습니다"
-    },
-    {
-     "dt": "12월 23일",
-     "tx": "<b>4.98%</b> 올라 <b>40.05달러</b>. 반도체 지수가 <b>1.79%</b>를 되찾은 날입니다. <b>수출 법안이 대통령 책상에 오른 뒤</b> 펀드가 <b>13.77%</b> 떨어진 다음 날입니다"
     }
    ],
-   "verdict_en": "<b>What I'd watch first: Friday, and what comes back from China.</b> The chip export law takes effect on <b>January 1</b>. It also presses America's allies to stop selling chipmaking machines to China, and the companies that make those machines — <b>Applied Materials</b>, <b>Lam Research</b> and <b>KLA</b> — are large holdings in the index this fund triples. China made up roughly a quarter to a third of recent quarterly sales at each. <b>Then the thin calendar.</b> Few people trade in the last week of the year, and thin trading moves a three-times fund more than anything else here. <b>The market is shut on Friday</b>, so any answer from China over the long weekend would reach this fund all at once on Monday, January 4. <b>Then the number that does not change.</b> The fund is <b>≈ 87.7%</b> below its one-year high of <b>$302.00</b>. Being right about chips is not enough here. December is the proof: chips up a little, this fund down.",
+   "verdict_en": "<b>What I'd watch first: the long weekend.</b> The chip export law takes effect on <b>Friday, January 1</b>, when the market is shut. So an answer from China, or news about Iran, that comes over those three days would reach this fund all at once on <b>Monday, January 4</b>. The law also presses America's allies to stop selling chipmaking machines to China. The companies that make those machines — <b>Applied Materials</b>, <b>Lam Research</b> and <b>KLA</b> — are large holdings in the index this fund triples, and each fell between about <b>1.5%</b> and <b>3%</b> on Wednesday. <b>Then the thin trading.</b> Few people trade in the last days of the year, and that moves a three-times fund more than anything else here. <b>Then the number that does not change much.</b> The fund is <b>≈ 88.3%</b> below its one-year high of <b>$302.00</b>. Being right about chips is not enough here. December is the proof: chips went nowhere, and this fund lost more than a tenth.",
    "verdict_en_dropped": "<b>What I’d watch first: how far this fund swings on days when nothing much happens to the index.</b> Thursday is the example. The chip index moved about a quarter of a per cent; this fund travelled about <b>15 per cent</b> from its low to its high before closing <b>0.76%</b> down. That is the thing to understand about holding it — the daily number tells you very little about what the day was like. <b>The dated things.</b> <b>Nvidia reports on Tuesday, November 17</b>, five days after losing its chief executive, with an interim chief presenting; it is the single heaviest influence on this index. <b>November 19</b> brings the Anthropic share sale that seven chip companies, Nvidia among them, have agreed to buy <b>$26 billion</b> of. <b>Factory-gate prices come this morning at 5:30 Pacific time</b>, and the Fed decides on <b>December 9</b> — a higher interest rate reaches this fund the hardest, because everything it holds is priced on profits years away and then multiplied by three. <b>What would change my reading.</b> Applied Materials beat and guided higher after Thursday’s close, which says the factories are still being expanded; if that keeps being true and the Nvidia question closes with a named chief executive, the index has a reason to move one way for a while, and one-way markets are the only kind this fund is built for. <b>The warning that does not change.</b> This is the one holding on the page that can take a tenth of its value in an hour and give it back by the close. Size it as if that will happen again, because it did on Thursday.",
-   "verdict_ko": "<b>먼저 볼 것: 금요일, 그리고 중국에서 돌아올 답입니다.</b> 반도체 수출 법이 <b>1월 1일</b>에 효력을 가집니다. 이 법은 미국의 동맹국들에게도 중국에 반도체 제조 장비를 팔지 말라고 압박합니다. 그 장비를 만드는 <b>Applied Materials</b>, <b>Lam Research</b>, <b>KLA</b>는 이 펀드가 세 배로 담는 지수의 큰 보유 종목이고, 최근 분기 매출에서 중국이 각각 4분의 1에서 3분의 1쯤을 차지했습니다. <b>그다음 한산한 일정입니다.</b> 한 해의 마지막 주에는 거래하는 사람이 적고, 한산한 거래는 세 배 펀드를 여기 있는 무엇보다 크게 움직입니다. <b>금요일은 휴장이어서</b>, 긴 주말 사이에 중국의 답이 나오면 1월 4일 월요일에 한꺼번에 이 펀드에 닿습니다. <b>그다음 바뀌지 않는 숫자.</b> 펀드는 1년 고점 <b>302.00달러</b>보다 <b>≈ 87.7%</b> 아래입니다. 여기서는 반도체에 대해 옳은 것만으로 충분하지 않습니다. 12월이 그 증거입니다. 반도체는 조금 올랐고, 이 펀드는 내렸습니다.",
+   "verdict_ko": "<b>먼저 볼 것: 긴 주말입니다.</b> 반도체 수출 법은 시장이 쉬는 <b>1월 1일 금요일</b>에 효력을 가집니다. 그러니 쉬는 사흘 사이에 중국의 답이나 이란 소식이 나오면, <b>1월 4일 월요일</b>에 한꺼번에 이 펀드에 닿습니다. 이 법은 미국의 동맹국들에게도 중국에 반도체 제조 장비를 팔지 말라고 압박합니다. 그 장비를 만드는 <b>Applied Materials</b>, <b>Lam Research</b>, <b>KLA</b>는 이 펀드가 세 배로 담는 지수의 큰 보유 종목이고, 수요일에 각각 약 <b>1.5%</b>에서 <b>3%</b> 사이로 내렸습니다. <b>그다음 한산한 거래입니다.</b> 한 해의 마지막 며칠에는 거래하는 사람이 적고, 그것은 세 배 펀드를 여기 있는 무엇보다 크게 움직입니다. <b>그다음 좀처럼 바뀌지 않는 숫자.</b> 펀드는 1년 고점 <b>302.00달러</b>보다 <b>≈ 88.3%</b> 아래입니다. 여기서는 반도체에 대해 옳은 것만으로 충분하지 않습니다. 12월이 그 증거입니다. 반도체는 제자리였고, 이 펀드는 10분의 1 넘게 잃었습니다.",
    "base": {
     "year_start": 42.02,
     "high_1y": 302.0
    },
    "facts": [
     {
-     "en": "The past five sessions, December 21 to December 29",
-     "ko": "지난 다섯 거래일, 12월 21일~29일",
+     "en": "The past five sessions, December 22 to December 30",
+     "ko": "지난 다섯 거래일, 12월 22일~30일",
      "field": "week_fact"
     },
     {
      "en": "Its worst month",
      "ko": "최악의 달",
-     "v_en": "July 2026 — down 57%. November 2026 was the second worst, down ≈ 48.6% while the plain chip index fell about 12.3%. December so far shows the same mechanism in a stranger form: the index is up about 1.5%, three times that would be a gain of about 4.5%, and the fund is down about 6.1%",
-     "v_ko": "2026년 7월 — 57% 하락. 2026년 11월이 두 번째로 나빠 ≈ 48.6% 하락했고, 그 달 일반 반도체 지수는 약 12.3% 내렸습니다. 12월은 현재까지 같은 원리가 더 묘한 모양으로 보입니다. 지수는 약 1.5% 올랐고 그 세 배라면 약 4.5% 상승인데, 펀드는 약 6.1% 내렸습니다"
+     "v_en": "July 2026 — down 57%. November 2026 was the second worst, down ≈ 48.6% while the plain chip index fell about 12.3%. December so far shows the same mechanism in its plainest form: the index is back where it started, and the fund is down about 10.6%",
+     "v_ko": "2026년 7월 — 57% 하락. 2026년 11월이 두 번째로 나빠 ≈ 48.6% 하락했고, 그 달 일반 반도체 지수는 약 12.3% 내렸습니다. 12월은 현재까지 같은 원리를 가장 알기 쉬운 모양으로 보여 줍니다. 지수는 출발한 자리로 돌아왔는데, 펀드는 약 10.6% 내렸습니다"
     },
     {
      "en": "2026 so far",
@@ -522,46 +522,50 @@
      "auto": "recover"
     }
    ],
-   "plain_en": "This fund is built to move <b>three times</b> as much as an index of chip companies, every day. It is the riskiest thing on this page by a wide margin. <b>On Tuesday it fell 6.16%</b> to <b>$37.20</b>, as the chip index fell <b>1.85%</b>. <b>You may see 5.79% on some screens.</b> The fund paid a small dividend that day, about <b>$0.15</b> a share, and that figure counts it. Both are right; the note below explains. <b>It has been a hard week.</b> Over five sessions the chip index fell <b>≈ 5.1%</b> and the fund fell <b>≈ 15.9%</b>. <b>And December shows the trap in this fund better than any words.</b> The chip index is <b>up ≈ 1.5%</b> for the month. The fund is <b>down ≈ 6.1%</b>. Because it resets every day, a zig-zagging market eats into it even when chips end up higher. <b>The hole is still the hole.</b> The fund is <b>≈ 87.7%</b> below its one-year high and would need to rise about <b>712%</b> to get back there.",
-   "plain_ko": "이 펀드는 반도체 회사들의 지수보다 날마다 <b>세 배</b>만큼 움직이도록 만들어졌습니다. 이 페이지에서 가장 위험한 자산이고, 차이가 큽니다. <b>화요일에 6.16% 내려</b> <b>37.20달러</b>가 됐습니다. 반도체 지수가 <b>1.85%</b> 내린 날입니다. <b>어떤 화면에서는 5.79%로 보일 수 있습니다.</b> 그날 펀드가 주당 약 <b>0.15달러</b>의 작은 배당을 떼어 놓았고, 그 숫자는 배당까지 센 것입니다. 둘 다 맞고, 까닭은 아래 메모에 적었습니다. <b>힘든 한 주였습니다.</b> 다섯 거래일 동안 반도체 지수는 <b>≈ 5.1%</b>, 펀드는 <b>≈ 15.9%</b> 내렸습니다. <b>그리고 이 펀드의 함정을 어떤 말보다 잘 보여 주는 것이 12월입니다.</b> 이달 반도체 지수는 <b>≈ 1.5% 올랐습니다</b>. 펀드는 <b>≈ 6.1% 내렸습니다</b>. 날마다 재설정하기 때문에, 반도체가 결국 올라도 지그재그로 움직이는 시장이 펀드를 갉아먹습니다. <b>구멍은 여전히 구멍입니다.</b> 펀드는 1년 고점보다 <b>≈ 87.7%</b> 아래이고, 돌아가려면 약 <b>712%</b> 올라야 합니다.",
-   "bull_en": "<b>When chips rise in a straight line, this fund does what it promises.</b> On December 16 and 17 the chip index jumped and the fund went from <b>$30.14</b> to <b>$45.10</b> in two days. <b>Even at $37.20 it is about 23% above that December 15 close.</b> <b>The chips have taken the export law better than feared.</b> On Monday, the first session after the President said he would let it through, the chip index opened lower and finished <b>0.6%</b> higher, and the fund rose <b>2.24%</b>. <b>The industry underneath is busy.</b> <b>Micron</b> reported record quarterly sales of <b>$63.61 billion</b>, <b>Broadcom</b> sold <b>$22.3 billion</b> of AI chips in a quarter, and Nvidia says customers want more than it can make. None of that protects the fund from a zig-zagging market.",
-   "bull_ko": "<b>반도체가 곧은 선으로 오를 때 이 펀드는 약속한 대로 움직입니다.</b> 12월 16일과 17일에 반도체 지수가 뛰면서 펀드는 이틀 만에 <b>30.14달러</b>에서 <b>45.10달러</b>로 갔습니다. <b>37.20달러인 지금도 12월 15일 종가보다 약 23% 위입니다.</b> <b>반도체는 수출 법을 걱정보다 잘 받아냈습니다.</b> 대통령이 법을 그대로 두겠다고 말한 뒤 첫 장이던 월요일에 반도체 지수는 낮게 출발해 <b>0.6%</b> 상승으로 마쳤고, 펀드는 <b>2.24%</b> 올랐습니다. <b>그 아래 업종은 바쁩니다.</b> <b>마이크론</b>은 분기 매출 <b>636억 1천만 달러</b>로 최고 기록을 냈고, <b>브로드컴</b>은 한 분기에 AI 반도체를 <b>223억 달러</b>어치 팔았으며, 엔비디아는 고객들이 만들 수 있는 것보다 더 많이 원한다고 말합니다. 그 어느 것도 지그재그로 움직이는 시장에서 이 펀드를 지켜 주지는 않습니다.",
-   "bear_en": "<b>You can be right about chips and still lose money here.</b> The chip index is up about <b>1.5%</b> for December. The fund is down about <b>6.1%</b>, when three times the index would have been a gain of about <b>4.5%</b>. That gap of more than ten points is the price of the daily reset. <b>And the losses do not come back easily.</b> The fund is <b>≈ 87.7%</b> below its one-year high and needs about <b>712%</b> to reach it. It is down about <b>11.5%</b> for 2026, a year in which the wider market rose. <b>The swings are still large.</b> In the past five sessions it moved <b>−13.77%</b>, <b>+4.98%</b>, <b>−3.20%</b>, <b>+2.24%</b> and <b>−6.16%</b>. <b>The policy risk is close.</b> The export law arrives on Friday, China has promised to respond, and chipmakers and machine makers are exactly what this fund triples.",
-   "bear_ko": "<b>반도체에 대해 옳아도 여기서는 돈을 잃을 수 있습니다.</b> 반도체 지수는 12월 들어 약 <b>1.5%</b> 올랐습니다. 지수의 세 배라면 약 <b>4.5%</b> 상승이었을 텐데 펀드는 약 <b>6.1%</b> 내렸습니다. 10%포인트가 넘는 그 차이가 일일 재설정의 값입니다. <b>그리고 잃은 것은 쉽게 돌아오지 않습니다.</b> 펀드는 1년 고점보다 <b>≈ 87.7%</b> 아래이고 거기에 닿으려면 약 <b>712%</b>가 필요합니다. 시장 전체가 오른 2026년에 약 <b>11.5%</b> 내렸습니다. <b>흔들림은 여전히 큽니다.</b> 지난 다섯 거래일에 <b>−13.77%</b>, <b>+4.98%</b>, <b>−3.20%</b>, <b>+2.24%</b>, <b>−6.16%</b>로 움직였습니다. <b>정책 위험이 가깝습니다.</b> 수출 법은 금요일에 오고, 중국은 대응하겠다고 했으며, 이 펀드가 세 배로 담는 것이 바로 반도체 회사와 장비 회사입니다."
+   "plain_en": "This fund is built to move <b>three times</b> as much as an index of chip companies, every day. It is the riskiest thing on this page by a wide margin. <b>On Wednesday it fell 4.78%</b> to <b>$35.42</b>, as the chip index fell <b>1.54%</b>. The day before it had fallen <b>6.16%</b>. <b>It has been a hard week.</b> Over five sessions the chip index fell <b>≈ 2.0%</b> and the fund fell <b>≈ 7.2%</b>. <b>And December shows the trap in this fund better than any words.</b> The chip index closed Wednesday <b>almost exactly where it ended November</b>. The fund is <b>down ≈ 10.6%</b> over the same days. Because it resets every day, a zig-zagging market eats into it even when chips end up in the same place. <b>The hole is still the hole.</b> The fund is <b>≈ 88.3%</b> below its one-year high and would need to rise about <b>753%</b> to get back there.",
+   "plain_ko": "이 펀드는 반도체 회사들의 지수보다 날마다 <b>세 배</b>만큼 움직이도록 만들어졌습니다. 이 페이지에서 가장 위험한 자산이고, 차이가 큽니다. <b>수요일에 4.78% 내려</b> <b>35.42달러</b>가 됐습니다. 반도체 지수가 <b>1.54%</b> 내린 날입니다. 전날에는 <b>6.16%</b> 내렸습니다. <b>힘든 한 주였습니다.</b> 다섯 거래일 동안 반도체 지수는 <b>≈ 2.0%</b>, 펀드는 <b>≈ 7.2%</b> 내렸습니다. <b>그리고 이 펀드의 함정을 어떤 말보다 잘 보여 주는 것이 12월입니다.</b> 반도체 지수는 수요일에 <b>11월을 마친 자리와 거의 똑같은 곳</b>에서 마쳤습니다. 같은 날들 동안 펀드는 <b>≈ 10.6% 내렸습니다</b>. 날마다 재설정하기 때문에, 반도체가 결국 같은 자리로 돌아와도 지그재그로 움직이는 시장이 펀드를 갉아먹습니다. <b>구멍은 여전히 구멍입니다.</b> 펀드는 1년 고점보다 <b>≈ 88.3%</b> 아래이고, 돌아가려면 약 <b>753%</b> 올라야 합니다.",
+   "bull_en": "<b>When chips rise in a straight line, this fund does what it promises.</b> On December 16 and 17 the chip index jumped and the fund went from <b>$30.14</b> to <b>$45.10</b> in two days. <b>Even at $35.42 it is about 17.5% above that December 15 close.</b> <b>The industry underneath is busy.</b> <b>Micron</b> reported record quarterly sales of <b>$63.61 billion</b>, <b>Broadcom</b> sold <b>$22.3 billion</b> of AI chips in a quarter, and Nvidia says customers want more than it can make. <b>And the export law is no longer a surprise.</b> It has been known since Sunday that it would go through. None of that protects the fund from a zig-zagging market.",
+   "bull_ko": "<b>반도체가 곧은 선으로 오를 때 이 펀드는 약속한 대로 움직입니다.</b> 12월 16일과 17일에 반도체 지수가 뛰면서 펀드는 이틀 만에 <b>30.14달러</b>에서 <b>45.10달러</b>로 갔습니다. <b>35.42달러인 지금도 12월 15일 종가보다 약 17.5% 위입니다.</b> <b>그 아래 업종은 바쁩니다.</b> <b>마이크론</b>은 분기 매출 <b>636억 1천만 달러</b>로 최고 기록을 냈고, <b>브로드컴</b>은 한 분기에 AI 반도체를 <b>223억 달러</b>어치 팔았으며, 엔비디아는 고객들이 만들 수 있는 것보다 더 많이 원한다고 말합니다. <b>그리고 수출 법은 더 이상 뜻밖의 소식이 아닙니다.</b> 그대로 갈 것이라는 사실은 일요일부터 알려져 있었습니다. 그 어느 것도 지그재그로 움직이는 시장에서 이 펀드를 지켜 주지는 않습니다.",
+   "bear_en": "<b>Chips can go nowhere and you still lose money here.</b> The chip index closed Wednesday almost exactly where it ended November. The fund is down about <b>10.6%</b>. That gap is the price of the daily reset. <b>And the losses do not come back easily.</b> The fund is <b>≈ 88.3%</b> below its one-year high and needs about <b>753%</b> to reach it. It is down about <b>15.7%</b> for 2026, a year in which the wider market rose. <b>The swings are still large.</b> In the past five sessions it moved <b>+4.98%</b>, <b>−3.20%</b>, <b>+2.24%</b>, <b>−6.16%</b> and <b>−4.78%</b>. <b>Two risks are close.</b> The export law arrives on Friday and China has promised to respond. And interest rates jumped early on Thursday after the reports about Iran, which weighs on chip shares, and this fund triples whatever they do.",
+   "bear_ko": "<b>반도체가 제자리여도 여기서는 돈을 잃을 수 있습니다.</b> 반도체 지수는 수요일에 11월을 마친 자리와 거의 똑같은 곳에서 마쳤습니다. 펀드는 약 <b>10.6%</b> 내렸습니다. 그 차이가 일일 재설정의 값입니다. <b>그리고 잃은 것은 쉽게 돌아오지 않습니다.</b> 펀드는 1년 고점보다 <b>≈ 88.3%</b> 아래이고 거기에 닿으려면 약 <b>753%</b>가 필요합니다. 시장 전체가 오른 2026년에 약 <b>15.7%</b> 내렸습니다. <b>흔들림은 여전히 큽니다.</b> 지난 다섯 거래일에 <b>+4.98%</b>, <b>−3.20%</b>, <b>+2.24%</b>, <b>−6.16%</b>, <b>−4.78%</b>로 움직였습니다. <b>위험 둘이 가깝습니다.</b> 수출 법은 금요일에 오고 중국은 대응하겠다고 약속했습니다. 그리고 이란 보도 뒤에 목요일 이른 아침 금리가 뛰었습니다. 금리는 반도체 주식을 누르고, 이 펀드는 그 움직임을 세 배로 키웁니다."
   },
   "cost": {
-   "price": "$1,056.83",
-   "day_arrow": "▲",
-   "day_en": "+0.36% on Tuesday",
-   "day_ko": "화요일 +0.36%",
-   "day_dir": "up",
+   "price": "$1,053.83",
+   "day_arrow": "▼",
+   "day_en": "−0.28% on Wednesday",
+   "day_ko": "수요일 −0.28%",
+   "day_dir": "dn",
    "week_arrow": "▲",
-   "week_en": "≈ +2.5% over five sessions",
-   "week_ko": "다섯 거래일 동안 ≈ +2.5%",
+   "week_en": "≈ +0.6% over five sessions",
+   "week_ko": "다섯 거래일 동안 ≈ +0.6%",
    "week_dir": "up",
    "month_arrow": "▼",
-   "month_en": "≈ −2.1% so far in December",
-   "month_ko": "12월 현재까지 ≈ −2.1%",
+   "month_en": "≈ −2.4% so far in December",
+   "month_ko": "12월 현재까지 ≈ −2.4%",
    "month_dir": "dn",
    "drawdown_arrow": "▼",
-   "drawdown": "≈ 5.9%",
+   "drawdown": "≈ 6.2%",
    "drawdown_dir": "dn",
-   "drawdown_fact_en": "≈ 5.9%",
-   "drawdown_fact_ko": "≈ 5.9%",
-   "take_en": "The steady one this week",
-   "take_ko": "이번 주의 안정된 자리",
+   "drawdown_fact_en": "≈ 6.2%",
+   "drawdown_fact_ko": "≈ 6.2%",
+   "take_en": "Steady — it barely moved",
+   "take_ko": "안정 — 거의 움직이지 않음",
    "take_tone": "c-pos",
    "confirmed": true,
    "derived": true,
    "stale": false,
-   "note_en": "Costco closed Tuesday at $1,056.83, up 0.36%, the only one of the five to rise that day. It was a third small rise in a row, after 0.50% on Christmas Eve and 0.12% on Monday. Over the past five sessions it is up about 2.5%, the best of the five. December so far is about 2.1% lower. The shares are about 5.9% below their one-year high of $1,123.67 and need about 6.3% to get back there. They are up about 23.0% for 2026. They cost about 51 times last year's profits. No company news was reported behind the move, and the next results are expected in early March.",
-   "note_ko": "Costco는 화요일에 1,056.83달러로 마쳐 0.36% 올랐고, 그날 다섯 가운데 혼자 오른 자리입니다. 크리스마스 이브 0.50%, 월요일 0.12%에 이어 사흘 연속 작은 상승입니다. 지난 다섯 거래일로는 약 2.5% 올라 다섯 중 가장 좋습니다. 12월은 현재까지 약 2.1% 낮습니다. 1년 고점 1,123.67달러보다 약 5.9% 아래이고, 돌아가려면 약 6.3%가 필요합니다. 2026년 들어서는 약 23.0% 올랐습니다. 주가는 지난해 이익의 약 51배입니다. 이 움직임을 설명하는 회사 소식은 보도되지 않았고, 다음 실적은 3월 초로 예상됩니다.",
+   "note_en": "Costco closed Wednesday at $1,053.83, down 0.28%, the smallest fall of the five. It ended a run of three small rises. Over the past five sessions it is up about 0.6%. December so far is about 2.4% lower. The shares are about 6.2% below their one-year high of $1,123.67 and need about 6.6% to get back there. They are up about 22.7% for 2026. They cost about 51 times last year's profits. No company news was reported behind the move. Costco's calendar lists its December sales for January 6, and the next full results are expected in early March.",
+   "note_ko": "Costco는 수요일에 1,053.83달러로 마쳐 0.28% 내렸고, 다섯 가운데 가장 적게 내렸습니다. 사흘 이어진 작은 상승은 끝났습니다. 지난 다섯 거래일로는 약 0.6% 올랐습니다. 12월은 현재까지 약 2.4% 낮습니다. 1년 고점 1,123.67달러보다 약 6.2% 아래이고, 돌아가려면 약 6.6%가 필요합니다. 2026년 들어서는 약 22.7% 올랐습니다. 주가는 지난해 이익의 약 51배입니다. 이 움직임을 설명하는 회사 소식은 보도되지 않았습니다. Costco 일정표에는 12월 매출 발표가 1월 6일로 적혀 있고, 다음 전체 실적은 3월 초로 예상됩니다.",
    "ticker": "COST",
    "name_en": "Costco",
    "name_ko": "코스트코",
-   "week_fact_en": "up ≈ 2.5% — the best of the five",
-   "week_fact_ko": "≈ 2.5% 상승 — 다섯 중 가장 좋음",
+   "week_fact_en": "up ≈ 0.6% — second best of the five",
+   "week_fact_ko": "≈ 0.6% 상승 — 다섯 중 두 번째",
    "news_en": [
+    {
+     "dt": "Dec 30",
+     "tx": "Slipped <b>0.28%</b> to <b>$1,053.83</b>, <b>the smallest fall of the five</b>, on a day about 86% of the biggest companies fell. It ended a run of three small rises. <b>No Costco news was reported behind it</b>"
+    },
     {
      "dt": "Dec 29",
      "tx": "Rose <b>0.36%</b> to <b>$1,056.83</b>, <b>the only one of the five to rise</b>. It was a third small rise in a row. <b>No Costco news was reported behind it</b>"
@@ -573,13 +577,13 @@
     {
      "dt": "Dec 24",
      "tx": "Rose <b>0.50%</b> to <b>$1,051.81</b> in a <b>half-day session</b> in which every part of the market finished higher"
-    },
-    {
-     "dt": "Dec 23",
-     "tx": "Slipped <b>0.11%</b> to <b>$1,046.57</b> on a day investors bought the riskier end of the market. It had risen <b>1.66%</b> the day before, when the chips fell hard"
     }
    ],
    "news_ko": [
+    {
+     "dt": "12월 30일",
+     "tx": "<b>0.28%</b> 밀려 <b>1,053.83달러</b>. 가장 큰 회사들 가운데 약 86%가 내린 날 <b>다섯 중 가장 적게 내렸습니다</b>. 사흘 이어진 작은 상승은 끝났습니다. <b>그것을 설명하는 Costco 소식은 보도되지 않았습니다</b>"
+    },
     {
      "dt": "12월 29일",
      "tx": "<b>0.36%</b> 올라 <b>1,056.83달러</b>. <b>다섯 가운데 혼자 올랐고</b>, 사흘 연속 작은 상승입니다. <b>그것을 설명하는 Costco 소식은 보도되지 않았습니다</b>"
@@ -591,14 +595,10 @@
     {
      "dt": "12월 24일",
      "tx": "시장의 모든 부문이 오른 <b>반나절 장</b>에서 <b>0.50%</b> 올라 <b>1,051.81달러</b>"
-    },
-    {
-     "dt": "12월 23일",
-     "tx": "투자자들이 시장의 더 위험한 쪽을 산 날 <b>0.11%</b> 밀려 <b>1,046.57달러</b>. 반도체가 크게 내린 전날에는 <b>1.66%</b> 올랐습니다"
     }
    ],
-   "verdict_en": "<b>What I'd watch: December's sales, which Costco usually publishes in the first days of January.</b> Last time the figure came on January 7. No date has been confirmed for this one. It covers the holiday weeks, so it is the first real look at how shoppers behaved. November's sales were up <b>11.9%</b>. <b>Then the jobs report on Friday, January 8</b>, at 5:30 in the morning Pacific time. Employers cut <b>6,000</b> jobs in November, and people who worry about work spend more carefully. <b>The next full results are not until early March.</b> <b>The price is still the argument.</b> At about <b>51 times</b> last year's profits, the shares leave little room for a disappointment. <b>And this is why it is here.</b> It was the only one of the five to rise on Tuesday, and it is the best of the five over the week. When the other four move together, this one often does not.",
-   "verdict_ko": "<b>볼 것: Costco가 보통 1월 초에 발표하는 12월 매출입니다.</b> 지난번에는 1월 7일에 나왔습니다. 이번 날짜는 아직 확인되지 않았습니다. 연말 대목이 들어 있으니 소비자가 어떻게 움직였는지를 처음으로 제대로 보여 주는 숫자입니다. 11월 매출은 <b>11.9%</b> 늘었습니다. <b>그다음 1월 8일 금요일의 고용 보고서</b>로, 서부 시각 오전 5시 30분에 나옵니다. 11월에 고용주들은 일자리 <b>6,000개</b>를 줄였고, 일자리를 걱정하는 사람은 더 조심스럽게 씁니다. <b>다음 전체 실적은 3월 초에나 나옵니다.</b> <b>논점은 여전히 값입니다.</b> 지난해 이익의 약 <b>51배</b>이니 실망스러운 소식을 받아 줄 여유가 적습니다. <b>그리고 이것이 이 자리가 여기 있는 까닭입니다.</b> 화요일에 다섯 가운데 혼자 올랐고, 한 주로도 다섯 중 가장 좋습니다. 나머지 넷이 함께 움직일 때 이 자리는 그러지 않는 때가 많습니다.",
+   "verdict_en": "<b>What I'd watch: December's sales, which Costco's calendar lists for Wednesday, January 6, after the close.</b> The figure covers the five weeks to January 3, so it is the first real look at how shoppers behaved over the holidays. November's sales were up <b>11.9%</b>. <b>Then the jobs report on Friday, January 8</b>, at 5:30 in the morning Pacific time. Employers cut <b>6,000</b> jobs in November, and people who worry about work spend more carefully. <b>And the price of oil.</b> It jumped about <b>6%</b> early on Thursday. If petrol gets dearer, families have less left for everything else. <b>The next full results are not until early March.</b> <b>The price is still the argument.</b> At about <b>51 times</b> last year's profits, the shares leave little room for a disappointment.",
+   "verdict_ko": "<b>볼 것: Costco 일정표에 1월 6일 수요일 장 마감 뒤로 적힌 12월 매출입니다.</b> 1월 3일까지 다섯 주를 담은 숫자이니, 연말 대목에 소비자가 어떻게 움직였는지를 처음으로 제대로 보여 줍니다. 11월 매출은 <b>11.9%</b> 늘었습니다. <b>그다음 1월 8일 금요일의 고용 보고서</b>로, 서부 시각 오전 5시 30분에 나옵니다. 11월에 고용주들은 일자리 <b>6,000개</b>를 줄였고, 일자리를 걱정하는 사람은 더 조심스럽게 씁니다. <b>그리고 유가입니다.</b> 목요일 이른 아침에 약 <b>6%</b> 뛰었습니다. 휘발유가 비싸지면 가족이 다른 데 쓸 돈이 줄어듭니다. <b>다음 전체 실적은 3월 초에나 나옵니다.</b> <b>논점은 여전히 값입니다.</b> 지난해 이익의 약 <b>51배</b>이니 실망스러운 소식을 받아 줄 여유가 적습니다.",
    "base": {
     "year_start": 859.11,
     "high_1y": 1123.67,
@@ -609,8 +609,8 @@
    },
    "facts": [
     {
-     "en": "The past five sessions, December 21 to December 29",
-     "ko": "지난 다섯 거래일, 12월 21일~29일",
+     "en": "The past five sessions, December 22 to December 30",
+     "ko": "지난 다섯 거래일, 12월 22일~30일",
      "field": "week_fact"
     },
     {
@@ -641,55 +641,46 @@
      "v_ko": "12월 10일 장 마감 뒤 — 매출은 약 749억 2천만 달러 예상에 757억 7천만 달러, 순이익 25억 1천만 달러, 1년 넘게 문을 연 매장 매출은 전체 11%, 미국에서 12.2% 증가(유가와 환율 영향을 걷어내면 7.7%와 8.3%). 겉에 나온 이익은 주당 5.66달러였지만 일회성 이익을 조정한 수치는 예상 약 4.92달러에 대해 4.93달러로 단 1센트 위였고, 그 분기의 26센트는 앞서 낸 관세를 돌려받은 데서 나왔습니다. 주가는 시간외 거래에서 약 0.2% 올랐다가 12월 11일 금요일에 1.64% 내렸고, 이번 분기 전망이 약했던 탓에 모두 일곱 거래일 연속 내렸습니다. 다음 정기 발표는 3월 초입니다"
     }
    ],
-   "plain_en": "Costco runs the warehouse shops people pay a yearly fee to use. It is on this page as the opposite of the technology holdings — a business that sells food and petrol to people who have already paid to come in. <b>On Tuesday the shares rose 0.36%</b> to <b>$1,056.83</b>, <b>the only one of the five to rise that day</b>. It was a third small rise in a row, and <b>no Costco news was reported behind it</b>. <b>This is what it is here for.</b> Over five sessions it is up <b>≈ 2.5%</b> while SOXL fell <b>≈ 15.9%</b>. It has nothing to do with chips, China's answer, or who signs what. <b>The month is still slightly down</b>, by <b>≈ 2.1%</b>, because the shares slid after the December 10 results. <b>The year has been very good:</b> up about <b>23.0%</b>, against about <b>8.0%</b> for the S&amp;P 500. <b>The price is the argument against it.</b> The shares cost about <b>51 times</b> last year's profits, where the average shop of this kind costs nearer <b>16</b>. They are <b>≈ 5.9%</b> below their one-year high.",
-   "plain_ko": "Costco는 해마다 회비를 내고 쓰는 창고형 매장을 운영합니다. 이 페이지에는 기술주의 반대편으로 올라 있습니다. 이미 돈을 내고 들어온 사람들에게 식품과 휘발유를 파는 사업입니다. <b>화요일에 주가는 0.36% 올라</b> <b>1,056.83달러</b>가 됐고, <b>그날 다섯 가운데 혼자 올랐습니다</b>. 사흘 연속 작은 상승이고, <b>그것을 설명하는 Costco 소식은 보도되지 않았습니다</b>. <b>이 자리가 여기 있는 까닭이 이것입니다.</b> 다섯 거래일 동안 SOXL이 <b>≈ 15.9%</b> 내리는 사이 <b>≈ 2.5%</b> 올랐습니다. 반도체와도, 중국의 답과도, 누가 무엇에 서명하는지와도 상관이 없습니다. <b>이달은 아직 조금 낮습니다.</b> 12월 10일 실적 뒤에 미끄러진 탓에 <b>≈ 2.1%</b> 아래입니다. <b>한 해는 아주 좋았습니다.</b> S&amp;P 500이 약 <b>8.0%</b> 오르는 동안 약 <b>23.0%</b> 올랐습니다. <b>반대 논거는 값입니다.</b> 주가는 지난해 이익의 약 <b>51배</b>인데 같은 업종 평균은 <b>16배</b>에 가깝습니다. 1년 고점보다 <b>≈ 5.9%</b> 아래입니다.",
-   "bull_en": "<b>It rose on a day the other four fell.</b> Up <b>≈ 2.5%</b> over five sessions, it is the best of the five, and it got there without any headline. <b>Shoppers keep turning up.</b> November's sales were <b>$26.45 billion</b>, up <b>11.9%</b>. In the quarter reported on December 10, sales at shops open more than a year rose <b>11%</b> overall and <b>12.2%</b> in America. <b>It is winning against its biggest rival.</b> By Monday's close Costco was up about <b>22%</b> for the year against about <b>12%</b> for Walmart, on course for its first yearly win since 2023. <b>The yearly fee is the quiet part.</b> Members pay before they buy anything, so part of the profit arrives whether or not they spend more that month. <b>And it is putting money back into prices.</b> Costco says it is using a tariff refund of about <b>$489 million</b> to charge shoppers less.",
-   "bull_ko": "<b>나머지 넷이 내린 날 올랐습니다.</b> 다섯 거래일로 <b>≈ 2.5%</b> 올라 다섯 중 가장 좋고, 요란한 소식 하나 없이 그렇게 됐습니다. <b>손님은 계속 옵니다.</b> 11월 매출은 <b>264억 5천만 달러</b>로 <b>11.9%</b> 늘었습니다. 12월 10일에 발표한 분기에는 1년 넘게 문을 연 매장의 매출이 전체 <b>11%</b>, 미국에서 <b>12.2%</b> 늘었습니다. <b>가장 큰 경쟁사를 앞서고 있습니다.</b> 월요일 종가까지 Costco는 올해 약 <b>22%</b>, 월마트는 약 <b>12%</b> 올라, 2023년 이후 처음으로 한 해를 앞서 마칠 흐름입니다. <b>해마다 내는 회비가 조용히 일하는 부분입니다.</b> 회원은 무엇을 사기 전에 먼저 돈을 내므로, 그달에 더 쓰든 아니든 이익의 일부가 들어옵니다. <b>그리고 돈을 다시 값에 넣고 있습니다.</b> Costco는 돌려받은 관세 약 <b>4억 8,900만 달러</b>를 손님에게 받는 값을 낮추는 데 쓰고 있다고 말합니다.",
-   "bear_en": "<b>The price asks for perfection.</b> The shares cost about <b>51 times</b> last year's profits, against nearer <b>16</b> for the average shop of this kind. <b>The last results were weaker than the headline.</b> Profit was <b>$5.66</b> a share, but without one-off gains it was <b>$4.93</b>, a single penny better than expected, and the outlook for the current quarter was softer. The shares then fell day after day until December 15. <b>They have not made it all back.</b> December is still <b>≈ 2.1%</b> lower, and the shares are <b>≈ 5.9%</b> below their one-year high of <b>$1,123.67</b>. <b>And the shopper is less cheerful.</b> A widely watched measure of household confidence fell to <b>92.2</b> in December from <b>102.4</b> in November.",
-   "bear_ko": "<b>값이 완벽을 요구합니다.</b> 주가는 지난해 이익의 약 <b>51배</b>이고, 같은 업종 평균은 <b>16배</b>에 가깝습니다. <b>지난 실적은 겉으로 보인 것보다 약했습니다.</b> 이익은 주당 <b>5.66달러</b>였지만 일회성 이익을 빼면 <b>4.93달러</b>로 예상보다 1센트 나았을 뿐이고, 이번 분기 전망은 더 부드러웠습니다. 그 뒤 주가는 12월 15일까지 날마다 내렸습니다. <b>아직 다 되찾지 못했습니다.</b> 12월은 여전히 <b>≈ 2.1%</b> 낮고, 1년 고점 <b>1,123.67달러</b>보다 <b>≈ 5.9%</b> 아래입니다. <b>그리고 소비자의 기분이 가라앉았습니다.</b> 널리 보는 가계 신뢰 지표가 11월 <b>102.4</b>에서 12월 <b>92.2</b>로 떨어졌습니다."
+   "plain_en": "Costco runs the warehouse shops people pay a yearly fee to use. It is on this page as the opposite of the technology holdings — a business that sells food and petrol to people who have already paid to come in. <b>On Wednesday the shares slipped 0.28%</b> to <b>$1,053.83</b>, <b>the smallest fall of the five</b>. It ended a run of three small rises, and <b>no Costco news was reported behind it</b>. <b>This is what it is here for.</b> On a day when SOXL fell <b>4.78%</b> and Nvidia <b>2.46%</b>, this one barely moved. Over five sessions it is up <b>≈ 0.6%</b> while SOXL fell <b>≈ 7.2%</b>. <b>The month is still slightly down</b>, by <b>≈ 2.4%</b>, because the shares slid after the December 10 results. <b>The year has been very good:</b> up about <b>22.7%</b>, against about <b>7.1%</b> for the S&amp;P 500. <b>The price is the argument against it.</b> The shares cost about <b>51 times</b> last year's profits, where the average shop of this kind costs nearer <b>16</b>. They are <b>≈ 6.2%</b> below their one-year high.",
+   "plain_ko": "Costco는 해마다 회비를 내고 쓰는 창고형 매장을 운영합니다. 이 페이지에는 기술주의 반대편으로 올라 있습니다. 이미 돈을 내고 들어온 사람들에게 식품과 휘발유를 파는 사업입니다. <b>수요일에 주가는 0.28% 밀려</b> <b>1,053.83달러</b>가 됐고, <b>다섯 가운데 가장 적게 내렸습니다</b>. 사흘 이어진 작은 상승은 끝났고, <b>그것을 설명하는 Costco 소식은 보도되지 않았습니다</b>. <b>이 자리가 여기 있는 까닭이 이것입니다.</b> SOXL이 <b>4.78%</b>, 엔비디아가 <b>2.46%</b> 내린 날 이 자리는 거의 움직이지 않았습니다. 다섯 거래일 동안 SOXL이 <b>≈ 7.2%</b> 내리는 사이 <b>≈ 0.6%</b> 올랐습니다. <b>이달은 아직 조금 낮습니다.</b> 12월 10일 실적 뒤에 미끄러진 탓에 <b>≈ 2.4%</b> 아래입니다. <b>한 해는 아주 좋았습니다.</b> S&amp;P 500이 약 <b>7.1%</b> 오르는 동안 약 <b>22.7%</b> 올랐습니다. <b>반대 논거는 값입니다.</b> 주가는 지난해 이익의 약 <b>51배</b>인데 같은 업종 평균은 <b>16배</b>에 가깝습니다. 1년 고점보다 <b>≈ 6.2%</b> 아래입니다.",
+   "bull_en": "<b>It barely moved on a day when nearly everything fell.</b> It lost <b>0.28%</b> on Wednesday, the least of the five, and it is still up <b>≈ 0.6%</b> over five sessions. <b>Shoppers keep turning up.</b> November's sales were <b>$26.45 billion</b>, up <b>11.9%</b>. In the quarter reported on December 10, sales at shops open more than a year rose <b>11%</b> overall and <b>12.2%</b> in America. <b>It is winning against its biggest rival.</b> Costco is up about <b>23%</b> for the year against about <b>11%</b> for Walmart, on course for its first yearly win since 2023. <b>The yearly fee is the quiet part.</b> Members pay before they buy anything, so part of the profit arrives whether or not they spend more that month. <b>And it is putting money back into prices.</b> Costco says it is using a tariff refund of about <b>$489 million</b> to charge shoppers less.",
+   "bull_ko": "<b>거의 모든 것이 내린 날 거의 움직이지 않았습니다.</b> 수요일에 <b>0.28%</b> 내려 다섯 중 가장 적게 잃었고, 다섯 거래일로는 아직 <b>≈ 0.6%</b> 올라 있습니다. <b>손님은 계속 옵니다.</b> 11월 매출은 <b>264억 5천만 달러</b>로 <b>11.9%</b> 늘었습니다. 12월 10일에 발표한 분기에는 1년 넘게 문을 연 매장의 매출이 전체 <b>11%</b>, 미국에서 <b>12.2%</b> 늘었습니다. <b>가장 큰 경쟁사를 앞서고 있습니다.</b> Costco는 올해 약 <b>23%</b>, 월마트는 약 <b>11%</b> 올라, 2023년 이후 처음으로 한 해를 앞서 마칠 흐름입니다. <b>해마다 내는 회비가 조용히 일하는 부분입니다.</b> 회원은 무엇을 사기 전에 먼저 돈을 내므로, 그달에 더 쓰든 아니든 이익의 일부가 들어옵니다. <b>그리고 돈을 다시 값에 넣고 있습니다.</b> Costco는 돌려받은 관세 약 <b>4억 8,900만 달러</b>를 손님에게 받는 값을 낮추는 데 쓰고 있다고 말합니다.",
+   "bear_en": "<b>The price asks for perfection.</b> The shares cost about <b>51 times</b> last year's profits, against nearer <b>16</b> for the average shop of this kind. <b>The last results were weaker than the headline.</b> Profit was <b>$5.66</b> a share, but without one-off gains it was <b>$4.93</b>, a single penny better than expected, and the outlook for the current quarter was softer. The shares then fell day after day until December 15. <b>They have not made it all back.</b> December is still <b>≈ 2.4%</b> lower, and the shares are <b>≈ 6.2%</b> below their one-year high of <b>$1,123.67</b>. <b>And the shopper is less cheerful.</b> A widely watched measure of household confidence fell to <b>92.2</b> in December from <b>102.4</b> in November. Dearer petrol would not help.",
+   "bear_ko": "<b>값이 완벽을 요구합니다.</b> 주가는 지난해 이익의 약 <b>51배</b>이고, 같은 업종 평균은 <b>16배</b>에 가깝습니다. <b>지난 실적은 겉으로 보인 것보다 약했습니다.</b> 이익은 주당 <b>5.66달러</b>였지만 일회성 이익을 빼면 <b>4.93달러</b>로 예상보다 1센트 나았을 뿐이고, 이번 분기 전망은 더 약했습니다. 그 뒤 주가는 12월 15일까지 날마다 내렸습니다. <b>아직 다 되찾지 못했습니다.</b> 12월은 여전히 <b>≈ 2.4%</b> 낮고, 1년 고점 <b>1,123.67달러</b>보다 <b>≈ 6.2%</b> 아래입니다. <b>그리고 소비자의 기분이 가라앉았습니다.</b> 널리 보는 가계 신뢰 지표가 11월 <b>102.4</b>에서 12월 <b>92.2</b>로 떨어졌습니다. 휘발유가 비싸지면 도움이 되지 않습니다."
   }
  },
  "week": {
-  "label_en": "Monday December 21 to Tuesday December 29, 2026 — five trading sessions, measured close to close",
-  "label_ko": "2026년 12월 21일(월)~12월 29일(화) · 다섯 거래일, 종가에서 종가까지",
-  "summary_en": "Five sessions measured from the December 21 close, with Christmas Day closed in between. <b>COST ≈ +2.5%</b>, <b>SPX ≈ +0.6%</b>, <b>QQQ ≈ −0.5%</b>, <b>NVDA ≈ −0.9%</b>, <b>SOXL ≈ −15.9%</b>. The chip index fell <b>≈ 5.1%</b>, most of it on December 22, after the House passed the chip export bill. The ten-year government rate rose from about <b>5.02%</b> to about <b>5.06%</b>, and the fear gauge fell from <b>17.00</b> to <b>15.55</b>.",
-  "summary_ko": "12월 21일 종가에서 잰 다섯 거래일이고, 그 사이 크리스마스에는 쉬었습니다. <b>COST ≈ +2.5%</b>, <b>SPX ≈ +0.6%</b>, <b>QQQ ≈ −0.5%</b>, <b>NVDA ≈ −0.9%</b>, <b>SOXL ≈ −15.9%</b>입니다. 반도체 지수는 <b>≈ 5.1%</b> 내렸고, 대부분은 하원이 반도체 수출 법안을 통과시킨 뒤인 12월 22일에 나왔습니다. 10년물 국채 금리는 약 <b>5.02%</b>에서 약 <b>5.06%</b>로 올랐고, 공포 지수는 <b>17.00</b>에서 <b>15.55</b>로 내렸습니다."
+  "label_en": "Tuesday December 22 to Wednesday December 30, 2026 — five trading sessions, measured close to close",
+  "label_ko": "2026년 12월 22일(화)~12월 30일(수) · 다섯 거래일, 종가에서 종가까지",
+  "summary_en": "Five sessions measured from the December 22 close, with Christmas Day closed in between. <b>NVDA ≈ +1.3%</b>, <b>COST ≈ +0.6%</b>, <b>SPX ≈ +0.2%</b>, <b>QQQ ≈ +0.1%</b>, <b>SOXL ≈ −7.2%</b>. The chip index fell <b>≈ 2.0%</b>. For the S&amp;P 500, two rising days before Christmas were followed by three falling ones. The ten-year government rate rose from about <b>5.01%</b> to about <b>5.06%</b>, and the fear gauge slipped from <b>17.35</b> to <b>16.82</b>.",
+  "summary_ko": "12월 22일 종가에서 잰 다섯 거래일이고, 그 사이 크리스마스에는 쉬었습니다. <b>NVDA ≈ +1.3%</b>, <b>COST ≈ +0.6%</b>, <b>SPX ≈ +0.2%</b>, <b>QQQ ≈ +0.1%</b>, <b>SOXL ≈ −7.2%</b>입니다. 반도체 지수는 <b>≈ 2.0%</b> 내렸습니다. S&amp;P 500은 크리스마스 전 이틀은 올랐고, 그 뒤 사흘은 내렸습니다. 10년물 국채 금리는 약 <b>5.01%</b>에서 약 <b>5.06%</b>로 올랐고, 공포 지수는 <b>17.35</b>에서 <b>16.82</b>로 내렸습니다."
  },
  "lede": [
   {
    "cls": "first",
-   "en": "<b>Yesterday was a small down day, and the chip companies did most of the damage.</b> The <b>S&amp;P 500</b> fell <b>0.34%</b> to <b>7,393.40</b>, the <b>Nasdaq 0.61%</b>, and the <b>Dow</b> was almost unchanged. Four of your five fell: <b>SOXL −6.16%</b>, <b>Nvidia −1.23%</b>, <b>QQQ −0.58%</b> and <b>SPX −0.34%</b>. <b>Costco rose 0.36%</b>. The biggest single drag was <b>Micron</b>, down <b>4.5%</b> on worries about a Chinese rival. <b>Over the past five sessions</b> the order is <b>COST ≈ +2.5%</b>, <b>SPX ≈ +0.6%</b>, <b>QQQ ≈ −0.5%</b>, <b>NVDA ≈ −0.9%</b> and <b>SOXL ≈ −15.9%</b>. With two sessions left, the S&amp;P 500 is up about <b>8.0%</b> for 2026.",
-   "ko": "<b>어제는 조금 내린 날이었고, 대부분은 반도체 회사들 때문이었습니다.</b> <b>S&amp;P 500</b>은 <b>0.34%</b> 내려 <b>7,393.40</b>, <b>나스닥은 0.61%</b> 내렸고, <b>다우</b>는 거의 제자리였습니다. 다섯 자리 가운데 넷이 내렸습니다. <b>SOXL −6.16%</b>, <b>엔비디아 −1.23%</b>, <b>QQQ −0.58%</b>, <b>SPX −0.34%</b>입니다. <b>Costco는 0.36% 올랐습니다.</b> 가장 크게 끌어내린 것은 중국 경쟁사에 대한 걱정으로 <b>4.5%</b> 내린 <b>마이크론</b>이었습니다. <b>지난 다섯 거래일</b>의 순서는 <b>COST ≈ +2.5%</b>, <b>SPX ≈ +0.6%</b>, <b>QQQ ≈ −0.5%</b>, <b>NVDA ≈ −0.9%</b>, <b>SOXL ≈ −15.9%</b>입니다. 두 거래일을 남기고 S&amp;P 500은 2026년 들어 약 <b>8.0%</b> 올랐습니다."
+   "en": "<b>Yesterday was a third falling day in a row, and this time nearly everything fell.</b> The <b>S&amp;P 500</b> lost <b>0.84%</b> to <b>7,331.44</b>, the <b>Nasdaq 0.83%</b> and the <b>Dow 0.98%</b>. About <b>86%</b> of the 500 largest companies finished lower. All five of yours fell: <b>SOXL −4.78%</b>, <b>Nvidia −2.46%</b>, <b>SPX −0.84%</b>, <b>QQQ −0.75%</b> and <b>Costco −0.28%</b>. The selling grew around the time the Federal Reserve published its December notes. They said almost all of its officials expect to raise interest rates further. <b>Over the past five sessions</b> the order is <b>NVDA ≈ +1.3%</b>, <b>COST ≈ +0.6%</b>, <b>SPX ≈ +0.2%</b>, <b>QQQ ≈ +0.1%</b> and <b>SOXL ≈ −7.2%</b>. With one session left, the S&amp;P 500 is up about <b>7.1%</b> for 2026.",
+   "ko": "<b>어제는 사흘 연속 내린 날이었고, 이번에는 거의 모든 것이 내렸습니다.</b> <b>S&amp;P 500</b>은 <b>0.84%</b> 내려 <b>7,331.44</b>, <b>나스닥은 0.83%</b>, <b>다우는 0.98%</b> 내렸습니다. 가장 큰 500개 회사 가운데 약 <b>86%</b>가 하락으로 마쳤습니다. 다섯 자리가 모두 내렸습니다. <b>SOXL −4.78%</b>, <b>엔비디아 −2.46%</b>, <b>SPX −0.84%</b>, <b>QQQ −0.75%</b>, <b>Costco −0.28%</b>입니다. 연준이 12월 회의 기록을 공개한 무렵에 파는 쪽이 더 많아졌습니다. 위원 거의 모두가 금리를 더 올릴 것으로 본다는 내용이었습니다. <b>지난 다섯 거래일</b>의 순서는 <b>NVDA ≈ +1.3%</b>, <b>COST ≈ +0.6%</b>, <b>SPX ≈ +0.2%</b>, <b>QQQ ≈ +0.1%</b>, <b>SOXL ≈ −7.2%</b>입니다. 한 거래일을 남기고 S&amp;P 500은 2026년 들어 약 <b>7.1%</b> 올랐습니다."
   },
   {
    "cls": "",
-   "en": "<b>Two pieces of news came over the long weekend, and the market has been calm about both.</b> On Sunday the President said he will not sign the <b>chip export bill</b> but will let it become law, which happens on <b>Friday, January 1</b>. It bans selling Nvidia's best chips to China. Nvidia had already told investors to expect no data-centre sales there this quarter. Early on Monday the United States struck a military site and a shipyard in <b>Havana, Cuba</b>. The S&amp;P 500 fell as much as <b>0.7%</b> that morning and finished down <b>0.16%</b>. <b>One worry has been put off:</b> the tariff truce with China, due to end on January 10, now runs to <b>July 10, 2027</b>.",
-   "ko": "<b>긴 주말 사이에 소식 둘이 나왔고, 시장은 둘 다 차분하게 받아들였습니다.</b> 일요일에 대통령은 <b>반도체 수출 법안</b>에 서명하지는 않겠지만 법이 되도록 두겠다고 했습니다. <b>1월 1일 금요일</b>에 그렇게 됩니다. 엔비디아의 가장 좋은 반도체를 중국에 파는 것을 금지하는 법입니다. 엔비디아는 이번 분기에 그곳 데이터센터 매출이 없을 것이라고 이미 투자자들에게 말했습니다. 월요일 이른 시각에는 미국이 <b>쿠바 아바나</b>의 군사 시설과 조선소를 공격했습니다. S&amp;P 500은 그날 아침 <b>0.7%</b>까지 내렸다가 <b>0.16%</b> 하락으로 마쳤습니다. <b>걱정 하나는 뒤로 미뤄졌습니다.</b> 1월 10일에 끝날 예정이던 중국과의 관세 유예가 이제 <b>2027년 7월 10일</b>까지 갑니다."
+   "en": "<b>Overnight the worry moved to Iran.</b> The New York Times and Axios report that the President is weighing new strikes there. No decision has been announced. Oil jumped about <b>6%</b>, and the ten-year government rate climbed from about <b>5.06%</b> to about <b>5.15%</b> early this morning. The two are linked: dearer oil raises prices, and rising prices are why the Fed keeps raising rates. <b>Two new rules also start tomorrow, Friday, January 1.</b> The <b>chip export law</b> bans selling Nvidia's best chips to China. Nvidia had already told investors to expect no data-centre sales there this quarter. And a <b>15% tariff on refined copper</b>, announced last night, begins the same day.",
+   "ko": "<b>밤사이 걱정은 이란으로 옮겨 갔습니다.</b> 뉴욕타임스와 악시오스는 대통령이 그곳에 대한 새 공격을 검토하고 있다고 보도했습니다. 발표된 결정은 없습니다. 유가는 약 <b>6%</b> 뛰었고, 10년물 국채 금리는 오늘 이른 아침 약 <b>5.06%</b>에서 약 <b>5.15%</b>로 올랐습니다. 둘은 이어져 있습니다. 비싼 기름은 물가를 올리고, 연준이 금리를 계속 올리는 까닭이 바로 오르는 물가입니다. <b>내일 1월 1일 금요일에는 새 규칙 둘도 시작됩니다.</b> <b>반도체 수출 법</b>은 엔비디아의 가장 좋은 반도체를 중국에 파는 것을 금지합니다. 엔비디아는 이번 분기에 그곳 데이터센터 매출이 없을 것이라고 이미 투자자들에게 말했습니다. 그리고 어젯밤 발표된 <b>정제 구리에 대한 15% 관세</b>도 같은 날 시작됩니다."
   },
   {
    "cls": "",
-   "en": "<b>What to keep in mind.</b> The open question is how <b>China</b> answers the chip law. It has threatened countermeasures, and nothing has been announced. The ten-year government rate is about <b>5.06%</b>, which makes shares harder to call cheap. <b>Two things about your own five do not change from day to day.</b> First, <b>SOXL</b> resets every day, and December shows what that costs: the chip index is <b>up ≈ 1.5%</b> and SOXL is <b>down ≈ 6.1%</b>. Second, SPX, QQQ, Nvidia and SOXL all lean on the same companies, so they tend to fall together. Costco is the one that often goes its own way, as it did yesterday.",
-   "ko": "<b>기억해 둘 것.</b> 열려 있는 질문은 <b>중국</b>이 반도체 법에 어떻게 답하느냐입니다. 맞대응을 예고했지만 발표된 것은 없습니다. 10년물 국채 금리는 약 <b>5.06%</b>이고, 그만큼 주식을 싸다고 말하기 어려워집니다. <b>다섯 자리에 대해 날마다 바뀌지 않는 것이 둘 있습니다.</b> 첫째, <b>SOXL</b>은 날마다 재설정되고, 그 값이 얼마인지는 12월이 보여 줍니다. 반도체 지수는 <b>≈ 1.5% 올랐는데</b> SOXL은 <b>≈ 6.1% 내렸습니다</b>. 둘째, SPX, QQQ, 엔비디아, SOXL은 모두 같은 회사들에 기대고 있어서 함께 내리는 경향이 있습니다. Costco는 어제처럼 따로 가는 때가 많은 자리입니다."
+   "en": "<b>What to keep in mind.</b> The market is closed tomorrow, so anything that happens over the long weekend reaches prices all at once on Monday. <b>China</b> has promised to answer the chip law and has not said how. <b>Two things about your own five do not change from day to day.</b> First, <b>SOXL</b> resets every day, and December shows what that costs: the chip index is <b>back almost exactly where it ended November</b>, and SOXL is <b>down ≈ 10.6%</b>. Second, SPX, QQQ, Nvidia and SOXL all lean on the same companies, so they tend to fall together. Costco often goes its own way. Yesterday it fell too, but only a little.",
+   "ko": "<b>기억해 둘 것.</b> 내일은 휴장이어서, 긴 주말 사이에 생기는 일은 월요일에 한꺼번에 가격에 닿습니다. <b>중국</b>은 반도체 법에 대응하겠다고 약속했지만 어떻게 할지는 말하지 않았습니다. <b>다섯 자리에 대해 날마다 바뀌지 않는 것이 둘 있습니다.</b> 첫째, <b>SOXL</b>은 날마다 재설정되고, 그 값이 얼마인지는 12월이 보여 줍니다. 반도체 지수는 <b>11월을 마친 자리로 거의 그대로 돌아왔는데</b> SOXL은 <b>≈ 10.6% 내렸습니다</b>. 둘째, SPX, QQQ, 엔비디아, SOXL은 모두 같은 회사들에 기대고 있어서 함께 내리는 경향이 있습니다. Costco는 따로 가는 때가 많은 자리입니다. 어제는 함께 내렸지만 조금뿐이었습니다."
   }
  ],
  "events": [
   {
-   "hot": true,
-   "when_en": "Today, Wed Dec 30",
-   "when_ko": "오늘 12월 30일 (수)",
-   "what_en": "The Fed publishes the written record of its December meeting",
-   "what_ko": "연준이 12월 회의 기록을 공개",
-   "note_en": "At 11 in the morning Pacific time the Federal Reserve publishes the detailed record of its December 9 meeting. It raised its rate there to 4.00–4.25%, and its officials' middle forecast was two more rises in 2027. Eight of the 19 expected three. The record shows how strongly each side argued. A smaller report comes first, at 6:45 in the morning: a survey of businesses in the Chicago area.",
-   "note_ko": "서부 시각 오전 11시에 연준이 12월 9일 회의의 자세한 기록을 공개합니다. 그 회의에서 기준금리를 4.00~4.25%로 올렸고, 위원들의 가운데 전망은 2027년에 두 번 더 올리는 것이었습니다. 19명 가운데 여덟 명은 세 번을 예상했습니다. 이 기록은 양쪽이 얼마나 강하게 주장했는지를 보여 줍니다. 그보다 앞서 오전 6시 45분에는 더 작은 보고서로 시카고 지역 기업 설문이 나옵니다."
-  },
-  {
    "hot": false,
-   "when_en": "Thu Dec 31",
-   "when_ko": "12월 31일 (목)",
+   "when_en": "Today, Thu Dec 31",
+   "when_ko": "오늘 12월 31일 (목)",
    "what_en": "The last trading day of 2026",
    "what_ko": "2026년의 마지막 거래일",
-   "note_en": "Weekly claims for unemployment benefit come out at 5:30 in the morning Pacific time. Thursday's closing prices become the final figures for the year. The S&P 500 is up about 8.0% for 2026 as of Tuesday. If it holds a gain, that makes four rising years in a row, its longest run since 2007.",
-   "note_ko": "주간 실업수당 청구 건수가 서부 시각 오전 5시 30분에 나옵니다. 목요일 종가가 올해의 마지막 숫자가 됩니다. S&P 500은 화요일 기준 2026년 들어 약 8.0% 올라 있습니다. 상승을 지키면 4년 연속 오르는 것이고, 2007년 이후 가장 긴 연속 상승입니다."
+   "note_en": "Stocks trade their normal hours, until 1 in the afternoon Pacific time. Weekly claims for unemployment benefit come out at 5:30 in the morning; economists expect about 185,000, against 181,000 the week before. Today's closing prices become the final figures for the year. The S&P 500 is up about 7.1% for 2026 as of Wednesday. If it holds a gain, that makes four rising years in a row, its longest run since 2007. Reports that the President is weighing new strikes on Iran had already moved oil and interest rates before the open.",
+   "note_ko": "주식은 평소 시간대로 서부 시각 오후 1시까지 거래됩니다. 주간 실업수당 청구 건수가 오전 5시 30분에 나옵니다. 경제학자들은 전주의 18만 1천 건보다 조금 많은 약 18만 5천 건을 예상합니다. 오늘 종가가 올해의 마지막 숫자가 됩니다. S&P 500은 수요일 기준 2026년 들어 약 7.1% 올라 있습니다. 상승을 지키면 4년 연속 오르는 것이고, 2007년 이후 가장 긴 연속 상승입니다. 대통령이 이란에 대한 새 공격을 검토한다는 보도는 개장 전부터 유가와 금리를 움직였습니다."
   },
   {
    "hot": true,
@@ -697,17 +688,26 @@
    "when_ko": "1월 1일 (금)",
    "what_en": "The chip export law takes effect, and the market is closed",
    "what_ko": "반도체 수출 법이 효력을 가지고, 시장은 쉼",
-   "note_en": "The Export Controls Modernization Act becomes law without the President's signature. It bans selling Nvidia's Blackwell chips to China. Older chips such as the H200 need a licence and 15 days' notice to Congress. China's Commerce Ministry has threatened countermeasures, and Reuters reports it is weighing limits on rare earths. Nothing had been announced when this page was written. The market is shut for New Year's Day, so prices cannot react until Monday, January 4.",
-   "note_ko": "수출통제현대화법이 대통령 서명 없이 법이 됩니다. 엔비디아의 Blackwell 반도체를 중국에 파는 것을 금지합니다. H200 같은 더 오래된 반도체는 허가가 필요하고 의회에 15일 전에 알려야 합니다. 중국 상무부는 맞대응을 예고했고, 로이터는 중국이 희토류 제한을 검토한다고 전합니다. 이 페이지를 쓴 시점까지 발표된 것은 없습니다. 새해 첫날이라 시장은 쉬고, 가격은 1월 4일 월요일이 되어야 반응할 수 있습니다."
+   "note_en": "The Export Controls Modernization Act becomes law without the President's signature. It bans selling Nvidia's Blackwell chips to China. Older chips such as the H200 need a licence and 15 days' notice to Congress. China's Commerce Ministry has promised countermeasures, and Reuters reports it is weighing limits on rare earths. No step had been named when this page was written. A 15% tariff on refined copper starts the same day. The market is shut for New Year's Day, so prices cannot react until Monday, January 4.",
+   "note_ko": "수출통제현대화법이 대통령 서명 없이 법이 됩니다. 엔비디아의 Blackwell 반도체를 중국에 파는 것을 금지합니다. H200 같은 더 오래된 반도체는 허가가 필요하고 의회에 15일 전에 알려야 합니다. 중국 상무부는 맞대응을 약속했고, 로이터는 중국이 희토류 제한을 검토한다고 전합니다. 이 페이지를 쓴 시점까지 구체적인 조치는 나오지 않았습니다. 정제 구리에 대한 15% 관세도 같은 날 시작됩니다. 새해 첫날이라 시장은 쉬고, 가격은 1월 4일 월요일이 되어야 반응할 수 있습니다."
   },
   {
    "hot": false,
-   "when_en": "Early January",
-   "when_ko": "1월 초",
-   "what_en": "The new Congress takes office, and Costco usually reports December sales",
-   "what_ko": "새 의회 출범, 그리고 보통 이때 나오는 Costco의 12월 매출",
-   "note_en": "Costco published last December's sales on January 7. The date this time has not been confirmed. The new Congress also begins work. One date is already set there: on February 9 a House committee is due to question the heads of Google, Meta, OpenAI, Anthropic and SpaceX about rules for AI.",
-   "note_ko": "Costco는 지난번 12월 매출을 1월 7일에 발표했습니다. 이번 날짜는 확인되지 않았습니다. 새 의회도 일을 시작합니다. 이미 잡힌 날짜가 하나 있습니다. 2월 9일에 하원 위원회가 구글, 메타, OpenAI, Anthropic, SpaceX의 대표들에게 AI 규칙에 대해 물을 예정입니다."
+   "when_en": "Sun Jan 3",
+   "when_ko": "1월 3일 (일)",
+   "what_en": "The new Congress takes office",
+   "what_ko": "새 의회 출범",
+   "note_en": "Democrats take control of both the House and the Senate. One date is already set there: on February 9 a House committee is due to question the heads of Google, Meta, OpenAI, Anthropic and SpaceX about rules for AI.",
+   "note_ko": "민주당이 하원과 상원을 모두 이끌게 됩니다. 이미 잡힌 날짜가 하나 있습니다. 2월 9일에 하원 위원회가 구글, 메타, OpenAI, Anthropic, SpaceX의 대표들에게 AI 규칙에 대해 물을 예정입니다."
+  },
+  {
+   "hot": false,
+   "when_en": "Wed Jan 6",
+   "when_ko": "1월 6일 (수)",
+   "what_en": "Costco's December sales, and the big technology show opens",
+   "what_ko": "Costco의 12월 매출, 그리고 큰 기술 전시회 개막",
+   "note_en": "Costco's calendar lists its December sales for after the close. They cover the five weeks to January 3, so they include the holidays. The same day the CES technology show opens in Las Vegas and runs to January 9. Press reports say Nvidia's chief executive, Jensen Huang, will speak that week, but nothing read for this page shows the company confirming it.",
+   "note_ko": "Costco 일정표에는 12월 매출이 장 마감 뒤로 적혀 있습니다. 1월 3일까지 다섯 주를 담으니 연말 대목이 들어 있습니다. 같은 날 라스베이거스에서 기술 전시회 CES가 열려 1월 9일까지 이어집니다. 언론은 엔비디아 최고경영자 젠슨 황이 그 주에 연설할 것이라고 전하지만, 이 페이지가 읽은 자료에는 회사가 확인한 내용이 없습니다."
   },
   {
    "hot": true,
@@ -728,27 +728,27 @@
    "note_ko": "소비자물가 보고서가 서부 시각 오전 5시 30분에 나옵니다. 연준이 더 눈여겨보는 물가 지표는 11월에 식품과 연료를 빼고 1년 사이 3.4%로, 3년 만에 가장 높았습니다. 연준의 목표는 2%입니다."
   },
   {
-   "hot": false,
+   "hot": true,
    "when_en": "Tue Jan 26 and Wed Jan 27",
    "when_ko": "1월 26일 (화)~27일 (수)",
    "what_en": "The Fed's first meeting of 2027",
    "what_ko": "2027년 연준의 첫 회의",
-   "note_en": "The market puts the chance of another rate rise at this meeting at a little over 80%. That figure moves every day, and the two reports above can change it.",
-   "note_ko": "시장은 이 회의에서 금리를 또 올릴 가능성을 80% 조금 넘게 매깁니다. 이 숫자는 날마다 움직이고, 위의 두 보고서가 바꿀 수 있습니다."
+   "note_en": "The market puts the chance of another rate rise at this meeting at about 85%, up from 63% a month ago. That figure moves every day, and the two reports above can change it. The notes from the December meeting said almost all officials expect more rises in 2027.",
+   "note_ko": "시장은 이 회의에서 금리를 또 올릴 가능성을 약 85%로 매깁니다. 한 달 전에는 63%였습니다. 이 숫자는 날마다 움직이고, 위의 두 보고서가 바꿀 수 있습니다. 12월 회의 기록은 위원 거의 모두가 2027년에 금리를 더 올릴 것으로 본다고 적었습니다."
   }
  ],
- "next_session_en": "Trading restarts this morning at 6:30 Pacific time — the board shows Tuesday's closing prices, from yesterday's session",
- "next_session_ko": "거래는 오늘 아침 서부 시각 6시 30분에 다시 시작됩니다 — 표의 숫자는 어제 거래일인 화요일의 종가입니다",
- "next_session_en_html": "Trading restarts <b>this morning at 6:30 Pacific time</b> &mdash; the board shows <b>Tuesday&rsquo;s closing prices</b>, from <b>yesterday&rsquo;s session</b>",
- "next_session_ko_html": "거래는 <b>오늘 아침 서부 시각 6시 30분</b>에 다시 시작됩니다 &mdash; 표의 숫자는 <b>어제 거래일</b>인 <b>화요일의 종가</b>입니다",
- "today_en": "Stocks are lower for a third day in a row, in a quiet holiday week. The <b>S&amp;P 500</b> is down a little under 1%, and nearly nine in ten of its companies are lower, so this is not only about technology. The chip shares opened higher and then slipped: <b>Nvidia</b> is down a little over 2%, and the chip fund <b>SOXL</b>, built to move three times as far as chip shares in a day, is down about 4.5%. The Nasdaq-100 fund <b>QQQ</b> is down a little under 1%, and <b>Costco</b> is down about half a percent. Still to come when this was written: the <b>Federal Reserve</b>'s record of its December meeting, at 11 in the morning Pacific time, and then Thursday, the last trading day before markets close on Friday for New Year's Day.",
- "today_ko": "주식은 사흘째 내리고 있고, 연말 주간이라 거래는 한산합니다. <b>S&amp;P 500</b>은 1%에 조금 못 미치게 내렸고, 여기에 든 회사 열 곳 가운데 거의 아홉 곳이 내렸으니 기술주만의 일은 아닙니다. 반도체 주식은 오르며 출발했다가 내림세로 돌아섰습니다. <b>엔비디아</b>는 2%를 조금 넘게 내렸고, 반도체 주식이 하루에 움직이는 폭의 세 배로 움직이도록 만든 펀드 <b>SOXL</b>은 약 4.5% 내렸습니다. 나스닥 100 펀드 <b>QQQ</b>는 1%에 조금 못 미치게, <b>Costco</b>는 약 0.5% 내렸습니다. 이 글을 쓴 때를 기준으로 남은 일정은 서부 시각 오전 11시에 나오는 <b>연준</b>의 12월 회의 기록, 그리고 금요일 새해 휴장을 앞둔 마지막 거래일인 목요일입니다.",
- "today_date": "2026-12-30",
+ "next_session_en": "Trading restarts this morning at 6:30 Pacific time — the board shows Wednesday's closing prices, from yesterday's session",
+ "next_session_ko": "거래는 오늘 아침 서부 시각 6시 30분에 다시 시작됩니다 — 표의 숫자는 어제 거래일인 수요일의 종가입니다",
+ "next_session_en_html": "Trading restarts <b>this morning at 6:30 Pacific time</b> &mdash; the board shows <b>Wednesday&rsquo;s closing prices</b>, from <b>yesterday&rsquo;s session</b>",
+ "next_session_ko_html": "거래는 <b>오늘 아침 서부 시각 6시 30분</b>에 다시 시작됩니다 &mdash; 표의 숫자는 <b>어제 거래일</b>인 <b>수요일의 종가</b>입니다",
+ "today_en": "It is the last trading day of 2026, and the morning is starting lower. <b>Oil has jumped about 6%</b> after reports that the President is weighing new strikes on <b>Iran</b>, and that has pushed the <b>ten-year government rate to about 5.15%</b>, its highest in nearly four weeks; no decision on Iran has been announced. Early trading points to stocks opening a little under half a percent lower, with <b>SOXL</b> down about 2%. Weekly unemployment claims come out at 5:30 this morning Pacific time, stocks trade until 1 in the afternoon as usual, and the market is closed tomorrow. The thing to watch is any word on Iran, because in a quiet holiday market one headline can move prices a long way.",
+ "today_ko": "2026년의 마지막 거래일이고, 아침은 내림세로 시작하고 있습니다. 대통령이 <b>이란</b>에 대한 새 공격을 검토한다는 보도에 <b>유가가 약 6% 뛰었고</b>, 그 여파로 <b>10년물 국채 금리는 약 5.15%</b>로 올라 거의 4주 만에 가장 높습니다. 이란에 대해 발표된 결정은 없습니다. 이른 거래는 주식이 0.5%에 조금 못 미치게 내려 출발할 것을 가리키고, <b>SOXL</b>은 약 2% 내려 있습니다. 주간 실업수당 청구 건수가 서부 시각 오늘 오전 5시 30분에 나오고, 주식은 평소처럼 오후 1시까지 거래되며, 내일은 휴장입니다. 지켜볼 것은 이란에 대한 소식입니다. 한산한 연말 시장에서는 소식 하나가 가격을 멀리 움직일 수 있기 때문입니다.",
+ "today_date": "2026-12-31",
  "pancho_am": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "pos": "",
-  "en": "Quiet holiday week, but the Fed shows its notes at 11 this morning. That's the one to wait for.",
-  "ko": "조용한 연말이지만 오늘 오전 11시에 연준 회의 기록이 나와요. 그걸 기다려 봐요."
+  "en": "Last trading day of the year. Oil jumped overnight on news about Iran, so keep an ear out.",
+  "ko": "올해 마지막 거래일이에요. 이란 소식에 밤사이 기름값이 뛰었으니 귀를 열어 두세요."
  },
  "pancho_pm": {
   "date": "2026-12-30",
