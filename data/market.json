@@ -741,8 +741,8 @@
  "next_session_ko": "거래는 오늘 아침 서부 시각 6시 30분에 다시 시작됩니다 — 표의 숫자는 어제 거래일인 수요일의 종가입니다",
  "next_session_en_html": "Trading restarts <b>this morning at 6:30 Pacific time</b> &mdash; the board shows <b>Wednesday&rsquo;s closing prices</b>, from <b>yesterday&rsquo;s session</b>",
  "next_session_ko_html": "거래는 <b>오늘 아침 서부 시각 6시 30분</b>에 다시 시작됩니다 &mdash; 표의 숫자는 <b>어제 거래일</b>인 <b>수요일의 종가</b>입니다",
- "today_en": "It is the last trading day of 2026, and the morning is starting lower. <b>Oil has jumped about 6%</b> after reports that the President is weighing new strikes on <b>Iran</b>, and that has pushed the <b>ten-year government rate to about 5.15%</b>, its highest in nearly four weeks; no decision on Iran has been announced. Early trading points to stocks opening a little under half a percent lower, with <b>SOXL</b> down about 2%. Weekly unemployment claims come out at 5:30 this morning Pacific time, stocks trade until 1 in the afternoon as usual, and the market is closed tomorrow. The thing to watch is any word on Iran, because in a quiet holiday market one headline can move prices a long way.",
- "today_ko": "2026년의 마지막 거래일이고, 아침은 내림세로 시작하고 있습니다. 대통령이 <b>이란</b>에 대한 새 공격을 검토한다는 보도에 <b>유가가 약 6% 뛰었고</b>, 그 여파로 <b>10년물 국채 금리는 약 5.15%</b>로 올라 거의 4주 만에 가장 높습니다. 이란에 대해 발표된 결정은 없습니다. 이른 거래는 주식이 0.5%에 조금 못 미치게 내려 출발할 것을 가리키고, <b>SOXL</b>은 약 2% 내려 있습니다. 주간 실업수당 청구 건수가 서부 시각 오늘 오전 5시 30분에 나오고, 주식은 평소처럼 오후 1시까지 거래되며, 내일은 휴장입니다. 지켜볼 것은 이란에 대한 소식입니다. 한산한 연말 시장에서는 소식 하나가 가격을 멀리 움직일 수 있기 때문입니다.",
+ "today_en": "The last trading day of 2026 is a down day. By mid-morning Pacific time the <b>S&P 500</b> was off <b>about 1.4%</b>, with <b>oil up about 6%</b> on reports that the President is weighing new strikes on <b>Iran</b>; no decision has been announced. The chip fund <b>SOXL</b> is down about 7%, <b>Nvidia</b> and the Nasdaq-100 fund <b>QQQ</b> are each down a little under 2%, and <b>Costco</b> has held up better, down a little under 1%. Copper companies went the other way, up sharply after a new tariff on imported copper. Stocks trade until 1 in the afternoon Pacific time, the market is closed tomorrow for New Year's Day, and it opens again on Monday.",
+ "today_ko": "2026년의 마지막 거래일은 내림세입니다. 서부 시각 오전 중반까지 <b>S&P 500</b>은 <b>약 1.4%</b> 내렸고, 대통령이 <b>이란</b>에 대한 새 공격을 검토한다는 보도에 <b>유가는 약 6% 올랐습니다</b>. 발표된 결정은 없습니다. 반도체 펀드 <b>SOXL</b>은 약 7%, <b>엔비디아</b>와 나스닥 100 펀드 <b>QQQ</b>는 각각 2%에 조금 못 미치게 내렸고, <b>코스트코</b>는 1%에 조금 못 미치는 하락으로 비교적 잘 버티고 있습니다. 구리 회사들은 반대로, 수입 구리에 대한 새 관세가 나온 뒤 크게 올랐습니다. 주식은 서부 시각 오후 1시까지 거래되고, 내일은 새해 첫날이라 휴장하며, 월요일에 다시 열립니다.",
  "today_date": "2026-12-31",
  "pancho_am": {
   "date": "2026-12-31",
@@ -751,9 +751,9 @@
   "ko": "올해 마지막 거래일이에요. 이란 소식에 밤사이 기름값이 뛰었으니 귀를 열어 두세요."
  },
  "pancho_pm": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "pos": "",
-  "en": "Chips started the day higher, then gave it up. Nearly everything else slipped too.",
-  "ko": "반도체가 오르며 시작했다가 다시 내렸어요. 다른 주식도 거의 다 내렸고요."
+  "en": "A small dip at the open grew into a bigger one. Folks are uneasy about Iran and pricier oil.",
+  "ko": "아침의 작은 내림세가 점점 커졌어요. 이란 소식과 오른 기름값에 다들 불안한가 봐요."
  }
 }
